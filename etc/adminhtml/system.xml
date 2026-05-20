@@ -455,7 +455,7 @@ To create a new secret, navigate in the
                     <can_be_empty>1</can_be_empty>
                 </field>
                 <field id="custom_dimensions" translate="label comment" sortOrder="40" showInDefault="1" showInWebsite="1" showInStore="1">
-                    <label>Custom Item-scoped Dimensions</label>
+                    <label>Custom Item-scoped Dimensions (GTM Extra)</label>
                     <frontend_model>Magefan\GoogleTagManager\Block\Adminhtml\System\Config\Form\CustomDimensions</frontend_model>
                     <backend_model>Magento\Config\Model\Config\Backend\Serialized\ArraySerialized</backend_model>
                 </field>
@@ -490,7 +490,7 @@ To create a new secret, navigate in the
                     </field>
                 </group>
                 <group id="view_item_list" translate="label" type="text" sortOrder="10" showInDefault="1" showInWebsite="1" showInStore="1">
-                    <label>View item list</label>
+                    <label>View Item List (GTM Plus)</label>
                     <field id="max_items" translate="label comment" type="text" sortOrder="30" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
                         <label>Maximum Number of Items in View Item List</label>
                         <validate>validate-digits</validate>
@@ -498,7 +498,7 @@ To create a new secret, navigate in the
                     </field>
                 </group>
                 <group id="custom_dimensions" translate="label" type="text" sortOrder="20" showInDefault="1" showInWebsite="1" showInStore="1">
-                    <label>Custom Event-scoped Dimensions</label>
+                    <label>Custom Event-scoped Dimensions (GTM Extra)</label>
                     <field id="event_dimensions" translate="label comment" sortOrder="10" showInDefault="1" showInWebsite="1" showInStore="1">
                         <label>Event-scoped Dimensions</label>
                         <frontend_model>Magefan\GoogleTagManager\Block\Adminhtml\System\Config\Form\CustomEventDimensions</frontend_model>
