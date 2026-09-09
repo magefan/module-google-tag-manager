@@ -24,12 +24,15 @@ class Attention extends \Magefan\Community\Block\Adminhtml\System\Config\Form\In
      */
     public function render(\Magento\Framework\Data\Form\Element\AbstractElement $element)
     {
-        return '<div style="padding:10px;background-color:#fffbbb;border:1px solid #ddd;margin-bottom:7px;">
-            <strong>Attention!</strong> Once you change and save the "Web/Server Container", "Google Analytics 4" or "Google Ads" settings,
-            please don\'t forget to scroll down to the "Export Container" section
-            and click the "Generate JSON Container & Download File" button to export container data.
-            After you save the file, <a target="_blank" title="Create GTM tags" href="https://magefan.com/blog/add-google-tag-manager-to-magento-2#5-create-gtm-tags">
-            import it to your Google Tag Manager container.</a>
-        </div>';
+        $link = '<a target="_blank" title="Create GTM tags"'
+            . ' href="https://magefan.com/blog/add-google-tag-manager-to-magento-2#5-create-gtm-tags">';
+
+        return '<div style="padding:10px;background-color:#fffbbb;border:1px solid #ddd;margin-bottom:7px;">'
+            . __('<strong>Attention!</strong> Once you change and save the "Web/Server Container",'
+                . ' "Google Analytics 4" or "Google Ads" settings, please don\'t forget to scroll down'
+                . ' to the "Export Container" section and click the "Generate JSON Container & Download File"'
+                . ' button to export container data. After you save the file, %1import it to your Google Tag Manager container.%2',
+                $link, '</a>')
+            . '</div>';
     }
 }

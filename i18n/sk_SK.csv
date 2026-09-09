@@ -1,0 +1,166 @@
+"<strong>Attention!</strong> Once you change and save the ""Web/Server Container"", ""Google Analytics 4"" or ""Google Ads"" settings, please don't forget to scroll down to the ""Export Container"" section and click the ""Generate JSON Container & Download File"" button to export container data. After you save the file, %1import it to your Google Tag Manager container.%2","<strong>Upozornenie!</strong> Po zmene a uložení nastavení ""Webového/serverového kontajnera"", ""Google Analytics 4"" alebo ""Google Ads"" nezabudnite prejsť nadol do sekcie ""Exportovať kontajner"" a kliknúť na tlačidlo ""Generovať JSON kontajner a stiahnuť súbor"" pre export dát kontajnera. Po uložení súboru %1importujte ho do svojho kontajnera Google Tag Manager.%2"
+GA4 Measurement Protocol is not available while %1GTM Server Container%2 is enabled.,"GA4 Measurement Protocol nie je dostupný, keď je povolený %1GTM Server Container%2."
+This option is available in <strong>%1</strong> plan only.,Táto možnosť je dostupná iba v pláne <strong>%1</strong>.
+This option is available in <strong>Plus or Extra</strong> plans only.,Táto možnosť je dostupná iba v plánoch <strong>Plus alebo Extra</strong>.
+Something went wrong while generating the file.,Pri generovaní súboru došlo k chybe.
+--Please Select--,--Vyberte prosím--
+Public ID,Verejné ID
+Head Script and Body Noscript,Skript v hlavičke a Noscript v tele
+any,any
+Any status,Ľubovoľný stav
+Could not save the transaction: %1,Transakciu sa nepodarilo uložiť: %1
+"Transaction with id ""%1"" does not exist.","Transakcia s id ""%1"" neexistuje."
+Generate JSON Container & Download File,Generovať JSON kontajner a stiahnuť súbor
+"Once the JSON file is downloaded, upload it to %1 > Choose %2 Container > Admin > Import Container.",Po stiahnutí súboru JSON ho nahrajte do %1 > Vyberte kontajner %2 > Admin > Import Container.
+Available in Plus or Extra plans only' 'GTM Plus,Dostupné iba v plánoch Plus alebo Extra' 'GTM Plus
+Available in Extra plan only' 'GTM Extra,Dostupné iba v pláne Extra' 'GTM Extra
+Google Tag Manager Section,Sekcia Google Tag Manager
+Google Tag Manager and Analytics,Google Tag Manager a Analytics
+General,Všeobecné
+Enable Extension,Povoliť rozšírenie
+Product Key,Kľúč produktu
+Web Container,Webový kontajner
+Enable Web Container,Povoliť webový kontajner
+Google Tag Manager Installation Method,Metóda inštalácie Google Tag Manager
+Head Script,Skript v hlavičke
+Body Noscript,Noscript v tele
+Account ID,ID účtu
+"<p>Please get the <a href=""https://tagmanager.google.com/"" title=""Google Tag Manager"" target=""_blank"">Google Tag Manager</a> account ID from the GTM Workspace URL path. E.g.<br/>
+                            <div style=""border: 1px dashed #5f5f5f;padding: 5px;background: #f4f4f4;white-space: pre-line;word-break: break-all;"">https://tagmanager.google.com/#/container/accounts/<strong>XXXXXXXXXX</strong>/containers/XXXXXXXXX</div></p>","<p>Získajte ID účtu <a href=""https://tagmanager.google.com/"" title=""Google Tag Manager"" target=""_blank"">Google Tag Manager</a> z URL adresy GTM Workspace. Napr.<br/>
+                            <div style=""border: 1px dashed #5f5f5f;padding: 5px;background: #f4f4f4;white-space: pre-line;word-break: break-all;"">https://tagmanager.google.com/#/container/accounts/<strong>XXXXXXXXXX</strong>/containers/XXXXXXXXX</div></p>"
+Container ID,ID kontajnera
+"<p>Please get the <a href=""https://tagmanager.google.com/"" title=""Google Tag Manager"" target=""_blank"">Google Tag Manager</a> container ID from the GTM Workspace URL path. E.g.<br/>
+                            <div style=""border: 1px dashed #5f5f5f;padding: 5px;background: #f4f4f4;white-space: pre-line;word-break: break-all;"">https://tagmanager.google.com/#/container/accounts/XXXXXXXXXX/containers/<strong>XXXXXXXXX</strong></div></p>","<p>Získajte ID kontajnera <a href=""https://tagmanager.google.com/"" title=""Google Tag Manager"" target=""_blank"">Google Tag Manager</a> z URL adresy GTM Workspace. Napr.<br/>
+                            <div style=""border: 1px dashed #5f5f5f;padding: 5px;background: #f4f4f4;white-space: pre-line;word-break: break-all;"">https://tagmanager.google.com/#/container/accounts/XXXXXXXXXX/containers/<strong>XXXXXXXXX</strong></div></p>"
+Enable Google Tag Gateway (GTM Extra),Povoliť Google Tag Gateway (GTM Extra)
+"We recommend Google tag gateway for the most durable tag configuration. Read more about  <a href=""https://developers.google.com/tag-platform/tag-manager/gateway/setup-guide?setup=manual"" title=""Google Tag Gateway"" target=""_blank"">Google tag gateway</a>.","Odporúčame Google tag gateway pre najspoľahlivejšiu konfiguráciu tagov. Prečítajte si viac o <a href=""https://developers.google.com/tag-platform/tag-manager/gateway/setup-guide?setup=manual"" title=""Google Tag Gateway"" target=""_blank"">Google tag gateway</a>."
+Server Container (GTM Extra),Serverový kontajner (GTM Extra)
+Enable Server Container,Povoliť serverový kontajner
+"<div class=""default_loader_mfgtm_js_example"">
+                        E.g. <strong>GTM-XXXXXXX</strong><br/>","<div class=""default_loader_mfgtm_js_example"">
+                        Napr. <strong>GTM-XXXXXXX</strong><br/>"
+Tag Server Url,URL tagového servera
+E.g. <strong>https://server.domain</strong><br/>,Napr. <strong>https://server.domain</strong><br/>
+Headless Storefront,Headless obchod
+"Please select ""Yes"" if you have a PWA storefront.","Vyberte prosím ""Áno"", ak máte PWA obchod."
+Track Missing Purchase Events Only,Sledovať iba chýbajúce udalosti nákupu
+"Please select ""Yes"" if you would like to use GTM Server Container to track missing purchase events only.","Vyberte prosím ""Áno"", ak chcete používať GTM Server Container iba na sledovanie chýbajúcich udalostí nákupu."
+Debug View / Preview,Zobrazenie ladenia / Náhľad
+Enable,Povoliť
+X-Gtm-Server-Preview HTTP Header (optional),HTTP hlavička X-Gtm-Server-Preview (voliteľné)
+"You can get the X-Gtm-Server-Preview value in the <a href=""https://tagmanager.google.com/"" title=""Google Tag Manager"" target=""_blank"">Google Tag Manager</a> container >
+                                Preview > &#10247; > Send requests manually.<br/>
+                                This value is used for debugging and the ability to view events in the preview mode of Google Tag Manager.<br/>
+                                <strong>Important!</strong> This value is changed by Google from time-to-time, before preview, please double check if the value is correct.","Hodnotu X-Gtm-Server-Preview získate v kontajneri <a href=""https://tagmanager.google.com/"" title=""Google Tag Manager"" target=""_blank"">Google Tag Manager</a> >
+                                Preview > &#10247; > Send requests manually.<br/>
+                                Táto hodnota sa používa na ladenie a zobrazenie udalostí v režime náhľadu Google Tag Manager.<br/>
+                                <strong>Dôležité!</strong> Táto hodnota je čas od času menená spoločnosťou Google – pred náhľadom prosím overte, či je hodnota správna."
+Allowed IPs (comma separated),Povolené IP adresy (oddelené čiarkou)
+Leave empty for access from any location.,Ponechajte prázdne pre prístup z ľubovoľného miesta.
+Google Analytics 4,Google Analytics 4
+Measurement ID,ID merania
+"<p>Please get the measurement ID from the Stream details page (<a href=""https://analytics.google.com/analytics/web/"" title=""Google Analitics"" target=""_blank"" rel=""nofollow noopener"">Google Analytics</a> > Admin > Data Streams).</p>
+                            <p>E.g. G-XXXXXXXXXX","<p>Získajte ID merania zo stránky podrobností streamu (<a href=""https://analytics.google.com/analytics/web/"" title=""Google Analitics"" target=""_blank"" rel=""nofollow noopener"">Google Analytics</a> > Admin > Data Streams).</p>
+                            <p>Napr. G-XXXXXXXXXX"
+Events,Udalosti
+Measurement Protocol (GTM Extra),Measurement Protocol (GTM Extra)
+Enabled,Povolené
+"The <a href=""https://developers.google.com/analytics/devguides/collection/protocol/ga4"" target=""_blank"" rel=""nofollow noopener"" title=""Measurement Protocol (Google Analytics 4)"">Google Analytics Measurement Protocol</a> enables server-side GA4 tracking. You can use it to track missing purchase events.","<a href=""https://developers.google.com/analytics/devguides/collection/protocol/ga4"" target=""_blank"" rel=""nofollow noopener"" title=""Measurement Protocol (Google Analytics 4)"">Google Analytics Measurement Protocol</a> umožňuje sledovanie GA4 na strane servera. Môžete ho použiť na sledovanie chýbajúcich udalostí nákupu."
+API Secret,API tajný kľúč
+"Required. An API Secret that is generated through the Google Analytics UI.<br/>
+
+To create a new secret, navigate in the
+<a href=""https://analytics.google.com/analytics/web/"" title=""Google Analitics"" target=""_blank"" rel=""nofollow noopener"">Google Analytics</a> > Admin > Data Streams > choose your stream > Measurement Protocol > Create.","Povinné. API tajný kľúč generovaný prostredníctvom rozhrania Google Analytics.<br/>
+
+Ak chcete vytvoriť nový tajný kľúč, prejdite do
+<a href=""https://analytics.google.com/analytics/web/"" title=""Google Analitics"" target=""_blank"" rel=""nofollow noopener"">Google Analytics</a> > Admin > Data Streams > vyberte svoj stream > Measurement Protocol > Create."
+Google Ads (GTM Plus),Google Ads (GTM Plus)
+Tag ID,ID tagu
+"<p>This option is required if you would like to use Google Ads. <a href=""https://support.google.com/tagmanager/answer/12002338#Tag"" title=""Where to find Tag ID?"" target=""_blank"" rel=""nofollow noopener"">Where to find Tag ID?</a></p>
+                            <p>E.g. AW-XXXXXXXXXXX","<p>Táto možnosť je požadovaná, ak chcete používať Google Ads. <a href=""https://support.google.com/tagmanager/answer/12002338#Tag"" title=""Kde nájsť ID tagu?"" target=""_blank"" rel=""nofollow noopener"">Kde nájsť ID tagu?</a></p>
+                            <p>Napr. AW-XXXXXXXXXXX"
+Conversion Tracking,Sledovanie konverzií
+Purchase,Nákup
+Conversion ID,ID konverzie
+"<a href=""https://magefan.com/magento-2-google-tag-manager/conversion-tracking#step-2-get-conversion-id-and-conversion-label"" target=""_blank"" rel=""nofollow noopener"" title=""Where to find Google Ads Conversion ID"">Where to find Conversion ID?</a>","<a href=""https://magefan.com/magento-2-google-tag-manager/conversion-tracking#step-2-get-conversion-id-and-conversion-label"" target=""_blank"" rel=""nofollow noopener"" title=""Kde nájsť ID konverzie Google Ads"">Kde nájsť ID konverzie?</a>"
+Conversion Label,Štítok konverzie
+"<a href=""https://magefan.com/magento-2-google-tag-manager/conversion-tracking#step-2-get-conversion-id-and-conversion-label"" target=""_blank"" rel=""nofollow noopener"" title=""Where to find Google Ads Conversion Label"">Where to find Conversion Label?</a>","<a href=""https://magefan.com/magento-2-google-tag-manager/conversion-tracking#step-2-get-conversion-id-and-conversion-label"" target=""_blank"" rel=""nofollow noopener"" title=""Kde nájsť štítok konverzie Google Ads"">Kde nájsť štítok konverzie?</a>"
+Cart Data,Dáta košíka
+"You can submit cart data (sold products,their quantity, and price) for sale conversions to get cart conversions reporting in Google Ads.","Môžete odoslať dáta košíka (predané produkty, ich množstvo a cenu) pre konverzie predaja a získať prehľady konverzií košíka v Google Ads."
+Merchant ID,ID obchodníka
+The Merchant Center ID where your items are uploaded.,"ID Merchant Center, do ktorého sú vaše položky nahrané."
+Feed Country,Krajina feedu
+"The country associated with the feed where your items are uploaded. <br> <a href=""http://www.unicode.org/repos/cldr/tags/latest/common/main/en.xml"" target=""_blank"">Use CLDR territory codes</a>.","Krajina priradená k feedu, do ktorého sú vaše položky nahrané. <br> <a href=""http://www.unicode.org/repos/cldr/tags/latest/common/main/en.xml"" target=""_blank"">Použite kódy území CLDR</a>."
+Feed Language,Jazyk feedu
+"The language associated with the feed where your items are uploaded. <br> <a href=""http://www.unicode.org/repos/cldr/tags/latest/common/main/en.xml"" target=""_blank"">Use CLDR territory codes</a>.","Jazyk priradený k feedu, do ktorého sú vaše položky nahrané. <br> <a href=""http://www.unicode.org/repos/cldr/tags/latest/common/main/en.xml"" target=""_blank"">Použite kódy území CLDR</a>."
+Remarketing,Remarketing
+"<a href=""https://support.google.com/tagmanager/answer/6106960"" target=""_blank"" rel=""nofollow noopener"" title=""Where to find Google Dynamic Remarketing Conversion ID"">Where to find Conversion ID?</a>","<a href=""https://support.google.com/tagmanager/answer/6106960"" target=""_blank"" rel=""nofollow noopener"" title=""Kde nájsť ID konverzie Google Dynamic Remarketing"">Kde nájsť ID konverzie?</a>"
+"<a href=""https://support.google.com/tagmanager/answer/6106960"" target=""_blank"" rel=""nofollow noopener"" title=""Where to find Google Dynamic Remarketing Conversion Label"">Where to find Conversion Label?</a>","<a href=""https://support.google.com/tagmanager/answer/6106960"" target=""_blank"" rel=""nofollow noopener"" title=""Kde nájsť štítok konverzie Google Dynamic Remarketing"">Kde nájsť štítok konverzie?</a>"
+Product Attributes Mapping,Mapovanie atribútov produktov
+Product Identifier,Identifikátor produktu
+Brand Identifier,Identifikátor značky
+Include Categories,Zahrnúť kategórie
+"<strong class=""colorRed"">Warning!</strong> Enabling this option may cause the performance impact.","<strong class=""colorRed"">Upozornenie!</strong> Povolenie tejto možnosti môže mať vplyv na výkon."
+Include Shipping In Purchase Value,Zahrnúť dopravu do hodnoty nákupu
+"If enabled, shipping amount will be included into purchase value (the monetary value of the event).","Ak je povolené, suma za dopravu bude zahrnutá do hodnoty nákupu (peňažná hodnota udalosti)."
+Include Tax In Purchase Value,Zahrnúť daň do hodnoty nákupu
+"If enabled, TAX price amount will be included into purchase value (the monetary value of the event).","Ak je povolené, suma dane bude zahrnutá do hodnoty nákupu (peňažná hodnota udalosti)."
+Track Admin Orders (GTM Extra),Sledovať objednávky z administrácie (GTM Extra)
+Allowed Order Status (GTM Extra),Povolené stavy objednávok (GTM Extra)
+Page Speed Optimization,Optimalizácia rýchlosti stránky
+Enable Deferred Script Load,Povoliť odložené načítanie skriptov
+"If enabled Google Tag Manager JavaScript will be loaded only after users first click, scroll, or mouse touch. You can enable it for better page speed performance.","Ak je povolené, JavaScript Google Tag Manager bude načítaný až po prvom kliknutí, posunutí alebo dotyku myšou používateľa. Môžete to povoliť pre lepší výkon rýchlosti stránky."
+Third-Party Google Analytics and Google Ads,Tretie strany Google Analytics a Google Ads
+"If disabled, Magefan Google Tag Manager Extension prevents the execution of default Magento and custom JavaScripts for Google Analytics, Google Ads, and GTM. Please note that enabling this option can lead to event duplications and double tracking.","Ak je zakázané, rozšírenie Magefan Google Tag Manager zabraňuje spusteniu predvolených Magento a vlastných JavaScriptov pre Google Analytics, Google Ads a GTM. Upozorňujeme, že povolenie tejto možnosti môže viesť k duplikácii udalostí a dvojitému sledovaniu."
+GDPR/CCPA/LGPD (Customer Data Protection Regulation),GDPR/CCPA/LGPD (Nariadenie o ochrane osobných údajov zákazníkov)
+Enable Google Consent Mode,Povoliť režim súhlasu Google
+Load GTM Script Before Consent,Načítať GTM skript pred udelením súhlasu
+Export Web Container,Exportovať webový kontajner
+Export Server Container,Exportovať serverový kontajner
+<p>Only orders with this status will be tracked.</p><p><strong>Note:</strong> This option will be ignored if the GTM Server Container and the Measurement Protocol are disabled.</p>,"<p>Budú sledované iba objednávky s týmto stavom.</p><p><strong>Poznámka:</strong> Táto možnosť bude ignorovaná, ak sú GTM Server Container a Measurement Protocol zakázané.</p>"
+Could not save the session: %1,Reláciu sa nepodarilo uložiť: %1
+Could not delete the Session: %1,Reláciu sa nepodarilo vymazať: %1
+"To generate a JSON container, please enable the extension first.","Ak chcete vygenerovať kontajner JSON, najprv povoľte rozšírenie."
+Dimension Name,Názov dimenzie
+Product Attribute,Atribút produktu
+Add,Pridať
+-- Please Select --,-- Prosím vyberte --
+Product,Produkt
+Order,Objednávka
+Store,Obchod
+Customer,Zákazník
+Address,Adresa
+City,Mesto
+Country Id,ID krajiny
+Email,Email
+Fax,Fax
+First name,Meno
+Last name,Priezvisko
+Zip/Postal Code,PSČ
+State/Province,Štát/Provincia
+Street,Ulica
+Telephone,Telefón
+Coupon,Kupón
+Order Currency,Mena objednávky
+Order Discount,Zľava objednávky
+Order ID,ID objednávky
+Order Tax,Daň objednávky
+Order Total,Celková suma objednávky
+Shipping Amount,Suma dopravy
+Store Name,Názov obchodu
+Currency,Mena
+Store Code,Kód obchodu
+Store ID,ID obchodu
+Parameter,Parameter
+All Customer Groups,Všetky skupiny zákazníkov
+Ignored IPs (comma separated),Ignorované IP adresy (oddelené čiarkou)
+Requests from these IP addresses will not be tracked via Server Container.,Požiadavky z týchto IP adries nebudú sledované prostredníctvom Server Container.
+Display Product Price For,Zobraziť cenu produktu pre
+Custom Item-scoped Dimensions,Vlastné dimenzie na úrovni položky
+View Item List,Zobraziť zoznam položiek
+Maximum Number of Items in View Item List,Maximálny počet položiek v zobrazení zoznamu položiek
+Limits the number of products sent in the <strong>view_item_list</strong> event on category pages. Set to <strong>0</strong> or leave empty for no limit. Useful for preventing GA4 EVENT_TOO_LARGE errors on categories with many products.,Obmedzuje počet produktov odosielaných v udalosti <strong>view_item_list</strong> na stránkach kategórií. Nastavte na <strong>0</strong> alebo nechajte prázdne pre bez obmedzenia. Užitočné na predchádzanie chybám GA4 EVENT_TOO_LARGE v kategóriách s mnohými produktmi.
+Custom Event-scoped Dimensions,Vlastné dimenzie na úrovni udalosti
+Event-scoped Dimensions,Dimenzie na úrovni udalosti
+Dictionary successfully processed.,Slovník bol úspešne spracovaný.
+"<strong>Note</strong>: this option works only when default Magento Cookie Restriction Mode is enabled at <a href=""%1"" target=""_blank"">Stores > Configuration > General > Web > Default Cookie Settings</a>. If you don't use Magento Cookie Restriction Mode, or use any other tool to collect cookies, then GTM JavaScript will be loaded before consent ignoring the ""Load GTM Script Before Consent"" option.<br/><br/>Even if GTM JavaScript is loaded before customer`s consent, GTM still waits for consent to send user data related to advertising and analytics.","<strong>Poznámka</strong>: Táto možnosť funguje iba vtedy, keď je povolený predvolený režim obmedzenia súborov cookie Magento na adrese <a href=""%1"" target=""_blank"">Obchody > Konfigurácia > Všeobecné > Web > Predvolené nastavenia súborov cookie</a>. Ak nepoužívate režim obmedzenia súborov cookie Magento alebo používate iný nástroj na ich zber, JavaScript GTM sa načíta pred udelením súhlasu a bude ignorovaná možnosť ""Načítať skript GTM pred súhlasom"".<br/><br/>Aj keď je JavaScript GTM načítaný pred súhlasom zákazníka, GTM naďalej čaká na súhlas pred odoslaním používateľských údajov súvisiacich s reklamou a analýzou."

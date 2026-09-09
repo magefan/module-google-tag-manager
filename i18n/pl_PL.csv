@@ -1,0 +1,166 @@
+"<strong>Attention!</strong> Once you change and save the ""Web/Server Container"", ""Google Analytics 4"" or ""Google Ads"" settings, please don't forget to scroll down to the ""Export Container"" section and click the ""Generate JSON Container & Download File"" button to export container data. After you save the file, %1import it to your Google Tag Manager container.%2","<strong>Uwaga!</strong> Po zmianie i zapisaniu ustawień ""Kontenera Web/Server"", ""Google Analytics 4"" lub ""Google Ads"" nie zapomnij przewinąć w dół do sekcji ""Eksportuj kontener"" i kliknąć przycisku ""Generuj kontener JSON i pobierz plik"", aby wyeksportować dane kontenera. Po zapisaniu pliku %1zaimportuj go do swojego kontenera Google Tag Manager.%2"
+GA4 Measurement Protocol is not available while %1GTM Server Container%2 is enabled.,"GA4 Measurement Protocol jest niedostępny, gdy %1GTM Server Container%2 jest włączony."
+This option is available in <strong>%1</strong> plan only.,Ta opcja jest dostępna tylko w planie <strong>%1</strong>.
+This option is available in <strong>Plus or Extra</strong> plans only.,Ta opcja jest dostępna tylko w planach <strong>Plus lub Extra</strong>.
+Something went wrong while generating the file.,Podczas generowania pliku wystąpił błąd.
+--Please Select--,--Wybierz--
+Public ID,Publiczny ID
+Head Script and Body Noscript,Skrypt w nagłówku i Noscript w treści
+any,any
+Any status,Dowolny status
+Could not save the transaction: %1,Nie udało się zapisać transakcji: %1
+"Transaction with id ""%1"" does not exist.","Transakcja o id ""%1"" nie istnieje."
+Generate JSON Container & Download File,Generuj kontener JSON i pobierz plik
+"Once the JSON file is downloaded, upload it to %1 > Choose %2 Container > Admin > Import Container.",Po pobraniu pliku JSON wgraj go do %1 > Wybierz kontener %2 > Admin > Import Container.
+Available in Plus or Extra plans only' 'GTM Plus,Dostępne tylko w planach Plus lub Extra' 'GTM Plus
+Available in Extra plan only' 'GTM Extra,Dostępne tylko w planie Extra' 'GTM Extra
+Google Tag Manager Section,Sekcja Google Tag Manager
+Google Tag Manager and Analytics,Google Tag Manager i Analytics
+General,Ogólne
+Enable Extension,Włącz rozszerzenie
+Product Key,Klucz produktu
+Web Container,Kontener webowy
+Enable Web Container,Włącz kontener webowy
+Google Tag Manager Installation Method,Metoda instalacji Google Tag Manager
+Head Script,Skrypt w nagłówku
+Body Noscript,Noscript w treści
+Account ID,ID konta
+"<p>Please get the <a href=""https://tagmanager.google.com/"" title=""Google Tag Manager"" target=""_blank"">Google Tag Manager</a> account ID from the GTM Workspace URL path. E.g.<br/>
+                            <div style=""border: 1px dashed #5f5f5f;padding: 5px;background: #f4f4f4;white-space: pre-line;word-break: break-all;"">https://tagmanager.google.com/#/container/accounts/<strong>XXXXXXXXXX</strong>/containers/XXXXXXXXX</div></p>","<p>Pobierz ID konta <a href=""https://tagmanager.google.com/"" title=""Google Tag Manager"" target=""_blank"">Google Tag Manager</a> z adresu URL GTM Workspace. Np.<br/>
+                            <div style=""border: 1px dashed #5f5f5f;padding: 5px;background: #f4f4f4;white-space: pre-line;word-break: break-all;"">https://tagmanager.google.com/#/container/accounts/<strong>XXXXXXXXXX</strong>/containers/XXXXXXXXX</div></p>"
+Container ID,ID kontenera
+"<p>Please get the <a href=""https://tagmanager.google.com/"" title=""Google Tag Manager"" target=""_blank"">Google Tag Manager</a> container ID from the GTM Workspace URL path. E.g.<br/>
+                            <div style=""border: 1px dashed #5f5f5f;padding: 5px;background: #f4f4f4;white-space: pre-line;word-break: break-all;"">https://tagmanager.google.com/#/container/accounts/XXXXXXXXXX/containers/<strong>XXXXXXXXX</strong></div></p>","<p>Pobierz ID kontenera <a href=""https://tagmanager.google.com/"" title=""Google Tag Manager"" target=""_blank"">Google Tag Manager</a> z adresu URL GTM Workspace. Np.<br/>
+                            <div style=""border: 1px dashed #5f5f5f;padding: 5px;background: #f4f4f4;white-space: pre-line;word-break: break-all;"">https://tagmanager.google.com/#/container/accounts/XXXXXXXXXX/containers/<strong>XXXXXXXXX</strong></div></p>"
+Enable Google Tag Gateway (GTM Extra),Włącz Google Tag Gateway (GTM Extra)
+"We recommend Google tag gateway for the most durable tag configuration. Read more about  <a href=""https://developers.google.com/tag-platform/tag-manager/gateway/setup-guide?setup=manual"" title=""Google Tag Gateway"" target=""_blank"">Google tag gateway</a>.","Zalecamy Google tag gateway dla najbardziej niezawodnej konfiguracji tagów. Dowiedz się więcej o <a href=""https://developers.google.com/tag-platform/tag-manager/gateway/setup-guide?setup=manual"" title=""Google Tag Gateway"" target=""_blank"">Google tag gateway</a>."
+Server Container (GTM Extra),Kontener serwerowy (GTM Extra)
+Enable Server Container,Włącz kontener serwerowy
+"<div class=""default_loader_mfgtm_js_example"">
+                        E.g. <strong>GTM-XXXXXXX</strong><br/>","<div class=""default_loader_mfgtm_js_example"">
+                        Np. <strong>GTM-XXXXXXX</strong><br/>"
+Tag Server Url,URL serwera tagów
+E.g. <strong>https://server.domain</strong><br/>,Np. <strong>https://server.domain</strong><br/>
+Headless Storefront,Headless sklep
+"Please select ""Yes"" if you have a PWA storefront.","Wybierz ""Tak"", jeśli masz sklep PWA."
+Track Missing Purchase Events Only,Śledź tylko brakujące zdarzenia zakupu
+"Please select ""Yes"" if you would like to use GTM Server Container to track missing purchase events only.","Wybierz ""Tak"", jeśli chcesz używać GTM Server Container tylko do śledzenia brakujących zdarzeń zakupu."
+Debug View / Preview,Widok debugowania / Podgląd
+Enable,Włącz
+X-Gtm-Server-Preview HTTP Header (optional),Nagłówek HTTP X-Gtm-Server-Preview (opcjonalny)
+"You can get the X-Gtm-Server-Preview value in the <a href=""https://tagmanager.google.com/"" title=""Google Tag Manager"" target=""_blank"">Google Tag Manager</a> container >
+                                Preview > &#10247; > Send requests manually.<br/>
+                                This value is used for debugging and the ability to view events in the preview mode of Google Tag Manager.<br/>
+                                <strong>Important!</strong> This value is changed by Google from time-to-time, before preview, please double check if the value is correct.","Wartość X-Gtm-Server-Preview możesz uzyskać w kontenerze <a href=""https://tagmanager.google.com/"" title=""Google Tag Manager"" target=""_blank"">Google Tag Manager</a> >
+                                Preview > &#10247; > Send requests manually.<br/>
+                                Ta wartość służy do debugowania i możliwości przeglądania zdarzeń w trybie podglądu Google Tag Manager.<br/>
+                                <strong>Ważne!</strong> Ta wartość jest od czasu do czasu zmieniana przez Google – przed podglądem sprawdź, czy wartość jest prawidłowa."
+Allowed IPs (comma separated),Dozwolone adresy IP (oddzielone przecinkami)
+Leave empty for access from any location.,"Pozostaw puste, aby umożliwić dostęp z dowolnego miejsca."
+Google Analytics 4,Google Analytics 4
+Measurement ID,ID pomiaru
+"<p>Please get the measurement ID from the Stream details page (<a href=""https://analytics.google.com/analytics/web/"" title=""Google Analitics"" target=""_blank"" rel=""nofollow noopener"">Google Analytics</a> > Admin > Data Streams).</p>
+                            <p>E.g. G-XXXXXXXXXX","<p>Pobierz ID pomiaru ze strony szczegółów strumienia (<a href=""https://analytics.google.com/analytics/web/"" title=""Google Analitics"" target=""_blank"" rel=""nofollow noopener"">Google Analytics</a> > Admin > Data Streams).</p>
+                            <p>Np. G-XXXXXXXXXX"
+Events,Zdarzenia
+Measurement Protocol (GTM Extra),Measurement Protocol (GTM Extra)
+Enabled,Włączono
+"The <a href=""https://developers.google.com/analytics/devguides/collection/protocol/ga4"" target=""_blank"" rel=""nofollow noopener"" title=""Measurement Protocol (Google Analytics 4)"">Google Analytics Measurement Protocol</a> enables server-side GA4 tracking. You can use it to track missing purchase events.","<a href=""https://developers.google.com/analytics/devguides/collection/protocol/ga4"" target=""_blank"" rel=""nofollow noopener"" title=""Measurement Protocol (Google Analytics 4)"">Google Analytics Measurement Protocol</a> umożliwia śledzenie GA4 po stronie serwera. Możesz go użyć do śledzenia brakujących zdarzeń zakupu."
+API Secret,Klucz tajny API
+"Required. An API Secret that is generated through the Google Analytics UI.<br/>
+
+To create a new secret, navigate in the
+<a href=""https://analytics.google.com/analytics/web/"" title=""Google Analitics"" target=""_blank"" rel=""nofollow noopener"">Google Analytics</a> > Admin > Data Streams > choose your stream > Measurement Protocol > Create.","Wymagane. Klucz tajny API generowany za pomocą interfejsu Google Analytics.<br/>
+
+Aby utworzyć nowy klucz tajny, przejdź do
+<a href=""https://analytics.google.com/analytics/web/"" title=""Google Analitics"" target=""_blank"" rel=""nofollow noopener"">Google Analytics</a> > Admin > Data Streams > wybierz swój strumień > Measurement Protocol > Create."
+Google Ads (GTM Plus),Google Ads (GTM Plus)
+Tag ID,ID tagu
+"<p>This option is required if you would like to use Google Ads. <a href=""https://support.google.com/tagmanager/answer/12002338#Tag"" title=""Where to find Tag ID?"" target=""_blank"" rel=""nofollow noopener"">Where to find Tag ID?</a></p>
+                            <p>E.g. AW-XXXXXXXXXXX","<p>Ta opcja jest wymagana, jeśli chcesz używać Google Ads. <a href=""https://support.google.com/tagmanager/answer/12002338#Tag"" title=""Gdzie znaleźć ID tagu?"" target=""_blank"" rel=""nofollow noopener"">Gdzie znaleźć ID tagu?</a></p>
+                            <p>Np. AW-XXXXXXXXXXX"
+Conversion Tracking,Śledzenie konwersji
+Purchase,Zakup
+Conversion ID,ID konwersji
+"<a href=""https://magefan.com/magento-2-google-tag-manager/conversion-tracking#step-2-get-conversion-id-and-conversion-label"" target=""_blank"" rel=""nofollow noopener"" title=""Where to find Google Ads Conversion ID"">Where to find Conversion ID?</a>","<a href=""https://magefan.com/magento-2-google-tag-manager/conversion-tracking#step-2-get-conversion-id-and-conversion-label"" target=""_blank"" rel=""nofollow noopener"" title=""Gdzie znaleźć ID konwersji Google Ads"">Gdzie znaleźć ID konwersji?</a>"
+Conversion Label,Etykieta konwersji
+"<a href=""https://magefan.com/magento-2-google-tag-manager/conversion-tracking#step-2-get-conversion-id-and-conversion-label"" target=""_blank"" rel=""nofollow noopener"" title=""Where to find Google Ads Conversion Label"">Where to find Conversion Label?</a>","<a href=""https://magefan.com/magento-2-google-tag-manager/conversion-tracking#step-2-get-conversion-id-and-conversion-label"" target=""_blank"" rel=""nofollow noopener"" title=""Gdzie znaleźć etykietę konwersji Google Ads"">Gdzie znaleźć etykietę konwersji?</a>"
+Cart Data,Dane koszyka
+"You can submit cart data (sold products,their quantity, and price) for sale conversions to get cart conversions reporting in Google Ads.","Możesz przesyłać dane koszyka (sprzedane produkty, ich ilość i cenę) dla konwersji sprzedaży, aby uzyskać raporty konwersji koszyka w Google Ads."
+Merchant ID,ID sprzedawcy
+The Merchant Center ID where your items are uploaded.,"ID Merchant Center, do którego przesłano Twoje produkty."
+Feed Country,Kraj feedu
+"The country associated with the feed where your items are uploaded. <br> <a href=""http://www.unicode.org/repos/cldr/tags/latest/common/main/en.xml"" target=""_blank"">Use CLDR territory codes</a>.","Kraj powiązany z feedem, do którego przesłano Twoje produkty. <br> <a href=""http://www.unicode.org/repos/cldr/tags/latest/common/main/en.xml"" target=""_blank"">Użyj kodów terytoriów CLDR</a>."
+Feed Language,Język feedu
+"The language associated with the feed where your items are uploaded. <br> <a href=""http://www.unicode.org/repos/cldr/tags/latest/common/main/en.xml"" target=""_blank"">Use CLDR territory codes</a>.","Język powiązany z feedem, do którego przesłano Twoje produkty. <br> <a href=""http://www.unicode.org/repos/cldr/tags/latest/common/main/en.xml"" target=""_blank"">Użyj kodów terytoriów CLDR</a>."
+Remarketing,Remarketing
+"<a href=""https://support.google.com/tagmanager/answer/6106960"" target=""_blank"" rel=""nofollow noopener"" title=""Where to find Google Dynamic Remarketing Conversion ID"">Where to find Conversion ID?</a>","<a href=""https://support.google.com/tagmanager/answer/6106960"" target=""_blank"" rel=""nofollow noopener"" title=""Gdzie znaleźć ID konwersji Google Dynamic Remarketing"">Gdzie znaleźć ID konwersji?</a>"
+"<a href=""https://support.google.com/tagmanager/answer/6106960"" target=""_blank"" rel=""nofollow noopener"" title=""Where to find Google Dynamic Remarketing Conversion Label"">Where to find Conversion Label?</a>","<a href=""https://support.google.com/tagmanager/answer/6106960"" target=""_blank"" rel=""nofollow noopener"" title=""Gdzie znaleźć etykietę konwersji Google Dynamic Remarketing"">Gdzie znaleźć etykietę konwersji?</a>"
+Product Attributes Mapping,Mapowanie atrybutów produktów
+Product Identifier,Identyfikator produktu
+Brand Identifier,Identyfikator marki
+Include Categories,Uwzględnij kategorie
+"<strong class=""colorRed"">Warning!</strong> Enabling this option may cause the performance impact.","<strong class=""colorRed"">Uwaga!</strong> Włączenie tej opcji może wpłynąć na wydajność."
+Include Shipping In Purchase Value,Uwzględnij dostawę w wartości zakupu
+"If enabled, shipping amount will be included into purchase value (the monetary value of the event).","Jeśli włączone, kwota dostawy zostanie uwzględniona w wartości zakupu (wartość pieniężna zdarzenia)."
+Include Tax In Purchase Value,Uwzględnij podatek w wartości zakupu
+"If enabled, TAX price amount will be included into purchase value (the monetary value of the event).","Jeśli włączone, kwota podatku zostanie uwzględniona w wartości zakupu (wartość pieniężna zdarzenia)."
+Track Admin Orders (GTM Extra),Śledź zamówienia z panelu administracyjnego (GTM Extra)
+Allowed Order Status (GTM Extra),Dozwolone statusy zamówień (GTM Extra)
+Page Speed Optimization,Optymalizacja szybkości strony
+Enable Deferred Script Load,Włącz opóźnione ładowanie skryptów
+"If enabled Google Tag Manager JavaScript will be loaded only after users first click, scroll, or mouse touch. You can enable it for better page speed performance.","Jeśli włączone, JavaScript Google Tag Manager będzie ładowany dopiero po pierwszym kliknięciu, przewinięciu lub dotyku myszy przez użytkownika. Możesz to włączyć dla lepszej wydajności szybkości strony."
+Third-Party Google Analytics and Google Ads,Zewnętrzne Google Analytics i Google Ads
+"If disabled, Magefan Google Tag Manager Extension prevents the execution of default Magento and custom JavaScripts for Google Analytics, Google Ads, and GTM. Please note that enabling this option can lead to event duplications and double tracking.","Jeśli wyłączone, rozszerzenie Magefan Google Tag Manager uniemożliwia wykonanie domyślnych Magento i niestandardowych JavaScriptów dla Google Analytics, Google Ads i GTM. Należy pamiętać, że włączenie tej opcji może prowadzić do duplikacji zdarzeń i podwójnego śledzenia."
+GDPR/CCPA/LGPD (Customer Data Protection Regulation),GDPR/CCPA/LGPD (Rozporządzenie o ochronie danych klientów)
+Enable Google Consent Mode,Włącz tryb zgody Google
+Load GTM Script Before Consent,Załaduj skrypt GTM przed udzieleniem zgody
+Export Web Container,Eksportuj kontener webowy
+Export Server Container,Eksportuj kontener serwerowy
+<p>Only orders with this status will be tracked.</p><p><strong>Note:</strong> This option will be ignored if the GTM Server Container and the Measurement Protocol are disabled.</p>,"<p>Śledzone będą tylko zamówienia z tym statusem.</p><p><strong>Uwaga:</strong> Ta opcja zostanie zignorowana, jeśli GTM Server Container i Measurement Protocol są wyłączone.</p>"
+Could not save the session: %1,Nie udało się zapisać sesji: %1
+Could not delete the Session: %1,Nie udało się usunąć sesji: %1
+"To generate a JSON container, please enable the extension first.","Aby wygenerować kontener JSON, najpierw włącz rozszerzenie."
+Dimension Name,Nazwa wymiaru
+Product Attribute,Atrybut produktu
+Add,Dodaj
+-- Please Select --,-- Proszę wybrać --
+Product,Produkt
+Order,Zamówienie
+Store,Sklep
+Customer,Klient
+Address,Adres
+City,Miasto
+Country Id,ID kraju
+Email,Email
+Fax,Fax
+First name,Imię
+Last name,Nazwisko
+Zip/Postal Code,Kod pocztowy
+State/Province,Stan/Województwo
+Street,Ulica
+Telephone,Telefon
+Coupon,Kupon
+Order Currency,Waluta zamówienia
+Order Discount,Rabat zamówienia
+Order ID,ID zamówienia
+Order Tax,Podatek zamówienia
+Order Total,Suma zamówienia
+Shipping Amount,Kwota wysyłki
+Store Name,Nazwa sklepu
+Currency,Waluta
+Store Code,Kod sklepu
+Store ID,ID sklepu
+Parameter,Parametr
+All Customer Groups,Wszystkie grupy klientów
+Ignored IPs (comma separated),Ignorowane adresy IP (oddzielone przecinkami)
+Requests from these IP addresses will not be tracked via Server Container.,Żądania z tych adresów IP nie będą śledzone za pośrednictwem Server Container.
+Display Product Price For,Wyświetl cenę produktu dla
+Custom Item-scoped Dimensions,Niestandardowe wymiary na poziomie elementu
+View Item List,Wyświetl listę elementów
+Maximum Number of Items in View Item List,Maksymalna liczba elementów na liście wyświetlanych elementów
+Limits the number of products sent in the <strong>view_item_list</strong> event on category pages. Set to <strong>0</strong> or leave empty for no limit. Useful for preventing GA4 EVENT_TOO_LARGE errors on categories with many products.,Ogranicza liczbę produktów wysyłanych w zdarzeniu <strong>view_item_list</strong> na stronach kategorii. Ustaw na <strong>0</strong> lub pozostaw puste dla braku limitu. Przydatne do zapobiegania błędom GA4 EVENT_TOO_LARGE w kategoriach z wieloma produktami.
+Custom Event-scoped Dimensions,Niestandardowe wymiary na poziomie zdarzenia
+Event-scoped Dimensions,Wymiary na poziomie zdarzenia
+Dictionary successfully processed.,Słownik został pomyślnie przetworzony.
+"<strong>Note</strong>: this option works only when default Magento Cookie Restriction Mode is enabled at <a href=""%1"" target=""_blank"">Stores > Configuration > General > Web > Default Cookie Settings</a>. If you don't use Magento Cookie Restriction Mode, or use any other tool to collect cookies, then GTM JavaScript will be loaded before consent ignoring the ""Load GTM Script Before Consent"" option.<br/><br/>Even if GTM JavaScript is loaded before customer`s consent, GTM still waits for consent to send user data related to advertising and analytics.","<strong>Uwaga</strong>: Ta opcja działa tylko wtedy, gdy domyślny tryb ograniczania plików cookie Magento jest włączony pod adresem <a href=""%1"" target=""_blank"">Sklepy > Konfiguracja > Ogólne > Sieć > Domyślne ustawienia plików cookie</a>. Jeśli nie używasz trybu ograniczania plików cookie Magento lub używasz innego narzędzia do zbierania plików cookie, JavaScript GTM zostanie załadowany przed wyrażeniem zgody, ignorując opcję ""Załaduj skrypt GTM przed wyrażeniem zgody"".<br/><br/>Nawet jeśli JavaScript GTM zostanie załadowany przed wyrażeniem zgody przez klienta, GTM nadal czeka na zgodę przed wysłaniem danych użytkownika związanych z reklamą i analityką."

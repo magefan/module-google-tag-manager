@@ -1,0 +1,166 @@
+"<strong>Attention!</strong> Once you change and save the ""Web/Server Container"", ""Google Analytics 4"" or ""Google Ads"" settings, please don't forget to scroll down to the ""Export Container"" section and click the ""Generate JSON Container & Download File"" button to export container data. After you save the file, %1import it to your Google Tag Manager container.%2","<strong>Προσοχή!</strong> Μόλις αλλάξετε και αποθηκεύσετε τις ρυθμίσεις «Κοντέινερ Web/Διακομιστή», «Google Analytics 4» ή «Google Ads», μην ξεχάσετε να μετακινηθείτε προς τα κάτω στην ενότητα «Εξαγωγή κοντέινερ» και να κάνετε κλικ στο κουμπί «Δημιουργία κοντέινερ JSON και λήψη αρχείου» για εξαγωγή δεδομένων κοντέινερ. Αφού αποθηκεύσετε το αρχείο, %1εισαγάγετέ το στο κοντέινερ Google Tag Manager.%2"
+GA4 Measurement Protocol is not available while %1GTM Server Container%2 is enabled.,Το GA4 Measurement Protocol δεν είναι διαθέσιμο ενώ το %1GTM Server Container%2 είναι ενεργοποιημένο.
+This option is available in <strong>%1</strong> plan only.,Αυτή η επιλογή είναι διαθέσιμη μόνο στο πλάνο <strong>%1</strong>.
+This option is available in <strong>Plus or Extra</strong> plans only.,Αυτή η επιλογή είναι διαθέσιμη μόνο στα πλάνα <strong>Plus ή Extra</strong>.
+Something went wrong while generating the file.,Παρουσιάστηκε σφάλμα κατά τη δημιουργία του αρχείου.
+--Please Select--,--Παρακαλώ επιλέξτε--
+Public ID,Δημόσιο ID
+Head Script and Body Noscript,Σενάριο head και Noscript body
+any,any
+Any status,Οποιαδήποτε κατάσταση
+Could not save the transaction: %1,Δεν ήταν δυνατή η αποθήκευση της συναλλαγής: %1
+"Transaction with id ""%1"" does not exist.",Η συναλλαγή με id «%1» δεν υπάρχει.
+Generate JSON Container & Download File,Δημιουργία κοντέινερ JSON και λήψη αρχείου
+"Once the JSON file is downloaded, upload it to %1 > Choose %2 Container > Admin > Import Container.","Μετά τη λήψη του αρχείου JSON, ανεβάστε το στο %1 > Επιλέξτε κοντέινερ %2 > Admin > Import Container."
+Available in Plus or Extra plans only' 'GTM Plus,Διαθέσιμο μόνο σε πλάνα Plus ή Extra' 'GTM Plus
+Available in Extra plan only' 'GTM Extra,Διαθέσιμο μόνο στο πλάνο Extra' 'GTM Extra
+Google Tag Manager Section,Ενότητα Google Tag Manager
+Google Tag Manager and Analytics,Google Tag Manager και Analytics
+General,Γενικά
+Enable Extension,Ενεργοποίηση επέκτασης
+Product Key,Κλειδί προϊόντος
+Web Container,Κοντέινερ Web
+Enable Web Container,Ενεργοποίηση κοντέινερ Web
+Google Tag Manager Installation Method,Μέθοδος εγκατάστασης Google Tag Manager
+Head Script,Σενάριο head
+Body Noscript,Noscript body
+Account ID,ID λογαριασμού
+"<p>Please get the <a href=""https://tagmanager.google.com/"" title=""Google Tag Manager"" target=""_blank"">Google Tag Manager</a> account ID from the GTM Workspace URL path. E.g.<br/>
+                            <div style=""border: 1px dashed #5f5f5f;padding: 5px;background: #f4f4f4;white-space: pre-line;word-break: break-all;"">https://tagmanager.google.com/#/container/accounts/<strong>XXXXXXXXXX</strong>/containers/XXXXXXXXX</div></p>","<p>Λάβετε το ID λογαριασμού του <a href=""https://tagmanager.google.com/"" title=""Google Tag Manager"" target=""_blank"">Google Tag Manager</a> από τη διαδρομή URL του GTM Workspace. Π.χ.<br/>
+                            <div style=""border: 1px dashed #5f5f5f;padding: 5px;background: #f4f4f4;white-space: pre-line;word-break: break-all;"">https://tagmanager.google.com/#/container/accounts/<strong>XXXXXXXXXX</strong>/containers/XXXXXXXXX</div></p>"
+Container ID,ID κοντέινερ
+"<p>Please get the <a href=""https://tagmanager.google.com/"" title=""Google Tag Manager"" target=""_blank"">Google Tag Manager</a> container ID from the GTM Workspace URL path. E.g.<br/>
+                            <div style=""border: 1px dashed #5f5f5f;padding: 5px;background: #f4f4f4;white-space: pre-line;word-break: break-all;"">https://tagmanager.google.com/#/container/accounts/XXXXXXXXXX/containers/<strong>XXXXXXXXX</strong></div></p>","<p>Λάβετε το ID κοντέινερ του <a href=""https://tagmanager.google.com/"" title=""Google Tag Manager"" target=""_blank"">Google Tag Manager</a> από τη διαδρομή URL του GTM Workspace. Π.χ.<br/>
+                            <div style=""border: 1px dashed #5f5f5f;padding: 5px;background: #f4f4f4;white-space: pre-line;word-break: break-all;"">https://tagmanager.google.com/#/container/accounts/XXXXXXXXXX/containers/<strong>XXXXXXXXX</strong></div></p>"
+Enable Google Tag Gateway (GTM Extra),Ενεργοποίηση Google Tag Gateway (GTM Extra)
+"We recommend Google tag gateway for the most durable tag configuration. Read more about  <a href=""https://developers.google.com/tag-platform/tag-manager/gateway/setup-guide?setup=manual"" title=""Google Tag Gateway"" target=""_blank"">Google tag gateway</a>.","Συνιστούμε το Google tag gateway για την πιο αξιόπιστη διαμόρφωση ετικετών. Διαβάστε περισσότερα για το <a href=""https://developers.google.com/tag-platform/tag-manager/gateway/setup-guide?setup=manual"" title=""Google Tag Gateway"" target=""_blank"">Google tag gateway</a>."
+Server Container (GTM Extra),Κοντέινερ διακομιστή (GTM Extra)
+Enable Server Container,Ενεργοποίηση κοντέινερ διακομιστή
+"<div class=""default_loader_mfgtm_js_example"">
+                        E.g. <strong>GTM-XXXXXXX</strong><br/>","<div class=""default_loader_mfgtm_js_example"">
+                        Π.χ. <strong>GTM-XXXXXXX</strong><br/>"
+Tag Server Url,URL διακομιστή ετικετών
+E.g. <strong>https://server.domain</strong><br/>,Π.χ. <strong>https://server.domain</strong><br/>
+Headless Storefront,Headless κατάστημα
+"Please select ""Yes"" if you have a PWA storefront.",Επιλέξτε «Ναι» εάν έχετε κατάστημα PWA.
+Track Missing Purchase Events Only,Παρακολούθηση μόνο των ελλειπόντων συμβάντων αγοράς
+"Please select ""Yes"" if you would like to use GTM Server Container to track missing purchase events only.",Επιλέξτε «Ναι» εάν θέλετε να χρησιμοποιήσετε το GTM Server Container μόνο για παρακολούθηση ελλειπόντων συμβάντων αγοράς.
+Debug View / Preview,Debug View / Preview
+Enable,Ενεργοποίηση
+X-Gtm-Server-Preview HTTP Header (optional),HTTP κεφαλίδα X-Gtm-Server-Preview (προαιρετικό)
+"You can get the X-Gtm-Server-Preview value in the <a href=""https://tagmanager.google.com/"" title=""Google Tag Manager"" target=""_blank"">Google Tag Manager</a> container >
+                                Preview > &#10247; > Send requests manually.<br/>
+                                This value is used for debugging and the ability to view events in the preview mode of Google Tag Manager.<br/>
+                                <strong>Important!</strong> This value is changed by Google from time-to-time, before preview, please double check if the value is correct.","Μπορείτε να λάβετε την τιμή X-Gtm-Server-Preview στο κοντέινερ <a href=""https://tagmanager.google.com/"" title=""Google Tag Manager"" target=""_blank"">Google Tag Manager</a> >
+                                Preview > &#10247; > Send requests manually.<br/>
+                                Αυτή η τιμή χρησιμοποιείται για εντοπισμό σφαλμάτων και προβολή συμβάντων στη λειτουργία προεπισκόπησης του Google Tag Manager.<br/>
+                                <strong>Σημαντικό!</strong> Αυτή η τιμή αλλάζει κατά καιρούς από την Google — πριν από την προεπισκόπηση, ελέγξτε αν η τιμή είναι σωστή."
+Allowed IPs (comma separated),Επιτρεπόμενες διευθύνσεις IP (διαχωρισμένες με κόμμα)
+Leave empty for access from any location.,Αφήστε κενό για πρόσβαση από οποιαδήποτε τοποθεσία.
+Google Analytics 4,Google Analytics 4
+Measurement ID,ID μέτρησης
+"<p>Please get the measurement ID from the Stream details page (<a href=""https://analytics.google.com/analytics/web/"" title=""Google Analitics"" target=""_blank"" rel=""nofollow noopener"">Google Analytics</a> > Admin > Data Streams).</p>
+                            <p>E.g. G-XXXXXXXXXX","<p>Λάβετε το ID μέτρησης από τη σελίδα λεπτομερειών ροής (<a href=""https://analytics.google.com/analytics/web/"" title=""Google Analitics"" target=""_blank"" rel=""nofollow noopener"">Google Analytics</a> > Admin > Data Streams).</p>
+                            <p>Π.χ. G-XXXXXXXXXX"
+Events,Συμβάντα
+Measurement Protocol (GTM Extra),Measurement Protocol (GTM Extra)
+Enabled,Ενεργοποιημένο
+"The <a href=""https://developers.google.com/analytics/devguides/collection/protocol/ga4"" target=""_blank"" rel=""nofollow noopener"" title=""Measurement Protocol (Google Analytics 4)"">Google Analytics Measurement Protocol</a> enables server-side GA4 tracking. You can use it to track missing purchase events.","Το <a href=""https://developers.google.com/analytics/devguides/collection/protocol/ga4"" target=""_blank"" rel=""nofollow noopener"" title=""Measurement Protocol (Google Analytics 4)"">Google Analytics Measurement Protocol</a> επιτρέπει την παρακολούθηση GA4 από την πλευρά του διακομιστή. Μπορείτε να το χρησιμοποιήσετε για παρακολούθηση ελλειπόντων συμβάντων αγοράς."
+API Secret,Μυστικό API
+"Required. An API Secret that is generated through the Google Analytics UI.<br/>
+
+To create a new secret, navigate in the
+<a href=""https://analytics.google.com/analytics/web/"" title=""Google Analitics"" target=""_blank"" rel=""nofollow noopener"">Google Analytics</a> > Admin > Data Streams > choose your stream > Measurement Protocol > Create.","Απαιτείται. Ένα μυστικό API που δημιουργείται μέσω του περιβάλλοντος εργασίας Google Analytics.<br/>
+
+Για να δημιουργήσετε ένα νέο μυστικό, μεταβείτε στο
+<a href=""https://analytics.google.com/analytics/web/"" title=""Google Analitics"" target=""_blank"" rel=""nofollow noopener"">Google Analytics</a> > Admin > Data Streams > επιλέξτε ροή > Measurement Protocol > Create."
+Google Ads (GTM Plus),Google Ads (GTM Plus)
+Tag ID,ID ετικέτας
+"<p>This option is required if you would like to use Google Ads. <a href=""https://support.google.com/tagmanager/answer/12002338#Tag"" title=""Where to find Tag ID?"" target=""_blank"" rel=""nofollow noopener"">Where to find Tag ID?</a></p>
+                            <p>E.g. AW-XXXXXXXXXXX","<p>Αυτή η επιλογή απαιτείται εάν θέλετε να χρησιμοποιήσετε το Google Ads. <a href=""https://support.google.com/tagmanager/answer/12002338#Tag"" title=""Πού να βρείτε το ID ετικέτας;"" target=""_blank"" rel=""nofollow noopener"">Πού να βρείτε το ID ετικέτας;</a></p>
+                            <p>Π.χ. AW-XXXXXXXXXXX"
+Conversion Tracking,Παρακολούθηση μετατροπών
+Purchase,Αγορά
+Conversion ID,ID μετατροπής
+"<a href=""https://magefan.com/magento-2-google-tag-manager/conversion-tracking#step-2-get-conversion-id-and-conversion-label"" target=""_blank"" rel=""nofollow noopener"" title=""Where to find Google Ads Conversion ID"">Where to find Conversion ID?</a>","<a href=""https://magefan.com/magento-2-google-tag-manager/conversion-tracking#step-2-get-conversion-id-and-conversion-label"" target=""_blank"" rel=""nofollow noopener"" title=""Πού να βρείτε το ID μετατροπής Google Ads"">Πού να βρείτε το ID μετατροπής;</a>"
+Conversion Label,Ετικέτα μετατροπής
+"<a href=""https://magefan.com/magento-2-google-tag-manager/conversion-tracking#step-2-get-conversion-id-and-conversion-label"" target=""_blank"" rel=""nofollow noopener"" title=""Where to find Google Ads Conversion Label"">Where to find Conversion Label?</a>","<a href=""https://magefan.com/magento-2-google-tag-manager/conversion-tracking#step-2-get-conversion-id-and-conversion-label"" target=""_blank"" rel=""nofollow noopener"" title=""Πού να βρείτε την ετικέτα μετατροπής Google Ads"">Πού να βρείτε την ετικέτα μετατροπής;</a>"
+Cart Data,Δεδομένα καλαθιού
+"You can submit cart data (sold products,their quantity, and price) for sale conversions to get cart conversions reporting in Google Ads.","Μπορείτε να υποβάλετε δεδομένα καλαθιού (πωλούμενα προϊόντα, ποσότητά τους και τιμή) για μετατροπές πωλήσεων και να λαμβάνετε αναφορές μετατροπών καλαθιού στο Google Ads."
+Merchant ID,ID εμπόρου
+The Merchant Center ID where your items are uploaded.,Το ID Merchant Center όπου ανεβαίνουν τα είδη σας.
+Feed Country,Χώρα τροφοδοσίας
+"The country associated with the feed where your items are uploaded. <br> <a href=""http://www.unicode.org/repos/cldr/tags/latest/common/main/en.xml"" target=""_blank"">Use CLDR territory codes</a>.","Η χώρα που σχετίζεται με την τροφοδοσία όπου ανεβαίνουν τα είδη σας. <br> <a href=""http://www.unicode.org/repos/cldr/tags/latest/common/main/en.xml"" target=""_blank"">Χρησιμοποιήστε κωδικούς εδάφους CLDR</a>."
+Feed Language,Γλώσσα τροφοδοσίας
+"The language associated with the feed where your items are uploaded. <br> <a href=""http://www.unicode.org/repos/cldr/tags/latest/common/main/en.xml"" target=""_blank"">Use CLDR territory codes</a>.","Η γλώσσα που σχετίζεται με την τροφοδοσία όπου ανεβαίνουν τα είδη σας. <br> <a href=""http://www.unicode.org/repos/cldr/tags/latest/common/main/en.xml"" target=""_blank"">Χρησιμοποιήστε κωδικούς εδάφους CLDR</a>."
+Remarketing,Remarketing
+"<a href=""https://support.google.com/tagmanager/answer/6106960"" target=""_blank"" rel=""nofollow noopener"" title=""Where to find Google Dynamic Remarketing Conversion ID"">Where to find Conversion ID?</a>","<a href=""https://support.google.com/tagmanager/answer/6106960"" target=""_blank"" rel=""nofollow noopener"" title=""Πού να βρείτε το ID μετατροπής Google Dynamic Remarketing"">Πού να βρείτε το ID μετατροπής;</a>"
+"<a href=""https://support.google.com/tagmanager/answer/6106960"" target=""_blank"" rel=""nofollow noopener"" title=""Where to find Google Dynamic Remarketing Conversion Label"">Where to find Conversion Label?</a>","<a href=""https://support.google.com/tagmanager/answer/6106960"" target=""_blank"" rel=""nofollow noopener"" title=""Πού να βρείτε την ετικέτα μετατροπής Google Dynamic Remarketing"">Πού να βρείτε την ετικέτα μετατροπής;</a>"
+Product Attributes Mapping,Αντιστοίχιση χαρακτηριστικών προϊόντων
+Product Identifier,Αναγνωριστικό προϊόντος
+Brand Identifier,Αναγνωριστικό μάρκας
+Include Categories,Συμπερίληψη κατηγοριών
+"<strong class=""colorRed"">Warning!</strong> Enabling this option may cause the performance impact.","<strong class=""colorRed"">Προειδοποίηση!</strong> Η ενεργοποίηση αυτής της επιλογής ενδέχεται να επηρεάσει την απόδοση."
+Include Shipping In Purchase Value,Συμπερίληψη αποστολής στην αξία αγοράς
+"If enabled, shipping amount will be included into purchase value (the monetary value of the event).","Εάν είναι ενεργοποιημένο, το ποσό αποστολής θα συμπεριληφθεί στην αξία αγοράς (η χρηματική αξία του συμβάντος)."
+Include Tax In Purchase Value,Συμπερίληψη φόρου στην αξία αγοράς
+"If enabled, TAX price amount will be included into purchase value (the monetary value of the event).","Εάν είναι ενεργοποιημένο, το ποσό ΦΠΑ θα συμπεριληφθεί στην αξία αγοράς (η χρηματική αξία του συμβάντος)."
+Track Admin Orders (GTM Extra),Παρακολούθηση παραγγελιών από διαχειριστή (GTM Extra)
+Allowed Order Status (GTM Extra),Επιτρεπόμενες καταστάσεις παραγγελιών (GTM Extra)
+Page Speed Optimization,Βελτιστοποίηση ταχύτητας σελίδας
+Enable Deferred Script Load,Ενεργοποίηση αναβαλλόμενης φόρτωσης σεναρίων
+"If enabled Google Tag Manager JavaScript will be loaded only after users first click, scroll, or mouse touch. You can enable it for better page speed performance.","Εάν είναι ενεργοποιημένο, το JavaScript του Google Tag Manager θα φορτώνεται μόνο μετά το πρώτο κλικ, κύλιση ή αφή ποντικιού του χρήστη. Μπορείτε να το ενεργοποιήσετε για καλύτερη ταχύτητα σελίδας."
+Third-Party Google Analytics and Google Ads,Google Analytics και Google Ads τρίτων
+"If disabled, Magefan Google Tag Manager Extension prevents the execution of default Magento and custom JavaScripts for Google Analytics, Google Ads, and GTM. Please note that enabling this option can lead to event duplications and double tracking.","Εάν είναι απενεργοποιημένο, η επέκταση Magefan Google Tag Manager αποτρέπει την εκτέλεση προεπιλεγμένων Magento και προσαρμοσμένων JavaScript για Google Analytics, Google Ads και GTM. Σημειώστε ότι η ενεργοποίηση αυτής της επιλογής μπορεί να οδηγήσει σε διπλασιασμό συμβάντων και διπλή παρακολούθηση."
+GDPR/CCPA/LGPD (Customer Data Protection Regulation),GDPR/CCPA/LGPD (Κανονισμός προστασίας δεδομένων πελατών)
+Enable Google Consent Mode,Ενεργοποίηση λειτουργίας συγκατάθεσης Google
+Load GTM Script Before Consent,Φόρτωση σεναρίου GTM πριν από τη συγκατάθεση
+Export Web Container,Εξαγωγή κοντέινερ Web
+Export Server Container,Εξαγωγή κοντέινερ διακομιστή
+<p>Only orders with this status will be tracked.</p><p><strong>Note:</strong> This option will be ignored if the GTM Server Container and the Measurement Protocol are disabled.</p>,<p>Θα παρακολουθούνται μόνο παραγγελίες με αυτήν την κατάσταση.</p><p><strong>Σημείωση:</strong> Αυτή η επιλογή θα αγνοηθεί εάν το GTM Server Container και το Measurement Protocol είναι απενεργοποιημένα.</p>
+Could not save the session: %1,Δεν ήταν δυνατή η αποθήκευση της συνεδρίας: %1
+Could not delete the Session: %1,Δεν ήταν δυνατή η διαγραφή της συνεδρίας: %1
+"To generate a JSON container, please enable the extension first.","Για να δημιουργήσετε ένα κοντέινερ JSON, ενεργοποιήστε πρώτα την επέκταση."
+Dimension Name,Όνομα διάστασης
+Product Attribute,Χαρακτηριστικό προϊόντος
+Add,Προσθήκη
+-- Please Select --,-- Παρακαλώ επιλέξτε --
+Product,Προϊόν
+Order,Παραγγελία
+Store,Κατάστημα
+Customer,Πελάτης
+Address,Διεύθυνση
+City,Πόλη
+Country Id,ID χώρας
+Email,Email
+Fax,Fax
+First name,Όνομα
+Last name,Επώνυμο
+Zip/Postal Code,Ταχυδρομικός κώδικας
+State/Province,Πολιτεία/Επαρχία
+Street,Οδός
+Telephone,Τηλέφωνο
+Coupon,Κουπόνι
+Order Currency,Νόμισμα παραγγελίας
+Order Discount,Έκπτωση παραγγελίας
+Order ID,ID παραγγελίας
+Order Tax,Φόρος παραγγελίας
+Order Total,Σύνολο παραγγελίας
+Shipping Amount,Ποσό αποστολής
+Store Name,Όνομα καταστήματος
+Currency,Νόμισμα
+Store Code,Κωδικός καταστήματος
+Store ID,ID καταστήματος
+Parameter,Παράμετρος
+All Customer Groups,Όλες οι ομάδες πελατών
+Ignored IPs (comma separated),Αγνοούμενες IPs (διαχωρισμένες με κόμμα)
+Requests from these IP addresses will not be tracked via Server Container.,Τα αιτήματα από αυτές τις διευθύνσεις IP δεν θα παρακολουθούνται μέσω του Server Container.
+Display Product Price For,Εμφάνιση τιμής προϊόντος για
+Custom Item-scoped Dimensions,Προσαρμοσμένες διαστάσεις σε επίπεδο στοιχείου
+View Item List,Προβολή λίστας στοιχείων
+Maximum Number of Items in View Item List,Μέγιστος αριθμός στοιχείων στη λίστα προβολής στοιχείων
+Limits the number of products sent in the <strong>view_item_list</strong> event on category pages. Set to <strong>0</strong> or leave empty for no limit. Useful for preventing GA4 EVENT_TOO_LARGE errors on categories with many products.,Περιορίζει τον αριθμό των προϊόντων που αποστέλλονται στο συμβάν <strong>view_item_list</strong> σε σελίδες κατηγοριών. Ορίστε σε <strong>0</strong> ή αφήστε κενό για χωρίς όριο. Χρήσιμο για την αποφυγή σφαλμάτων GA4 EVENT_TOO_LARGE σε κατηγορίες με πολλά προϊόντα.
+Custom Event-scoped Dimensions,Προσαρμοσμένες διαστάσεις σε επίπεδο συμβάντος
+Event-scoped Dimensions,Διαστάσεις σε επίπεδο συμβάντος
+Dictionary successfully processed.,Το λεξικό επεξεργάστηκε επιτυχώς.
+"<strong>Note</strong>: this option works only when default Magento Cookie Restriction Mode is enabled at <a href=""%1"" target=""_blank"">Stores > Configuration > General > Web > Default Cookie Settings</a>. If you don't use Magento Cookie Restriction Mode, or use any other tool to collect cookies, then GTM JavaScript will be loaded before consent ignoring the ""Load GTM Script Before Consent"" option.<br/><br/>Even if GTM JavaScript is loaded before customer`s consent, GTM still waits for consent to send user data related to advertising and analytics.","<strong>Σημείωση</strong>: Αυτή η επιλογή λειτουργεί μόνο όταν είναι ενεργοποιημένη η προεπιλεγμένη λειτουργία περιορισμού cookie Magento στη διεύθυνση <a href=""%1"" target=""_blank"">Καταστήματα > Διαμόρφωση > Γενικά > Ιστός > Προεπιλεγμένες ρυθμίσεις cookie</a>. Εάν δεν χρησιμοποιείτε τη λειτουργία περιορισμού cookie Magento ή χρησιμοποιείτε άλλο εργαλείο συλλογής cookie, το GTM JavaScript θα φορτωθεί πριν τη συγκατάθεση αγνοώντας την επιλογή ""Φόρτωση σεναρίου GTM πριν τη συγκατάθεση"".<br/><br/>Ακόμα κι αν το GTM JavaScript φορτωθεί πριν τη συγκατάθεση του πελάτη, το GTM εξακολουθεί να αναμένει συγκατάθεση πριν αποστείλει δεδομένα χρήστη σχετικά με διαφήμιση και αναλυτικά στοιχεία."
