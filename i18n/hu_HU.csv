@@ -12,8 +12,10 @@ Could not save the transaction: %1,Nem sikerült menteni a tranzakciót: %1
 "Transaction with id ""%1"" does not exist.","A(z) ""%1"" azonosítójú tranzakció nem létezik."
 Generate JSON Container & Download File,JSON-tároló generálása és fájl letöltése
 "Once the JSON file is downloaded, upload it to %1 > Choose %2 Container > Admin > Import Container.",A JSON-fájl letöltése után töltse fel ide: %1 > Válassza a(z) %2 tároló > Admin > Import Container.
-Available in Plus or Extra plans only' 'GTM Plus,Csak Plus vagy Extra csomagokban érhető el' 'GTM Plus
-Available in Extra plan only' 'GTM Extra,Csak Extra csomagban érhető el' 'GTM Extra
+Available in Plus or Extra plans only,Csak Plus vagy Extra csomagokban érhető el
+GTM Plus,GTM Plus
+Available in Extra plan only,Csak Extra csomagban érhető el
+GTM Extra,GTM Extra
 Google Tag Manager Section,Google Tag Manager szekció
 Google Tag Manager and Analytics,Google Tag Manager és Analytics
 General,Általános
@@ -164,3 +166,95 @@ Custom Event-scoped Dimensions,Egyéni eseményszintű dimenziók
 Event-scoped Dimensions,Eseményszintű dimenziók
 Dictionary successfully processed.,A szótár sikeresen feldolgozva.
 "<strong>Note</strong>: this option works only when default Magento Cookie Restriction Mode is enabled at <a href=""%1"" target=""_blank"">Stores > Configuration > General > Web > Default Cookie Settings</a>. If you don't use Magento Cookie Restriction Mode, or use any other tool to collect cookies, then GTM JavaScript will be loaded before consent ignoring the ""Load GTM Script Before Consent"" option.<br/><br/>Even if GTM JavaScript is loaded before customer`s consent, GTM still waits for consent to send user data related to advertising and analytics.","<strong>Megjegyzés</strong>: Ez az opció csak akkor működik, ha a Magento alapértelmezett cookie-korlátozási módja engedélyezve van a következő helyen: <a href=""%1"" target=""_blank"">Áruházak > Konfiguráció > Általános > Web > Alapértelmezett cookie-beállítások</a>. Ha nem használja a Magento cookie-korlátozási módját, vagy más eszközt használ a cookie-k gyűjtésére, a GTM JavaScript a hozzájárulás előtt töltődik be, figyelmen kívül hagyva a ""GTM-szkript betöltése hozzájárulás előtt"" beállítást.<br/><br/>Még ha a GTM JavaScript a vevő hozzájárulása előtt töltődik is be, a GTM továbbra is megvárja a hozzájárulást, mielőtt hirdetéssel és elemzéssel kapcsolatos felhasználói adatokat küld."
+"<div class=""default_loader_mfgtm_js_example"">
+                                E.g. <strong>GTM-XXXXXXX</strong><br/>Public ID is used to insert the code to your pages automatically:
+                                <div style=""border: 1px dashed #5f5f5f;padding: 5px;background: #f4f4f4;margin-bottom: 14px;white-space: pre-line;"">&lt;!-- Google Tag Manager --&gt;
+                                    &lt;script&gt;(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({&#39;gtm.start&#39;:
+                                    new Date().getTime(),event:&#39;gtm.js&#39;});var f=d.getElementsByTagName(s)[0],
+                                    j=d.createElement(s),dl=l!=&#39;dataLayer&#39;?&#39;&amp;l=&#39;+l:&#39;&#39;;j.async=true;j.src=
+                                    &#39;https://www.googletagmanager.com/gtm.js?id=&#39;+i+dl;f.parentNode.insertBefore(j,f);
+                                    })(window,document,&#39;script&#39;,&#39;dataLayer&#39;,&#39;<strong>GTM-XXXXXXX</strong>&#39;);&lt;/script&gt;
+                                    &lt;!-- End Google Tag Manager --&gt;
+                                </div>
+                                <div style=""border: 1px dashed #5f5f5f;padding: 5px;background: #f4f4f4;margin-bottom: 14px;white-space: pre-line;"">&lt;!-- Google Tag Manager (noscript) --&gt;
+                                    &lt;noscript&gt;&lt;iframe src=&quot;https://www.googletagmanager.com/ns.html?id=<strong>GTM-XXXXXXX</strong>&quot;
+                                    height=&quot;0&quot; width=&quot;0&quot; style=&quot;display:none;visibility:hidden&quot;&gt;&lt;/iframe&gt;&lt;/noscript&gt;
+                                    &lt;!-- End Google Tag Manager (noscript) --&gt;
+                                </div>
+                            </div>
+                            <div id=""mfgtm_js_example""></div>
+                            If you want to paste the GTM script and noscript manually please use the ""Head Script and Body Noscript"" option as Google Tag Manager Installation Method.","<div class=""default_loader_mfgtm_js_example"">
+                                Pl. <strong>GTM-XXXXXXX</strong><br/>A nyilvános azonosító a kód automatikus beszúrására szolgál az oldalaira:
+                                <div style=""border: 1px dashed #5f5f5f;padding: 5px;background: #f4f4f4;margin-bottom: 14px;white-space: pre-line;"">&lt;!-- Google Tag Manager --&gt;
+                                    &lt;script&gt;(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({&#39;gtm.start&#39;:
+                                    new Date().getTime(),event:&#39;gtm.js&#39;});var f=d.getElementsByTagName(s)[0],
+                                    j=d.createElement(s),dl=l!=&#39;dataLayer&#39;?&#39;&amp;l=&#39;+l:&#39;&#39;;j.async=true;j.src=
+                                    &#39;https://www.googletagmanager.com/gtm.js?id=&#39;+i+dl;f.parentNode.insertBefore(j,f);
+                                    })(window,document,&#39;script&#39;,&#39;dataLayer&#39;,&#39;<strong>GTM-XXXXXXX</strong>&#39;);&lt;/script&gt;
+                                    &lt;!-- End Google Tag Manager --&gt;
+                                </div>
+                                <div style=""border: 1px dashed #5f5f5f;padding: 5px;background: #f4f4f4;margin-bottom: 14px;white-space: pre-line;"">&lt;!-- Google Tag Manager (noscript) --&gt;
+                                    &lt;noscript&gt;&lt;iframe src=&quot;https://www.googletagmanager.com/ns.html?id=<strong>GTM-XXXXXXX</strong>&quot;
+                                    height=&quot;0&quot; width=&quot;0&quot; style=&quot;display:none;visibility:hidden&quot;&gt;&lt;/iframe&gt;&lt;/noscript&gt;
+                                    &lt;!-- End Google Tag Manager (noscript) --&gt;
+                                </div>
+                            </div>
+                            <div id=""mfgtm_js_example""></div>
+                            Ha a GTM szkriptet és noscriptet manuálisan szeretné beilleszteni, használja a ""Head Script and Body Noscript"" lehetőséget Google Tag Manager telepítési módként."
+"<p>Please navigate to <a href=""https://tagmanager.google.com/"" title=""Google Tag Manager"" target=""_blank"">Google Tag Manager</a> Workspace > Admin > Install Google Tag Manager and copy the <strong>&lt;head&gt;</strong> script.<br/> E.g.<br/>
+                                <div style=""border: 1px dashed #5f5f5f;padding: 5px;background: #f4f4f4;white-space: pre-line;"">&lt;!-- Google Tag Manager --&gt;
+                                    &lt;script&gt;(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({&#39;gtm.start&#39;:
+                                    new Date().getTime(),event:&#39;gtm.js&#39;});var f=d.getElementsByTagName(s)[0],
+                                    j=d.createElement(s),dl=l!=&#39;dataLayer&#39;?&#39;&amp;l=&#39;+l:&#39;&#39;;j.async=true;j.src=
+                                    &#39;https://www.googletagmanager.com/gtm.js?id=&#39;+i+dl;f.parentNode.insertBefore(j,f);
+                                    })(window,document,&#39;script&#39;,&#39;dataLayer&#39;,&#39;<strong>GTM-XXXXXXX</strong>&#39;);&lt;/script&gt;
+                                    &lt;!-- End Google Tag Manager --&gt;
+                                </div>
+                            </p>
+                            <p>Also you can use scripts from the Stape.io or other alternative services for custom GTM Loaders.</p>","<p>Kérjük, lépjen a <a href=""https://tagmanager.google.com/"" title=""Google Tag Manager"" target=""_blank"">Google Tag Manager</a> Workspace > Admin > Install Google Tag Manager menüpontba, és másolja ki a <strong>&lt;head&gt;</strong> szkriptet.<br/> Pl.<br/>
+                                <div style=""border: 1px dashed #5f5f5f;padding: 5px;background: #f4f4f4;white-space: pre-line;"">&lt;!-- Google Tag Manager --&gt;
+                                    &lt;script&gt;(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({&#39;gtm.start&#39;:
+                                    new Date().getTime(),event:&#39;gtm.js&#39;});var f=d.getElementsByTagName(s)[0],
+                                    j=d.createElement(s),dl=l!=&#39;dataLayer&#39;?&#39;&amp;l=&#39;+l:&#39;&#39;;j.async=true;j.src=
+                                    &#39;https://www.googletagmanager.com/gtm.js?id=&#39;+i+dl;f.parentNode.insertBefore(j,f);
+                                    })(window,document,&#39;script&#39;,&#39;dataLayer&#39;,&#39;<strong>GTM-XXXXXXX</strong>&#39;);&lt;/script&gt;
+                                    &lt;!-- End Google Tag Manager --&gt;
+                                </div>
+                            </p>
+                            <p>Egyéni GTM betöltőkhöz használhat szkripteket a Stape.io vagy más alternatív szolgáltatásokból is.</p>"
+"<p>Please navigate to <a href=""https://tagmanager.google.com/"" title=""Google Tag Manager"" target=""_blank"">Google Tag Manager</a> Workspace > Admin > Install Google Tag Manager and copy the <strong>&lt;body&gt;</strong> noscript.<br/>  E.g.<br/>
+                                <div style=""border: 1px dashed #5f5f5f;padding: 5px;background: #f4f4f4;white-space: pre-line;"">&lt;!-- Google Tag Manager (noscript) --&gt;
+                                    &lt;noscript&gt;&lt;iframe src=&quot;https://www.googletagmanager.com/ns.html?id=<strong>GTM-XXXXXXX</strong>&quot;
+                                    height=&quot;0&quot; width=&quot;0&quot; style=&quot;display:none;visibility:hidden&quot;&gt;&lt;/iframe&gt;&lt;/noscript&gt;
+                                    &lt;!-- End Google Tag Manager (noscript) --&gt;
+                                </div>
+                            </p>
+                            <p>Also you can use scripts from the Stape.io or other alternative services for custom GTM Loaders.</p>","<p>Kérjük, lépjen a <a href=""https://tagmanager.google.com/"" title=""Google Tag Manager"" target=""_blank"">Google Tag Manager</a> Workspace > Admin > Install Google Tag Manager menüpontba, és másolja ki a <strong>&lt;body&gt;</strong> noscriptet.<br/>  Pl.<br/>
+                                <div style=""border: 1px dashed #5f5f5f;padding: 5px;background: #f4f4f4;white-space: pre-line;"">&lt;!-- Google Tag Manager (noscript) --&gt;
+                                    &lt;noscript&gt;&lt;iframe src=&quot;https://www.googletagmanager.com/ns.html?id=<strong>GTM-XXXXXXX</strong>&quot;
+                                    height=&quot;0&quot; width=&quot;0&quot; style=&quot;display:none;visibility:hidden&quot;&gt;&lt;/iframe&gt;&lt;/noscript&gt;
+                                    &lt;!-- End Google Tag Manager (noscript) --&gt;
+                                </div>
+                            </p>
+                            <p>Egyéni GTM betöltőkhöz használhat szkripteket a Stape.io vagy más alternatív szolgáltatásokból is.</p>"
+"<p>If set to ""Yes"" Google Tag Manager Extension will set consent as ""denied"" by default for measurement capabilities. For example:
+    <div style=""border: 1px dashed #5f5f5f;padding: 5px;background: #f4f4f4;white-space: pre;"">    gtag('consent', 'default', {
+        'ad_storage': 'denied',
+        'ad_user_data': 'denied',
+        'ad_personalization': 'denied',
+        'analytics_storage': 'denied'
+        ...
+        wait_for_update: 2000
+    });</div>
+                            Lear more about <a href=""https://developers.google.com/tag-platform/security/guides/consent?consentmode=advanced"" target=""_blank"" title=""Google Consent Mode"">Google Consent Mode</a>.<br/>
+                            This option is also compatible with Google Consent Mode V2.","<p>Ha ""Igen"" értékre van állítva, a Google Tag Manager bővítmény alapértelmezés szerint ""denied"" értékre állítja a mérési képességekhez tartozó hozzájárulást. Például:
+    <div style=""border: 1px dashed #5f5f5f;padding: 5px;background: #f4f4f4;white-space: pre;"">    gtag('consent', 'default', {
+        'ad_storage': 'denied',
+        'ad_user_data': 'denied',
+        'ad_personalization': 'denied',
+        'analytics_storage': 'denied'
+        ...
+        wait_for_update: 2000
+    });</div>
+                            Tudjon meg többet a <a href=""https://developers.google.com/tag-platform/security/guides/consent?consentmode=advanced"" target=""_blank"" title=""Google Consent Mode"">Google Consent Mode</a>.<br/>
+                            Ez a lehetőség kompatibilis a Google Consent Mode V2-vel is."

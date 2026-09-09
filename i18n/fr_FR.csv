@@ -12,8 +12,10 @@ Could not save the transaction: %1,Impossible d'enregistrer la transaction : %1
 "Transaction with id ""%1"" does not exist.",La transaction avec l'id «%1» n'existe pas.
 Generate JSON Container & Download File,Générer le conteneur JSON et télécharger le fichier
 "Once the JSON file is downloaded, upload it to %1 > Choose %2 Container > Admin > Import Container.","Une fois le fichier JSON téléchargé, importez-le dans %1 > Choisir le conteneur %2 > Admin > Import Container."
-Available in Plus or Extra plans only' 'GTM Plus,Disponible uniquement dans les plans Plus ou Extra' 'GTM Plus
-Available in Extra plan only' 'GTM Extra,Disponible uniquement dans le plan Extra' 'GTM Extra
+Available in Plus or Extra plans only,Disponible uniquement dans les plans Plus ou Extra
+GTM Plus,GTM Plus
+Available in Extra plan only,Disponible uniquement dans le plan Extra
+GTM Extra,GTM Extra
 Google Tag Manager Section,Section Google Tag Manager
 Google Tag Manager and Analytics,Google Tag Manager et Analytics
 General,Général
@@ -164,3 +166,95 @@ Custom Event-scoped Dimensions,Dimensions personnalisées au niveau de l'événe
 Event-scoped Dimensions,Dimensions au niveau de l'événement
 Dictionary successfully processed.,Dictionnaire traité avec succès.
 "<strong>Note</strong>: this option works only when default Magento Cookie Restriction Mode is enabled at <a href=""%1"" target=""_blank"">Stores > Configuration > General > Web > Default Cookie Settings</a>. If you don't use Magento Cookie Restriction Mode, or use any other tool to collect cookies, then GTM JavaScript will be loaded before consent ignoring the ""Load GTM Script Before Consent"" option.<br/><br/>Even if GTM JavaScript is loaded before customer`s consent, GTM still waits for consent to send user data related to advertising and analytics.","<strong>Remarque</strong>: Cette option ne fonctionne que lorsque le mode de restriction des cookies par défaut de Magento est activé à l'adresse <a href=""%1"" target=""_blank"">Boutiques > Configuration > Général > Web > Paramètres de cookies par défaut</a>. Si vous n'utilisez pas le mode de restriction des cookies de Magento ou si vous utilisez un autre outil de collecte de cookies, le JavaScript GTM sera chargé avant le consentement en ignorant l'option ""Charger le script GTM avant le consentement"".<br/><br/>Même si le JavaScript GTM est chargé avant le consentement du client, GTM attend toujours le consentement avant d'envoyer les données utilisateur liées à la publicité et aux analyses."
+"<div class=""default_loader_mfgtm_js_example"">
+                                E.g. <strong>GTM-XXXXXXX</strong><br/>Public ID is used to insert the code to your pages automatically:
+                                <div style=""border: 1px dashed #5f5f5f;padding: 5px;background: #f4f4f4;margin-bottom: 14px;white-space: pre-line;"">&lt;!-- Google Tag Manager --&gt;
+                                    &lt;script&gt;(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({&#39;gtm.start&#39;:
+                                    new Date().getTime(),event:&#39;gtm.js&#39;});var f=d.getElementsByTagName(s)[0],
+                                    j=d.createElement(s),dl=l!=&#39;dataLayer&#39;?&#39;&amp;l=&#39;+l:&#39;&#39;;j.async=true;j.src=
+                                    &#39;https://www.googletagmanager.com/gtm.js?id=&#39;+i+dl;f.parentNode.insertBefore(j,f);
+                                    })(window,document,&#39;script&#39;,&#39;dataLayer&#39;,&#39;<strong>GTM-XXXXXXX</strong>&#39;);&lt;/script&gt;
+                                    &lt;!-- End Google Tag Manager --&gt;
+                                </div>
+                                <div style=""border: 1px dashed #5f5f5f;padding: 5px;background: #f4f4f4;margin-bottom: 14px;white-space: pre-line;"">&lt;!-- Google Tag Manager (noscript) --&gt;
+                                    &lt;noscript&gt;&lt;iframe src=&quot;https://www.googletagmanager.com/ns.html?id=<strong>GTM-XXXXXXX</strong>&quot;
+                                    height=&quot;0&quot; width=&quot;0&quot; style=&quot;display:none;visibility:hidden&quot;&gt;&lt;/iframe&gt;&lt;/noscript&gt;
+                                    &lt;!-- End Google Tag Manager (noscript) --&gt;
+                                </div>
+                            </div>
+                            <div id=""mfgtm_js_example""></div>
+                            If you want to paste the GTM script and noscript manually please use the ""Head Script and Body Noscript"" option as Google Tag Manager Installation Method.","<div class=""default_loader_mfgtm_js_example"">
+                                Par ex. <strong>GTM-XXXXXXX</strong><br/>L'ID public est utilisé pour insérer automatiquement le code dans vos pages :
+                                <div style=""border: 1px dashed #5f5f5f;padding: 5px;background: #f4f4f4;margin-bottom: 14px;white-space: pre-line;"">&lt;!-- Google Tag Manager --&gt;
+                                    &lt;script&gt;(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({&#39;gtm.start&#39;:
+                                    new Date().getTime(),event:&#39;gtm.js&#39;});var f=d.getElementsByTagName(s)[0],
+                                    j=d.createElement(s),dl=l!=&#39;dataLayer&#39;?&#39;&amp;l=&#39;+l:&#39;&#39;;j.async=true;j.src=
+                                    &#39;https://www.googletagmanager.com/gtm.js?id=&#39;+i+dl;f.parentNode.insertBefore(j,f);
+                                    })(window,document,&#39;script&#39;,&#39;dataLayer&#39;,&#39;<strong>GTM-XXXXXXX</strong>&#39;);&lt;/script&gt;
+                                    &lt;!-- End Google Tag Manager --&gt;
+                                </div>
+                                <div style=""border: 1px dashed #5f5f5f;padding: 5px;background: #f4f4f4;margin-bottom: 14px;white-space: pre-line;"">&lt;!-- Google Tag Manager (noscript) --&gt;
+                                    &lt;noscript&gt;&lt;iframe src=&quot;https://www.googletagmanager.com/ns.html?id=<strong>GTM-XXXXXXX</strong>&quot;
+                                    height=&quot;0&quot; width=&quot;0&quot; style=&quot;display:none;visibility:hidden&quot;&gt;&lt;/iframe&gt;&lt;/noscript&gt;
+                                    &lt;!-- End Google Tag Manager (noscript) --&gt;
+                                </div>
+                            </div>
+                            <div id=""mfgtm_js_example""></div>
+                            Si vous souhaitez coller le script et le noscript GTM manuellement, veuillez utiliser l'option ""Head Script and Body Noscript"" comme méthode d'installation de Google Tag Manager."
+"<p>Please navigate to <a href=""https://tagmanager.google.com/"" title=""Google Tag Manager"" target=""_blank"">Google Tag Manager</a> Workspace > Admin > Install Google Tag Manager and copy the <strong>&lt;head&gt;</strong> script.<br/> E.g.<br/>
+                                <div style=""border: 1px dashed #5f5f5f;padding: 5px;background: #f4f4f4;white-space: pre-line;"">&lt;!-- Google Tag Manager --&gt;
+                                    &lt;script&gt;(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({&#39;gtm.start&#39;:
+                                    new Date().getTime(),event:&#39;gtm.js&#39;});var f=d.getElementsByTagName(s)[0],
+                                    j=d.createElement(s),dl=l!=&#39;dataLayer&#39;?&#39;&amp;l=&#39;+l:&#39;&#39;;j.async=true;j.src=
+                                    &#39;https://www.googletagmanager.com/gtm.js?id=&#39;+i+dl;f.parentNode.insertBefore(j,f);
+                                    })(window,document,&#39;script&#39;,&#39;dataLayer&#39;,&#39;<strong>GTM-XXXXXXX</strong>&#39;);&lt;/script&gt;
+                                    &lt;!-- End Google Tag Manager --&gt;
+                                </div>
+                            </p>
+                            <p>Also you can use scripts from the Stape.io or other alternative services for custom GTM Loaders.</p>","<p>Veuillez accéder à <a href=""https://tagmanager.google.com/"" title=""Google Tag Manager"" target=""_blank"">Google Tag Manager</a> Workspace > Admin > Install Google Tag Manager et copiez le script <strong>&lt;head&gt;</strong>.<br/> Par ex.<br/>
+                                <div style=""border: 1px dashed #5f5f5f;padding: 5px;background: #f4f4f4;white-space: pre-line;"">&lt;!-- Google Tag Manager --&gt;
+                                    &lt;script&gt;(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({&#39;gtm.start&#39;:
+                                    new Date().getTime(),event:&#39;gtm.js&#39;});var f=d.getElementsByTagName(s)[0],
+                                    j=d.createElement(s),dl=l!=&#39;dataLayer&#39;?&#39;&amp;l=&#39;+l:&#39;&#39;;j.async=true;j.src=
+                                    &#39;https://www.googletagmanager.com/gtm.js?id=&#39;+i+dl;f.parentNode.insertBefore(j,f);
+                                    })(window,document,&#39;script&#39;,&#39;dataLayer&#39;,&#39;<strong>GTM-XXXXXXX</strong>&#39;);&lt;/script&gt;
+                                    &lt;!-- End Google Tag Manager --&gt;
+                                </div>
+                            </p>
+                            <p>Vous pouvez également utiliser des scripts de Stape.io ou d'autres services alternatifs pour des chargeurs GTM personnalisés.</p>"
+"<p>Please navigate to <a href=""https://tagmanager.google.com/"" title=""Google Tag Manager"" target=""_blank"">Google Tag Manager</a> Workspace > Admin > Install Google Tag Manager and copy the <strong>&lt;body&gt;</strong> noscript.<br/>  E.g.<br/>
+                                <div style=""border: 1px dashed #5f5f5f;padding: 5px;background: #f4f4f4;white-space: pre-line;"">&lt;!-- Google Tag Manager (noscript) --&gt;
+                                    &lt;noscript&gt;&lt;iframe src=&quot;https://www.googletagmanager.com/ns.html?id=<strong>GTM-XXXXXXX</strong>&quot;
+                                    height=&quot;0&quot; width=&quot;0&quot; style=&quot;display:none;visibility:hidden&quot;&gt;&lt;/iframe&gt;&lt;/noscript&gt;
+                                    &lt;!-- End Google Tag Manager (noscript) --&gt;
+                                </div>
+                            </p>
+                            <p>Also you can use scripts from the Stape.io or other alternative services for custom GTM Loaders.</p>","<p>Veuillez accéder à <a href=""https://tagmanager.google.com/"" title=""Google Tag Manager"" target=""_blank"">Google Tag Manager</a> Workspace > Admin > Install Google Tag Manager et copiez le noscript <strong>&lt;body&gt;</strong>.<br/>  Par ex.<br/>
+                                <div style=""border: 1px dashed #5f5f5f;padding: 5px;background: #f4f4f4;white-space: pre-line;"">&lt;!-- Google Tag Manager (noscript) --&gt;
+                                    &lt;noscript&gt;&lt;iframe src=&quot;https://www.googletagmanager.com/ns.html?id=<strong>GTM-XXXXXXX</strong>&quot;
+                                    height=&quot;0&quot; width=&quot;0&quot; style=&quot;display:none;visibility:hidden&quot;&gt;&lt;/iframe&gt;&lt;/noscript&gt;
+                                    &lt;!-- End Google Tag Manager (noscript) --&gt;
+                                </div>
+                            </p>
+                            <p>Vous pouvez également utiliser des scripts de Stape.io ou d'autres services alternatifs pour des chargeurs GTM personnalisés.</p>"
+"<p>If set to ""Yes"" Google Tag Manager Extension will set consent as ""denied"" by default for measurement capabilities. For example:
+    <div style=""border: 1px dashed #5f5f5f;padding: 5px;background: #f4f4f4;white-space: pre;"">    gtag('consent', 'default', {
+        'ad_storage': 'denied',
+        'ad_user_data': 'denied',
+        'ad_personalization': 'denied',
+        'analytics_storage': 'denied'
+        ...
+        wait_for_update: 2000
+    });</div>
+                            Lear more about <a href=""https://developers.google.com/tag-platform/security/guides/consent?consentmode=advanced"" target=""_blank"" title=""Google Consent Mode"">Google Consent Mode</a>.<br/>
+                            This option is also compatible with Google Consent Mode V2.","<p>Si défini sur ""Oui"", l'extension Google Tag Manager définira le consentement sur ""denied"" par défaut pour les fonctionnalités de mesure. Par exemple :
+    <div style=""border: 1px dashed #5f5f5f;padding: 5px;background: #f4f4f4;white-space: pre;"">    gtag('consent', 'default', {
+        'ad_storage': 'denied',
+        'ad_user_data': 'denied',
+        'ad_personalization': 'denied',
+        'analytics_storage': 'denied'
+        ...
+        wait_for_update: 2000
+    });</div>
+                            En savoir plus sur <a href=""https://developers.google.com/tag-platform/security/guides/consent?consentmode=advanced"" target=""_blank"" title=""Google Consent Mode"">Google Consent Mode</a>.<br/>
+                            Cette option est également compatible avec Google Consent Mode V2."

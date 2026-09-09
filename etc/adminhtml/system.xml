@@ -330,9 +330,7 @@ To create a new secret, navigate in the
                             </field>
                             <field id="merchant_id" translate="label comment" type="text" sortOrder="20" showInDefault="1" showInWebsite="1" showInStore="1">
                                 <label>Merchant ID</label>
-                                <comment>
-                                    The Merchant Center ID where your items are uploaded.
-                                </comment>
+                                <comment><![CDATA[The Merchant Center ID where your items are uploaded.]]></comment>
                                 <depends>
                                     <field id="enable">1</field>
                                 </depends>
@@ -426,7 +424,7 @@ To create a new secret, navigate in the
                         <label>Track Admin Orders (GTM Extra)</label>
                         <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
                     </field>
-                    <field id="allowed_order_status" translate="label" type="multiselect" sortOrder="10" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <field id="allowed_order_status" translate="label comment" type="multiselect" sortOrder="10" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
                         <label>Allowed Order Status (GTM Extra)</label>
                         <source_model>Magefan\GoogleTagManager\Model\Config\Source\OrderStatuses</source_model>
                         <comment><![CDATA[<p>Only orders with this status will be tracked.</p><p><strong>Note:</strong> This option will be ignored if the GTM Server Container and the Measurement Protocol are disabled.</p>]]></comment>
