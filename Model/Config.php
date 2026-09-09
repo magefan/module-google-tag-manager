@@ -19,6 +19,7 @@ class Config
      * General config
      */
     public const XML_PATH_EXTENSION_ENABLED = 'mfgoogletagmanager/general/enabled';
+    public const XML_PATH_TRACK_404 = 'mfgoogletagmanager/events/track_404';
 
     /**
      * Web Container config
@@ -100,6 +101,17 @@ class Config
     public function isEnabled(?string $storeId = null): bool
     {
         return (bool)$this->getConfig(self::XML_PATH_EXTENSION_ENABLED, $storeId);
+    }
+
+    /**
+     * Retrieve true if 404 pages should be tracked
+     *
+     * @param string|null $storeId
+     * @return bool
+     */
+    public function isTrack404Enabled(?string $storeId = null): bool
+    {
+        return (bool)$this->getConfig(self::XML_PATH_TRACK_404, $storeId);
     }
 
     /**

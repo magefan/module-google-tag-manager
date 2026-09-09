@@ -9,4 +9,7 @@
     <type name="Magento\Framework\App\Config\ScopeConfigInterface">
         <plugin name="Plugin_Magefan_GoogleTagManager_ScopeConfigInterface" type="Magefan\GoogleTagManager\Plugin\Magento\Framework\App\Config\ScopeConfig" sortOrder="10" disabled="false"/>
     </type>
+    <type name="Magefan\GoogleTagManager\Model\Config">
+        <plugin name="Plugin_Magefan_GoogleTagManager_Model_Config_Disable404" type="Magefan\GoogleTagManager\Plugin\Model\Config" sortOrder="10" disabled="false"/>
+    </type>
 </config>

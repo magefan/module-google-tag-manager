@@ -440,6 +440,10 @@ To create a new secret, navigate in the
                         <comment><![CDATA[Limits the number of products sent in the <strong>view_item_list</strong> event on category pages. Set to <strong>0</strong> or leave empty for no limit. Useful for preventing GA4 EVENT_TOO_LARGE errors on categories with many products.]]></comment>
                     </field>
                 </group>
+                <field id="track_404" translate="label comment" type="select" sortOrder="5" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Track 404</label>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                </field>
                 <group id="custom_dimensions" translate="label" type="text" sortOrder="20" showInDefault="1" showInWebsite="1" showInStore="1">
                     <label>Custom Event-scoped Dimensions (GTM Extra)</label>
                     <field id="event_dimensions" translate="label comment" sortOrder="10" showInDefault="1" showInWebsite="1" showInStore="1">
