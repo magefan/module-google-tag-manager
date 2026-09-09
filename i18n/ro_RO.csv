@@ -158,11 +158,11 @@ All Customer Groups,Toate grupurile de clienți
 Ignored IPs (comma separated),IP-uri ignorate (separate prin virgulă)
 Requests from these IP addresses will not be tracked via Server Container.,Solicitările de la aceste adrese IP nu vor fi urmărite prin Server Container.
 Display Product Price For,Afișează prețul produsului pentru
-Custom Item-scoped Dimensions,Dimensiuni personalizate la nivel de articol
-View Item List,Vizualizare listă articole
+Custom Item-scoped Dimensions (GTM Extra),Dimensiuni personalizate la nivel de articol (GTM Extra)
+View Item List (GTM Plus),Vizualizare listă articole (GTM Plus)
 Maximum Number of Items in View Item List,Numărul maxim de articole în lista de vizualizare a articolelor
 Limits the number of products sent in the <strong>view_item_list</strong> event on category pages. Set to <strong>0</strong> or leave empty for no limit. Useful for preventing GA4 EVENT_TOO_LARGE errors on categories with many products.,Limitează numărul de produse trimise în evenimentul <strong>view_item_list</strong> pe paginile de categorii. Setați la <strong>0</strong> sau lăsați gol pentru fără limită. Util pentru prevenirea erorilor GA4 EVENT_TOO_LARGE pe categoriile cu multe produse.
-Custom Event-scoped Dimensions,Dimensiuni personalizate la nivel de eveniment
+Custom Event-scoped Dimensions (GTM Extra),Dimensiuni personalizate la nivel de eveniment (GTM Extra)
 Event-scoped Dimensions,Dimensiuni la nivel de eveniment
 Dictionary successfully processed.,Dicționarul a fost procesat cu succes.
 "<strong>Note</strong>: this option works only when default Magento Cookie Restriction Mode is enabled at <a href=""%1"" target=""_blank"">Stores > Configuration > General > Web > Default Cookie Settings</a>. If you don't use Magento Cookie Restriction Mode, or use any other tool to collect cookies, then GTM JavaScript will be loaded before consent ignoring the ""Load GTM Script Before Consent"" option.<br/><br/>Even if GTM JavaScript is loaded before customer`s consent, GTM still waits for consent to send user data related to advertising and analytics.","<strong>Notă</strong>: Această opțiune funcționează doar atunci când modul implicit de restricționare a cookie-urilor Magento este activat la <a href=""%1"" target=""_blank"">Magazine > Configurare > General > Web > Setări implicite cookie</a>. Dacă nu utilizați modul de restricționare a cookie-urilor Magento sau utilizați un alt instrument pentru colectarea cookie-urilor, JavaScript-ul GTM va fi încărcat înainte de consimțământ, ignorând opțiunea ""Încărcați scriptul GTM înainte de consimțământ"".<br/><br/>Chiar dacă JavaScript-ul GTM este încărcat înainte de consimțământul clientului, GTM așteaptă în continuare consimțământul înainte de a trimite datele utilizatorului legate de publicitate și analiză."

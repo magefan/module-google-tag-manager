@@ -158,11 +158,11 @@ All Customer Groups,Všetky skupiny zákazníkov
 Ignored IPs (comma separated),Ignorované IP adresy (oddelené čiarkou)
 Requests from these IP addresses will not be tracked via Server Container.,Požiadavky z týchto IP adries nebudú sledované prostredníctvom Server Container.
 Display Product Price For,Zobraziť cenu produktu pre
-Custom Item-scoped Dimensions,Vlastné dimenzie na úrovni položky
-View Item List,Zobraziť zoznam položiek
+Custom Item-scoped Dimensions (GTM Extra),Vlastné dimenzie na úrovni položky (GTM Extra)
+View Item List (GTM Plus),Zobraziť zoznam položiek (GTM Plus)
 Maximum Number of Items in View Item List,Maximálny počet položiek v zobrazení zoznamu položiek
 Limits the number of products sent in the <strong>view_item_list</strong> event on category pages. Set to <strong>0</strong> or leave empty for no limit. Useful for preventing GA4 EVENT_TOO_LARGE errors on categories with many products.,Obmedzuje počet produktov odosielaných v udalosti <strong>view_item_list</strong> na stránkach kategórií. Nastavte na <strong>0</strong> alebo nechajte prázdne pre bez obmedzenia. Užitočné na predchádzanie chybám GA4 EVENT_TOO_LARGE v kategóriách s mnohými produktmi.
-Custom Event-scoped Dimensions,Vlastné dimenzie na úrovni udalosti
+Custom Event-scoped Dimensions (GTM Extra),Vlastné dimenzie na úrovni udalosti (GTM Extra)
 Event-scoped Dimensions,Dimenzie na úrovni udalosti
 Dictionary successfully processed.,Slovník bol úspešne spracovaný.
 "<strong>Note</strong>: this option works only when default Magento Cookie Restriction Mode is enabled at <a href=""%1"" target=""_blank"">Stores > Configuration > General > Web > Default Cookie Settings</a>. If you don't use Magento Cookie Restriction Mode, or use any other tool to collect cookies, then GTM JavaScript will be loaded before consent ignoring the ""Load GTM Script Before Consent"" option.<br/><br/>Even if GTM JavaScript is loaded before customer`s consent, GTM still waits for consent to send user data related to advertising and analytics.","<strong>Poznámka</strong>: Táto možnosť funguje iba vtedy, keď je povolený predvolený režim obmedzenia súborov cookie Magento na adrese <a href=""%1"" target=""_blank"">Obchody > Konfigurácia > Všeobecné > Web > Predvolené nastavenia súborov cookie</a>. Ak nepoužívate režim obmedzenia súborov cookie Magento alebo používate iný nástroj na ich zber, JavaScript GTM sa načíta pred udelením súhlasu a bude ignorovaná možnosť ""Načítať skript GTM pred súhlasom"".<br/><br/>Aj keď je JavaScript GTM načítaný pred súhlasom zákazníka, GTM naďalej čaká na súhlas pred odoslaním používateľských údajov súvisiacich s reklamou a analýzou."

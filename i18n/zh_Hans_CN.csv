@@ -158,11 +158,11 @@ All Customer Groups,所有客户群组
 Ignored IPs (comma separated),忽略的 IP（逗号分隔）
 Requests from these IP addresses will not be tracked via Server Container.,来自这些 IP 地址的请求不会通过 Server Container 进行追踪。
 Display Product Price For,显示产品价格
-Custom Item-scoped Dimensions,自定义商品级维度
-View Item List,查看商品列表
+Custom Item-scoped Dimensions (GTM Extra),自定义商品级维度 (GTM Extra)
+View Item List (GTM Plus),查看商品列表 (GTM Plus)
 Maximum Number of Items in View Item List,查看商品列表事件中的最大商品数量
 Limits the number of products sent in the <strong>view_item_list</strong> event on category pages. Set to <strong>0</strong> or leave empty for no limit. Useful for preventing GA4 EVENT_TOO_LARGE errors on categories with many products.,限制在分类页面的 <strong>view_item_list</strong> 事件中发送的产品数量。设置为 <strong>0</strong> 或留空表示无限制。有助于防止在产品众多的分类中出现 GA4 EVENT_TOO_LARGE 错误。
-Custom Event-scoped Dimensions,自定义事件级维度
+Custom Event-scoped Dimensions (GTM Extra),自定义事件级维度 (GTM Extra)
 Event-scoped Dimensions,事件级维度
 Dictionary successfully processed.,字典处理成功。
 "<strong>Note</strong>: this option works only when default Magento Cookie Restriction Mode is enabled at <a href=""%1"" target=""_blank"">Stores > Configuration > General > Web > Default Cookie Settings</a>. If you don't use Magento Cookie Restriction Mode, or use any other tool to collect cookies, then GTM JavaScript will be loaded before consent ignoring the ""Load GTM Script Before Consent"" option.<br/><br/>Even if GTM JavaScript is loaded before customer`s consent, GTM still waits for consent to send user data related to advertising and analytics.","<strong>注意</strong>：此选项仅在 Magento 默认 Cookie 限制模式在 <a href=""%1"" target=""_blank"">商店 > 配置 > 常规 > 网站 > 默认 Cookie 设置</a> 中启用时才有效。如果您不使用 Magento Cookie 限制模式，或使用其他工具收集 Cookie，GTM JavaScript 将在获得同意之前加载，并忽略""在获得同意之前加载 GTM 脚本""选项。<br/><br/>即使 GTM JavaScript 在客户同意之前加载，GTM 仍会等待同意后再发送与广告和分析相关的用户数据。"

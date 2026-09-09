@@ -158,11 +158,11 @@ All Customer Groups,Összes vevőcsoport
 Ignored IPs (comma separated),Figyelmen kívül hagyott IP-címek (vesszővel elválasztva)
 Requests from these IP addresses will not be tracked via Server Container.,Az ezekről az IP-címekről érkező kérések nem lesznek nyomon követve a Server Container-en keresztül.
 Display Product Price For,Termékár megjelenítése a következőnek
-Custom Item-scoped Dimensions,Egyéni termékszintű dimenziók
-View Item List,Terméklista megtekintése
+Custom Item-scoped Dimensions (GTM Extra),Egyéni termékszintű dimenziók (GTM Extra)
+View Item List (GTM Plus),Terméklista megtekintése (GTM Plus)
 Maximum Number of Items in View Item List,A terméklista-nézet elemeinek maximális száma
 Limits the number of products sent in the <strong>view_item_list</strong> event on category pages. Set to <strong>0</strong> or leave empty for no limit. Useful for preventing GA4 EVENT_TOO_LARGE errors on categories with many products.,Korlátozza a kategóriaoldalakon a <strong>view_item_list</strong> eseményben küldött termékek számát. Állítsa <strong>0</strong>-ra vagy hagyja üresen a korlát nélküli beállításhoz. Hasznos a GA4 EVENT_TOO_LARGE hibák megelőzéséhez sok terméket tartalmazó kategóriáknál.
-Custom Event-scoped Dimensions,Egyéni eseményszintű dimenziók
+Custom Event-scoped Dimensions (GTM Extra),Egyéni eseményszintű dimenziók (GTM Extra)
 Event-scoped Dimensions,Eseményszintű dimenziók
 Dictionary successfully processed.,A szótár sikeresen feldolgozva.
 "<strong>Note</strong>: this option works only when default Magento Cookie Restriction Mode is enabled at <a href=""%1"" target=""_blank"">Stores > Configuration > General > Web > Default Cookie Settings</a>. If you don't use Magento Cookie Restriction Mode, or use any other tool to collect cookies, then GTM JavaScript will be loaded before consent ignoring the ""Load GTM Script Before Consent"" option.<br/><br/>Even if GTM JavaScript is loaded before customer`s consent, GTM still waits for consent to send user data related to advertising and analytics.","<strong>Megjegyzés</strong>: Ez az opció csak akkor működik, ha a Magento alapértelmezett cookie-korlátozási módja engedélyezve van a következő helyen: <a href=""%1"" target=""_blank"">Áruházak > Konfiguráció > Általános > Web > Alapértelmezett cookie-beállítások</a>. Ha nem használja a Magento cookie-korlátozási módját, vagy más eszközt használ a cookie-k gyűjtésére, a GTM JavaScript a hozzájárulás előtt töltődik be, figyelmen kívül hagyva a ""GTM-szkript betöltése hozzájárulás előtt"" beállítást.<br/><br/>Még ha a GTM JavaScript a vevő hozzájárulása előtt töltődik is be, a GTM továbbra is megvárja a hozzájárulást, mielőtt hirdetéssel és elemzéssel kapcsolatos felhasználói adatokat küld."

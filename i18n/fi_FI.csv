@@ -158,11 +158,11 @@ All Customer Groups,Kaikki asiakasryhmät
 Ignored IPs (comma separated),Ohitetut IP-osoitteet (pilkulla erotettu)
 Requests from these IP addresses will not be tracked via Server Container.,Näistä IP-osoitteista tulevia pyyntöjä ei seurata Server Containerin kautta.
 Display Product Price For,Näytä tuotteen hinta kohteelle
-Custom Item-scoped Dimensions,Mukautetut nimike-tason dimensiot
-View Item List,Näytä nimike-luettelo
+Custom Item-scoped Dimensions (GTM Extra),Mukautetut nimike-tason dimensiot (GTM Extra)
+View Item List (GTM Plus),Näytä nimike-luettelo (GTM Plus)
 Maximum Number of Items in View Item List,Nimike-luettelonäkymän enimmäisnimikemäärä
 Limits the number of products sent in the <strong>view_item_list</strong> event on category pages. Set to <strong>0</strong> or leave empty for no limit. Useful for preventing GA4 EVENT_TOO_LARGE errors on categories with many products.,"Rajoittaa <strong>view_item_list</strong>-tapahtumassa lähetettävien tuotteiden määrää kategoriasivuilla. Aseta arvoksi <strong>0</strong> tai jätä tyhjäksi, jos ei ole rajaa. Hyödyllinen GA4 EVENT_TOO_LARGE -virheiden estämiseen kategorioissa, joissa on paljon tuotteita."
-Custom Event-scoped Dimensions,Mukautetut tapahtuma-tason dimensiot
+Custom Event-scoped Dimensions (GTM Extra),Mukautetut tapahtuma-tason dimensiot (GTM Extra)
 Event-scoped Dimensions,Tapahtuma-tason dimensiot
 Dictionary successfully processed.,Sanakirja käsitelty onnistuneesti.
 "<strong>Note</strong>: this option works only when default Magento Cookie Restriction Mode is enabled at <a href=""%1"" target=""_blank"">Stores > Configuration > General > Web > Default Cookie Settings</a>. If you don't use Magento Cookie Restriction Mode, or use any other tool to collect cookies, then GTM JavaScript will be loaded before consent ignoring the ""Load GTM Script Before Consent"" option.<br/><br/>Even if GTM JavaScript is loaded before customer`s consent, GTM still waits for consent to send user data related to advertising and analytics.","<strong>Huomio</strong>: Tämä asetus toimii vain, kun Magenton oletusarvoinen evästeiden rajoitustila on käytössä osoitteessa <a href=""%1"" target=""_blank"">Kaupat > Asetukset > Yleiset > Verkko > Evästeiden oletusasetukset</a>. Jos et käytä Magenton evästeiden rajoitustilaa tai käytät muuta työkalua evästeiden keräämiseen, GTM JavaScript ladataan ennen suostumusta ohittaen ""Lataa GTM-skripti ennen suostumusta"" -asetus.<br/><br/>Vaikka GTM JavaScript ladattaisiin ennen asiakkaan suostumusta, GTM odottaa silti suostumusta ennen kuin lähettää mainontaan ja analytiikkaan liittyvät käyttäjätiedot."

@@ -158,11 +158,11 @@ All Customer Groups,Všechny skupiny zákazníků
 Ignored IPs (comma separated),Ignorované IP adresy (oddělené čárkou)
 Requests from these IP addresses will not be tracked via Server Container.,Požadavky z těchto IP adres nebudou sledovány prostřednictvím Server Container.
 Display Product Price For,Zobrazit cenu produktu pro
-Custom Item-scoped Dimensions,Vlastní dimenze na úrovni položky
-View Item List,Zobrazení seznamu produktů
+Custom Item-scoped Dimensions (GTM Extra),Vlastní dimenze na úrovni položky (GTM Extra)
+View Item List (GTM Plus),Zobrazení seznamu produktů (GTM Plus)
 Maximum Number of Items in View Item List,Maximální počet položek v události zobrazení seznamu
 Limits the number of products sent in the <strong>view_item_list</strong> event on category pages. Set to <strong>0</strong> or leave empty for no limit. Useful for preventing GA4 EVENT_TOO_LARGE errors on categories with many products.,Omezuje počet produktů odesílaných v události <strong>view_item_list</strong> na stránkách kategorií. Nastavte na <strong>0</strong> nebo ponechte prázdné pro bez omezení. Užitečné pro předcházení chybám GA4 EVENT_TOO_LARGE v kategoriích s mnoha produkty.
-Custom Event-scoped Dimensions,Vlastní dimenze na úrovni události
+Custom Event-scoped Dimensions (GTM Extra),Vlastní dimenze na úrovni události (GTM Extra)
 Event-scoped Dimensions,Dimenze na úrovni události
 Dictionary successfully processed.,Slovník byl úspěšně zpracován.
 "<strong>Note</strong>: this option works only when default Magento Cookie Restriction Mode is enabled at <a href=""%1"" target=""_blank"">Stores > Configuration > General > Web > Default Cookie Settings</a>. If you don't use Magento Cookie Restriction Mode, or use any other tool to collect cookies, then GTM JavaScript will be loaded before consent ignoring the ""Load GTM Script Before Consent"" option.<br/><br/>Even if GTM JavaScript is loaded before customer`s consent, GTM still waits for consent to send user data related to advertising and analytics.","<strong>Poznámka</strong>: tato možnost funguje pouze tehdy, když je povolen výchozí režim omezení souborů cookie Magento na adrese <a href=""%1"" target=""_blank"">Obchody > Konfigurace > Obecné > Web > Výchozí nastavení souborů cookie</a>. Pokud nepoužíváte režim omezení souborů cookie Magento nebo používáte jiný nástroj pro jejich sběr, GTM JavaScript bude načten před udělením souhlasu a bude ignorována možnost ""Načíst GTM skript před souhlasem"".<br/><br/>I když je GTM JavaScript načten před udělením souhlasu zákazníkem, GTM stále čeká na souhlas před odesláním uživatelských dat souvisejících s reklamou a analýzou."

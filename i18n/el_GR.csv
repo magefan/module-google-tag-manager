@@ -158,11 +158,11 @@ All Customer Groups,Όλες οι ομάδες πελατών
 Ignored IPs (comma separated),Αγνοούμενες IPs (διαχωρισμένες με κόμμα)
 Requests from these IP addresses will not be tracked via Server Container.,Τα αιτήματα από αυτές τις διευθύνσεις IP δεν θα παρακολουθούνται μέσω του Server Container.
 Display Product Price For,Εμφάνιση τιμής προϊόντος για
-Custom Item-scoped Dimensions,Προσαρμοσμένες διαστάσεις σε επίπεδο στοιχείου
-View Item List,Προβολή λίστας στοιχείων
+Custom Item-scoped Dimensions (GTM Extra),Προσαρμοσμένες διαστάσεις σε επίπεδο στοιχείου (GTM Extra)
+View Item List (GTM Plus),Προβολή λίστας στοιχείων (GTM Plus)
 Maximum Number of Items in View Item List,Μέγιστος αριθμός στοιχείων στη λίστα προβολής στοιχείων
 Limits the number of products sent in the <strong>view_item_list</strong> event on category pages. Set to <strong>0</strong> or leave empty for no limit. Useful for preventing GA4 EVENT_TOO_LARGE errors on categories with many products.,Περιορίζει τον αριθμό των προϊόντων που αποστέλλονται στο συμβάν <strong>view_item_list</strong> σε σελίδες κατηγοριών. Ορίστε σε <strong>0</strong> ή αφήστε κενό για χωρίς όριο. Χρήσιμο για την αποφυγή σφαλμάτων GA4 EVENT_TOO_LARGE σε κατηγορίες με πολλά προϊόντα.
-Custom Event-scoped Dimensions,Προσαρμοσμένες διαστάσεις σε επίπεδο συμβάντος
+Custom Event-scoped Dimensions (GTM Extra),Προσαρμοσμένες διαστάσεις σε επίπεδο συμβάντος (GTM Extra)
 Event-scoped Dimensions,Διαστάσεις σε επίπεδο συμβάντος
 Dictionary successfully processed.,Το λεξικό επεξεργάστηκε επιτυχώς.
 "<strong>Note</strong>: this option works only when default Magento Cookie Restriction Mode is enabled at <a href=""%1"" target=""_blank"">Stores > Configuration > General > Web > Default Cookie Settings</a>. If you don't use Magento Cookie Restriction Mode, or use any other tool to collect cookies, then GTM JavaScript will be loaded before consent ignoring the ""Load GTM Script Before Consent"" option.<br/><br/>Even if GTM JavaScript is loaded before customer`s consent, GTM still waits for consent to send user data related to advertising and analytics.","<strong>Σημείωση</strong>: Αυτή η επιλογή λειτουργεί μόνο όταν είναι ενεργοποιημένη η προεπιλεγμένη λειτουργία περιορισμού cookie Magento στη διεύθυνση <a href=""%1"" target=""_blank"">Καταστήματα > Διαμόρφωση > Γενικά > Ιστός > Προεπιλεγμένες ρυθμίσεις cookie</a>. Εάν δεν χρησιμοποιείτε τη λειτουργία περιορισμού cookie Magento ή χρησιμοποιείτε άλλο εργαλείο συλλογής cookie, το GTM JavaScript θα φορτωθεί πριν τη συγκατάθεση αγνοώντας την επιλογή ""Φόρτωση σεναρίου GTM πριν τη συγκατάθεση"".<br/><br/>Ακόμα κι αν το GTM JavaScript φορτωθεί πριν τη συγκατάθεση του πελάτη, το GTM εξακολουθεί να αναμένει συγκατάθεση πριν αποστείλει δεδομένα χρήστη σχετικά με διαφήμιση και αναλυτικά στοιχεία."

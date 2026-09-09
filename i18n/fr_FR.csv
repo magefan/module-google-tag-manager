@@ -158,11 +158,11 @@ All Customer Groups,Tous les groupes de clients
 Ignored IPs (comma separated),IPs ignorées (séparées par des virgules)
 Requests from these IP addresses will not be tracked via Server Container.,Les requêtes provenant de ces adresses IP ne seront pas suivies via le Server Container.
 Display Product Price For,Afficher le prix du produit pour
-Custom Item-scoped Dimensions,Dimensions personnalisées au niveau de l'article
-View Item List,Afficher la liste des articles
+Custom Item-scoped Dimensions (GTM Extra),Dimensions personnalisées au niveau de l'article (GTM Extra)
+View Item List (GTM Plus),Afficher la liste des articles (GTM Plus)
 Maximum Number of Items in View Item List,Nombre maximum d'articles dans la liste de visualisation des articles
 Limits the number of products sent in the <strong>view_item_list</strong> event on category pages. Set to <strong>0</strong> or leave empty for no limit. Useful for preventing GA4 EVENT_TOO_LARGE errors on categories with many products.,Limite le nombre de produits envoyés dans l'événement <strong>view_item_list</strong> sur les pages de catégories. Définissez sur <strong>0</strong> ou laissez vide pour aucune limite. Utile pour prévenir les erreurs GA4 EVENT_TOO_LARGE sur les catégories avec de nombreux produits.
-Custom Event-scoped Dimensions,Dimensions personnalisées au niveau de l'événement
+Custom Event-scoped Dimensions (GTM Extra),Dimensions personnalisées au niveau de l'événement (GTM Extra)
 Event-scoped Dimensions,Dimensions au niveau de l'événement
 Dictionary successfully processed.,Dictionnaire traité avec succès.
 "<strong>Note</strong>: this option works only when default Magento Cookie Restriction Mode is enabled at <a href=""%1"" target=""_blank"">Stores > Configuration > General > Web > Default Cookie Settings</a>. If you don't use Magento Cookie Restriction Mode, or use any other tool to collect cookies, then GTM JavaScript will be loaded before consent ignoring the ""Load GTM Script Before Consent"" option.<br/><br/>Even if GTM JavaScript is loaded before customer`s consent, GTM still waits for consent to send user data related to advertising and analytics.","<strong>Remarque</strong>: Cette option ne fonctionne que lorsque le mode de restriction des cookies par défaut de Magento est activé à l'adresse <a href=""%1"" target=""_blank"">Boutiques > Configuration > Général > Web > Paramètres de cookies par défaut</a>. Si vous n'utilisez pas le mode de restriction des cookies de Magento ou si vous utilisez un autre outil de collecte de cookies, le JavaScript GTM sera chargé avant le consentement en ignorant l'option ""Charger le script GTM avant le consentement"".<br/><br/>Même si le JavaScript GTM est chargé avant le consentement du client, GTM attend toujours le consentement avant d'envoyer les données utilisateur liées à la publicité et aux analyses."
