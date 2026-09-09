@@ -53,8 +53,7 @@
                 <field id="public_id" translate="label comment" type="text" sortOrder="20" showInDefault="1" showInWebsite="1" showInStore="1">
                     <label>Public ID</label>
                     <comment>
-                        <![CDATA[
-                            <div class="default_loader_mfgtm_js_example">
+                        <![CDATA[<div class="default_loader_mfgtm_js_example">
                                 E.g. <strong>GTM-XXXXXXX</strong><br/>Public ID is used to insert the code to your pages automatically:
                                 <div style="border: 1px dashed #5f5f5f;padding: 5px;background: #f4f4f4;margin-bottom: 14px;white-space: pre-line;">&lt;!-- Google Tag Manager --&gt;
                                     &lt;script&gt;(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({&#39;gtm.start&#39;:
@@ -71,8 +70,7 @@
                                 </div>
                             </div>
                             <div id="mfgtm_js_example"></div>
-                            If you want to paste the GTM script and noscript manually please use the "Head Script and Body Noscript" option as Google Tag Manager Installation Method.
-                        ]]>
+                            If you want to paste the GTM script and noscript manually please use the "Head Script and Body Noscript" option as Google Tag Manager Installation Method.]]>
                     </comment>
                     <depends>
                         <field id="enabled">1</field>
@@ -86,8 +84,7 @@
                         <field id="mfgoogletagmanager/web_container/install_gtm">use_head_and_body_script</field>
                     </depends>
                     <comment>
-                        <![CDATA[
-                            <p>Please navigate to <a href="https://tagmanager.google.com/" title="Google Tag Manager" target="_blank">Google Tag Manager</a> Workspace > Admin > Install Google Tag Manager and copy the <strong>&lt;head&gt;</strong> script.<br/> E.g.<br/>
+                        <![CDATA[<p>Please navigate to <a href="https://tagmanager.google.com/" title="Google Tag Manager" target="_blank">Google Tag Manager</a> Workspace > Admin > Install Google Tag Manager and copy the <strong>&lt;head&gt;</strong> script.<br/> E.g.<br/>
                                 <div style="border: 1px dashed #5f5f5f;padding: 5px;background: #f4f4f4;white-space: pre-line;">&lt;!-- Google Tag Manager --&gt;
                                     &lt;script&gt;(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({&#39;gtm.start&#39;:
                                     new Date().getTime(),event:&#39;gtm.js&#39;});var f=d.getElementsByTagName(s)[0],
@@ -97,8 +94,7 @@
                                     &lt;!-- End Google Tag Manager --&gt;
                                 </div>
                             </p>
-                            <p>Also you can use scripts from the Stape.io or other alternative services for custom GTM Loaders.</p>
-                        ]]>
+                            <p>Also you can use scripts from the Stape.io or other alternative services for custom GTM Loaders.</p>]]>
                     </comment>
                 </field>
                 <field id="noscript_content" translate="label comment" type="textarea" sortOrder="50" showInDefault="1" showInWebsite="1" showInStore="1">
@@ -108,16 +104,14 @@
                         <field id="mfgoogletagmanager/web_container/install_gtm">use_head_and_body_script</field>
                     </depends>
                     <comment>
-                        <![CDATA[
-                            <p>Please navigate to <a href="https://tagmanager.google.com/" title="Google Tag Manager" target="_blank">Google Tag Manager</a> Workspace > Admin > Install Google Tag Manager and copy the <strong>&lt;body&gt;</strong> noscript.<br/>  E.g.<br/>
+                        <![CDATA[<p>Please navigate to <a href="https://tagmanager.google.com/" title="Google Tag Manager" target="_blank">Google Tag Manager</a> Workspace > Admin > Install Google Tag Manager and copy the <strong>&lt;body&gt;</strong> noscript.<br/>  E.g.<br/>
                                 <div style="border: 1px dashed #5f5f5f;padding: 5px;background: #f4f4f4;white-space: pre-line;">&lt;!-- Google Tag Manager (noscript) --&gt;
                                     &lt;noscript&gt;&lt;iframe src=&quot;https://www.googletagmanager.com/ns.html?id=<strong>GTM-XXXXXXX</strong>&quot;
                                     height=&quot;0&quot; width=&quot;0&quot; style=&quot;display:none;visibility:hidden&quot;&gt;&lt;/iframe&gt;&lt;/noscript&gt;
                                     &lt;!-- End Google Tag Manager (noscript) --&gt;
                                 </div>
                             </p>
-                            <p>Also you can use scripts from the Stape.io or other alternative services for custom GTM Loaders.</p>
-                        ]]>
+                            <p>Also you can use scripts from the Stape.io or other alternative services for custom GTM Loaders.</p>]]>
                     </comment>
                 </field>
                 <field id="account_id" translate="label comment" type="text" sortOrder="50" showInDefault="1" showInWebsite="1" showInStore="1">
@@ -126,10 +120,8 @@
                         <field id="enabled">1</field>
                     </depends>
                     <comment>
-                        <![CDATA[
-                            <p>Please get the <a href="https://tagmanager.google.com/" title="Google Tag Manager" target="_blank">Google Tag Manager</a> account ID from the GTM Workspace URL path. E.g.<br/>
-                            <div style="border: 1px dashed #5f5f5f;padding: 5px;background: #f4f4f4;white-space: pre-line;word-break: break-all;">https://tagmanager.google.com/#/container/accounts/<strong>XXXXXXXXXX</strong>/containers/XXXXXXXXX</div></p>
-                        ]]>
+                        <![CDATA[<p>Please get the <a href="https://tagmanager.google.com/" title="Google Tag Manager" target="_blank">Google Tag Manager</a> account ID from the GTM Workspace URL path. E.g.<br/>
+                            <div style="border: 1px dashed #5f5f5f;padding: 5px;background: #f4f4f4;white-space: pre-line;word-break: break-all;">https://tagmanager.google.com/#/container/accounts/<strong>XXXXXXXXXX</strong>/containers/XXXXXXXXX</div></p>]]>
                     </comment>
                 </field>
                 <field id="container_id" translate="label comment" type="text" sortOrder="60" showInDefault="1" showInWebsite="1" showInStore="1">
@@ -138,18 +130,14 @@
                         <field id="enabled">1</field>
                     </depends>
                     <comment>
-                        <![CDATA[
-                            <p>Please get the <a href="https://tagmanager.google.com/" title="Google Tag Manager" target="_blank">Google Tag Manager</a> container ID from the GTM Workspace URL path. E.g.<br/>
-                            <div style="border: 1px dashed #5f5f5f;padding: 5px;background: #f4f4f4;white-space: pre-line;word-break: break-all;">https://tagmanager.google.com/#/container/accounts/XXXXXXXXXX/containers/<strong>XXXXXXXXX</strong></div></p>
-                        ]]>
+                        <![CDATA[<p>Please get the <a href="https://tagmanager.google.com/" title="Google Tag Manager" target="_blank">Google Tag Manager</a> container ID from the GTM Workspace URL path. E.g.<br/>
+                            <div style="border: 1px dashed #5f5f5f;padding: 5px;background: #f4f4f4;white-space: pre-line;word-break: break-all;">https://tagmanager.google.com/#/container/accounts/XXXXXXXXXX/containers/<strong>XXXXXXXXX</strong></div></p>]]>
                     </comment>
                 </field>
                 <field id="gtg_enabled" translate="label comment" type="select" sortOrder="70" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
                     <label>Enable Google Tag Gateway (GTM Extra)</label>
                     <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
-                    <comment><![CDATA[
-                        We recommend Google tag gateway for the most durable tag configuration. Read more about  <a href="https://developers.google.com/tag-platform/tag-manager/gateway/setup-guide?setup=manual" title="Google Tag Gateway" target="_blank">Google tag gateway</a>.
-                        ]]>
+                    <comment><![CDATA[We recommend Google tag gateway for the most durable tag configuration. Read more about  <a href="https://developers.google.com/tag-platform/tag-manager/gateway/setup-guide?setup=manual" title="Google Tag Gateway" target="_blank">Google tag gateway</a>.]]>
                     </comment>
                     <depends>
                         <field id="mfgoogletagmanager/web_container/enabled">1</field>
@@ -168,20 +156,16 @@
                     <depends>
                         <field id="enabled">1</field>
                     </depends>
-                    <comment><![CDATA[
-                        <div class="default_loader_mfgtm_js_example">
-                        E.g. <strong>GTM-XXXXXXX</strong><br/>
-                    ]]></comment>
+                    <comment><![CDATA[<div class="default_loader_mfgtm_js_example">
+                        E.g. <strong>GTM-XXXXXXX</strong><br/>]]></comment>
                 </field>
                 <field id="account_id" translate="label comment" type="text" sortOrder="50" showInDefault="1" showInWebsite="1" showInStore="1">
                     <label>Account ID</label>
                     <depends>
                         <field id="enabled">1</field>
                     </depends>
-                    <comment><![CDATA[
-                            <p>Please get the <a href="https://tagmanager.google.com/" title="Google Tag Manager" target="_blank">Google Tag Manager</a> account ID from the GTM Workspace URL path. E.g.<br/>
-                            <div style="border: 1px dashed #5f5f5f;padding: 5px;background: #f4f4f4;white-space: pre-line;word-break: break-all;">https://tagmanager.google.com/#/container/accounts/<strong>XXXXXXXXXX</strong>/containers/XXXXXXXXX</div></p>
-                        ]]>
+                    <comment><![CDATA[<p>Please get the <a href="https://tagmanager.google.com/" title="Google Tag Manager" target="_blank">Google Tag Manager</a> account ID from the GTM Workspace URL path. E.g.<br/>
+                            <div style="border: 1px dashed #5f5f5f;padding: 5px;background: #f4f4f4;white-space: pre-line;word-break: break-all;">https://tagmanager.google.com/#/container/accounts/<strong>XXXXXXXXXX</strong>/containers/XXXXXXXXX</div></p>]]>
                     </comment>
                 </field>
                 <field id="container_id" translate="label comment" type="text" sortOrder="60" showInDefault="1" showInWebsite="1" showInStore="1">
@@ -189,10 +173,8 @@
                     <depends>
                         <field id="enabled">1</field>
                     </depends>
-                    <comment><![CDATA[
-                            <p>Please get the <a href="https://tagmanager.google.com/" title="Google Tag Manager" target="_blank">Google Tag Manager</a> container ID from the GTM Workspace URL path. E.g.<br/>
-                            <div style="border: 1px dashed #5f5f5f;padding: 5px;background: #f4f4f4;white-space: pre-line;word-break: break-all;">https://tagmanager.google.com/#/container/accounts/XXXXXXXXXX/containers/<strong>XXXXXXXXX</strong></div></p>
-                        ]]>
+                    <comment><![CDATA[<p>Please get the <a href="https://tagmanager.google.com/" title="Google Tag Manager" target="_blank">Google Tag Manager</a> container ID from the GTM Workspace URL path. E.g.<br/>
+                            <div style="border: 1px dashed #5f5f5f;padding: 5px;background: #f4f4f4;white-space: pre-line;word-break: break-all;">https://tagmanager.google.com/#/container/accounts/XXXXXXXXXX/containers/<strong>XXXXXXXXX</strong></div></p>]]>
                     </comment>
                 </field>
                 <field id="tag_server_url" translate="label comment" type="text" sortOrder="60" showInDefault="1" showInWebsite="1" showInStore="1">
@@ -200,15 +182,13 @@
                     <depends>
                         <field id="enabled">1</field>
                     </depends>
-                    <comment><![CDATA[
-                            E.g. <strong>https://server.domain</strong><br/>
-                        ]]>
+                    <comment><![CDATA[E.g. <strong>https://server.domain</strong><br/>]]>
                     </comment>
                 </field>
 
                 <field id="headless_storefront" translate="label comment" type="select" sortOrder="70" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
                     <label>Headless Storefront</label>
-                    <comment><![CDATA[ Please select "Yes" if you have a PWA storefront.]]>
+                    <comment><![CDATA[Please select "Yes" if you have a PWA storefront.]]>
                     </comment>
                     <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
                     <depends>
@@ -217,7 +197,7 @@
                 </field>
                 <field id="track_missing_purchase_events_only" translate="label comment" type="select" sortOrder="80" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
                     <label>Track Missing Purchase Events Only</label>
-                    <comment><![CDATA[ Please select "Yes" if you would like to use GTM Server Container to track missing purchase events only.]]>
+                    <comment><![CDATA[Please select "Yes" if you would like to use GTM Server Container to track missing purchase events only.]]>
                     </comment>
                     <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
                     <depends>
@@ -244,12 +224,10 @@
                         <depends>
                             <field id="enabled">1</field>
                         </depends>
-                        <comment><![CDATA[
-                                You can get the X-Gtm-Server-Preview value in the <a href="https://tagmanager.google.com/" title="Google Tag Manager" target="_blank">Google Tag Manager</a> container >
+                        <comment><![CDATA[You can get the X-Gtm-Server-Preview value in the <a href="https://tagmanager.google.com/" title="Google Tag Manager" target="_blank">Google Tag Manager</a> container >
                                 Preview > &#10247; > Send requests manually.<br/>
                                 This value is used for debugging and the ability to view events in the preview mode of Google Tag Manager.<br/>
-                                <strong>Important!</strong> This value is changed by Google from time-to-time, before preview, please double check if the value is correct.
-                            ]]>
+                                <strong>Important!</strong> This value is changed by Google from time-to-time, before preview, please double check if the value is correct.]]>
                         </comment>
                     </field>
                     <field id="allow_ips" translate="label comment" type="text" sortOrder="30" showInDefault="1" showInWebsite="1" showInStore="1">
@@ -270,10 +248,8 @@
                 </field>
                 <field id="measurement_id" translate="label comment" type="text" sortOrder="20" showInDefault="1" showInWebsite="1" showInStore="1">
                     <label>Measurement ID</label>
-                    <comment><![CDATA[
-                            <p>Please get the measurement ID from the Stream details page (<a href="https://analytics.google.com/analytics/web/" title="Google Analitics" target="_blank" rel="nofollow noopener">Google Analytics</a> > Admin > Data Streams).</p>
-                            <p>E.g. G-XXXXXXXXXX
-                        ]]>
+                    <comment><![CDATA[<p>Please get the measurement ID from the Stream details page (<a href="https://analytics.google.com/analytics/web/" title="Google Analitics" target="_blank" rel="nofollow noopener">Google Analytics</a> > Admin > Data Streams).</p>
+                            <p>E.g. G-XXXXXXXXXX]]>
                     </comment>
                     <depends>
                         <field id="enable">1</field>
@@ -292,9 +268,7 @@
                     <field id="measurement_enabled" translate="label comment" type="select" sortOrder="20" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
                         <label>Enabled</label>
                         <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
-                        <comment><![CDATA[
-                         The <a href="https://developers.google.com/analytics/devguides/collection/protocol/ga4" target="_blank" rel="nofollow noopener" title="Measurement Protocol (Google Analytics 4)">Google Analytics Measurement Protocol</a> enables server-side GA4 tracking. You can use it to track missing purchase events.
-                    ]]>
+                        <comment><![CDATA[The <a href="https://developers.google.com/analytics/devguides/collection/protocol/ga4" target="_blank" rel="nofollow noopener" title="Measurement Protocol (Google Analytics 4)">Google Analytics Measurement Protocol</a> enables server-side GA4 tracking. You can use it to track missing purchase events.]]>
                         </comment>
                         <depends>
                             <field id="mfgoogletagmanager/server_container/enabled">0</field>
@@ -302,12 +276,10 @@
                     </field>
                     <field id="api_secret" translate="label comment" type='obscure' sortOrder="20" showInDefault="1" showInWebsite="1" showInStore="1">
                         <label>API Secret</label>
-                        <comment><![CDATA[
-                          Required. An API Secret that is generated through the Google Analytics UI.<br/>
+                        <comment><![CDATA[Required. An API Secret that is generated through the Google Analytics UI.<br/>
 
 To create a new secret, navigate in the
-<a href="https://analytics.google.com/analytics/web/" title="Google Analitics" target="_blank" rel="nofollow noopener">Google Analytics</a> > Admin > Data Streams > choose your stream > Measurement Protocol > Create.
-                    ]]>
+<a href="https://analytics.google.com/analytics/web/" title="Google Analitics" target="_blank" rel="nofollow noopener">Google Analytics</a> > Admin > Data Streams > choose your stream > Measurement Protocol > Create.]]>
                         </comment>
                         <backend_model>Magento\Config\Model\Config\Backend\Encrypted</backend_model>
                         <depends>
@@ -321,10 +293,8 @@ To create a new secret, navigate in the
                 <label>Google Ads (GTM Plus)</label>
                 <field id="tag_id" translate="label comment" type="text" sortOrder="20" showInDefault="1" showInWebsite="1" showInStore="1">
                     <label>Tag ID</label>
-                    <comment><![CDATA[
-                            <p>This option is required if you would like to use Google Ads. <a href="https://support.google.com/tagmanager/answer/12002338#Tag" title="Where to find Tag ID?" target="_blank" rel="nofollow noopener">Where to find Tag ID?</a></p>
-                            <p>E.g. AW-XXXXXXXXXXX
-                        ]]>
+                    <comment><![CDATA[<p>This option is required if you would like to use Google Ads. <a href="https://support.google.com/tagmanager/answer/12002338#Tag" title="Where to find Tag ID?" target="_blank" rel="nofollow noopener">Where to find Tag ID?</a></p>
+                            <p>E.g. AW-XXXXXXXXXXX]]>
                     </comment>
                 </field>
                 <group id="conversion" translate="label" type="text" sortOrder="40" showInDefault="1" showInWebsite="1" showInStore="1">
@@ -338,20 +308,14 @@ To create a new secret, navigate in the
                         <label>Purchase</label>
                         <field id="conversion_id" translate="label comment" type="text" sortOrder="10" showInDefault="1" showInWebsite="1" showInStore="1">
                             <label>Conversion ID</label>
-                            <comment><![CDATA[
-                                <a href="https://magefan.com/magento-2-google-tag-manager/conversion-tracking#step-2-get-conversion-id-and-conversion-label" target="_blank" rel="nofollow noopener" title="Where to find Google Ads Conversion ID">Where to find Conversion ID?</a>
-                                ]]>
-                            </comment>
+                            <comment><![CDATA[<a href="https://magefan.com/magento-2-google-tag-manager/conversion-tracking#step-2-get-conversion-id-and-conversion-label" target="_blank" rel="nofollow noopener" title="Where to find Google Ads Conversion ID">Where to find Conversion ID?</a>]]></comment>
                             <depends>
                                 <field id="enable">1</field>
                             </depends>
                         </field>
                         <field id="conversion_label" translate="label comment" type="text" sortOrder="20" showInDefault="1" showInWebsite="1" showInStore="1">
                             <label>Conversion Label</label>
-                            <comment><![CDATA[
-                                <a href="https://magefan.com/magento-2-google-tag-manager/conversion-tracking#step-2-get-conversion-id-and-conversion-label" target="_blank" rel="nofollow noopener" title="Where to find Google Ads Conversion Label">Where to find Conversion Label?</a>
-                                ]]>
-                            </comment>
+                            <comment><![CDATA[<a href="https://magefan.com/magento-2-google-tag-manager/conversion-tracking#step-2-get-conversion-id-and-conversion-label" target="_blank" rel="nofollow noopener" title="Where to find Google Ads Conversion Label">Where to find Conversion Label?</a>]]></comment>
                             <depends>
                                 <field id="enable">1</field>
                             </depends>
@@ -362,37 +326,25 @@ To create a new secret, navigate in the
                             <field id="enable" translate="label comment" type="select" sortOrder="10" showInDefault="1" showInWebsite="1" showInStore="1">
                                 <label>Enable</label>
                                 <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
-                                <comment><![CDATA[
-                                 You can submit cart data (sold products,their quantity, and price) for sale conversions to get cart conversions reporting in Google Ads.
-                                ]]>
-                                </comment>
+                                <comment><![CDATA[You can submit cart data (sold products,their quantity, and price) for sale conversions to get cart conversions reporting in Google Ads.]]></comment>
                             </field>
                             <field id="merchant_id" translate="label comment" type="text" sortOrder="20" showInDefault="1" showInWebsite="1" showInStore="1">
                                 <label>Merchant ID</label>
-                                <comment><![CDATA[
-                                    The Merchant Center ID where your items are uploaded.
-                                ]]>
-                                </comment>
+                                <comment><![CDATA[The Merchant Center ID where your items are uploaded.]]></comment>
                                 <depends>
                                     <field id="enable">1</field>
                                 </depends>
                             </field>
                             <field id="feed_country" translate="label comment" type="text" sortOrder="30" showInDefault="1" showInWebsite="1" showInStore="1">
                                 <label>Feed Country</label>
-                                <comment><![CDATA[
-                                    The country associated with the feed where your items are uploaded. <br> <a href="http://www.unicode.org/repos/cldr/tags/latest/common/main/en.xml" target="_blank">Use CLDR territory codes</a>.
-                                ]]>
-                                </comment>
+                                <comment><![CDATA[The country associated with the feed where your items are uploaded. <br> <a href="http://www.unicode.org/repos/cldr/tags/latest/common/main/en.xml" target="_blank">Use CLDR territory codes</a>.]]></comment>
                                 <depends>
                                     <field id="enable">1</field>
                                 </depends>
                             </field>
                             <field id="feed_language" translate="label comment" type="text" sortOrder="30" showInDefault="1" showInWebsite="1" showInStore="1">
                                 <label>Feed Language</label>
-                                <comment><![CDATA[
-                                    The language associated with the feed where your items are uploaded. <br> <a href="http://www.unicode.org/repos/cldr/tags/latest/common/main/en.xml" target="_blank">Use CLDR territory codes</a>.
-                                ]]>
-                                </comment>
+                                <comment><![CDATA[The language associated with the feed where your items are uploaded. <br> <a href="http://www.unicode.org/repos/cldr/tags/latest/common/main/en.xml" target="_blank">Use CLDR territory codes</a>.]]></comment>
                                 <depends>
                                     <field id="enable">1</field>
                                 </depends>
@@ -414,20 +366,14 @@ To create a new secret, navigate in the
                     </field>
                     <field id="conversion_id" translate="label comment" type="text" sortOrder="20" showInDefault="1" showInWebsite="1" showInStore="1">
                         <label>Conversion ID</label>
-                        <comment><![CDATA[
-                                <a href="https://support.google.com/tagmanager/answer/6106960" target="_blank" rel="nofollow noopener" title="Where to find Google Dynamic Remarketing Conversion ID">Where to find Conversion ID?</a>
-                                ]]>
-                        </comment>
+                        <comment><![CDATA[<a href="https://support.google.com/tagmanager/answer/6106960" target="_blank" rel="nofollow noopener" title="Where to find Google Dynamic Remarketing Conversion ID">Where to find Conversion ID?</a>]]></comment>
                         <depends>
                             <field id="enable">1</field>
                         </depends>
                     </field>
                     <field id="conversion_label" translate="label comment" type="text" sortOrder="30" showInDefault="1" showInWebsite="1" showInStore="1">
                         <label>Conversion Label</label>
-                        <comment><![CDATA[
-                                <a href="https://support.google.com/tagmanager/answer/6106960" target="_blank" rel="nofollow noopener" title="Where to find Google Dynamic Remarketing Conversion Label">Where to find Conversion Label?</a>
-                                ]]>
-                        </comment>
+                        <comment><![CDATA[<a href="https://support.google.com/tagmanager/answer/6106960" target="_blank" rel="nofollow noopener" title="Where to find Google Dynamic Remarketing Conversion Label">Where to find Conversion Label?</a>]]></comment>
                         <depends>
                             <field id="enable">1</field>
                         </depends>
@@ -478,14 +424,10 @@ To create a new secret, navigate in the
                         <label>Track Admin Orders (GTM Extra)</label>
                         <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
                     </field>
-                    <field id="allowed_order_status" translate="label" type="multiselect" sortOrder="10" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <field id="allowed_order_status" translate="label comment" type="multiselect" sortOrder="10" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
                         <label>Allowed Order Status (GTM Extra)</label>
                         <source_model>Magefan\GoogleTagManager\Model\Config\Source\OrderStatuses</source_model>
-                        <comment><![CDATA[
-                            <p>Only orders with this status will be tracked.</p>
-                            <p><strong>Note:</strong> This option will be ignored if the GTM Server Container and the Measurement Protocol are disabled.</p>
-                        ]]>
-                        </comment>
+                        <comment><![CDATA[<p>Only orders with this status will be tracked.</p><p><strong>Note:</strong> This option will be ignored if the GTM Server Container and the Measurement Protocol are disabled.</p>]]></comment>
                         <can_be_empty>1</can_be_empty>
                     </field>
                 </group>
@@ -528,8 +470,7 @@ To create a new secret, navigate in the
                     <label>Enable Google Consent Mode</label>
                     <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
                     <comment>
-                        <![CDATA[
-                            <p>If set to "Yes" Google Tag Manager Extension will set consent as "denied" by default for measurement capabilities. For example:
+                        <![CDATA[<p>If set to "Yes" Google Tag Manager Extension will set consent as "denied" by default for measurement capabilities. For example:
     <div style="border: 1px dashed #5f5f5f;padding: 5px;background: #f4f4f4;white-space: pre;">    gtag('consent', 'default', {
         'ad_storage': 'denied',
         'ad_user_data': 'denied',
@@ -539,8 +480,7 @@ To create a new secret, navigate in the
         wait_for_update: 2000
     });</div>
                             Lear more about <a href="https://developers.google.com/tag-platform/security/guides/consent?consentmode=advanced" target="_blank" title="Google Consent Mode">Google Consent Mode</a>.<br/>
-                            This option is also compatible with Google Consent Mode V2.
-                        ]]>
+                            This option is also compatible with Google Consent Mode V2.]]>
                     </comment>
                 </field>
                 <field id="load_before_consent" translate="label comment" type="select" sortOrder="10" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">

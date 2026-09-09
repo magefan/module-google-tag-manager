@@ -1,0 +1,260 @@
+"<strong>Attention!</strong> Once you change and save the ""Web/Server Container"", ""Google Analytics 4"" or ""Google Ads"" settings, please don't forget to scroll down to the ""Export Container"" section and click the ""Generate JSON Container & Download File"" button to export container data. After you save the file, %1import it to your Google Tag Manager container.%2","<strong>Dikkat!</strong> ""Web/Sunucu Kapsayıcı"", ""Google Analytics 4"" veya ""Google Ads"" ayarlarını değiştirip kaydettikten sonra, kapsayıcı verilerini dışa aktarmak için ""Kapsayıcıyı Dışa Aktar"" bölümüne inerek ""JSON Kapsayıcısı Oluştur ve Dosyayı İndir"" düğmesine tıklamayı unutmayın. Dosyayı kaydettikten sonra %1Google Tag Manager kapsayıcınıza aktarın.%2"
+GA4 Measurement Protocol is not available while %1GTM Server Container%2 is enabled.,"GA4 Measurement Protocol, %1GTM Server Container%2 etkinken kullanılamaz."
+This option is available in <strong>%1</strong> plan only.,Bu seçenek yalnızca <strong>%1</strong> planında kullanılabilir.
+This option is available in <strong>Plus or Extra</strong> plans only.,Bu seçenek yalnızca <strong>Plus veya Extra</strong> planlarında kullanılabilir.
+Something went wrong while generating the file.,Dosya oluşturulurken bir hata oluştu.
+--Please Select--,--Lütfen Seçin--
+Public ID,Genel ID
+Head Script and Body Noscript,Head Betiği ve Body Noscript
+any,any
+Any status,Herhangi bir durum
+Could not save the transaction: %1,İşlem kaydedilemedi: %1
+"Transaction with id ""%1"" does not exist.","Kimliği ""%1"" olan işlem mevcut değil."
+Generate JSON Container & Download File,JSON Kapsayıcısı Oluştur ve Dosyayı İndir
+"Once the JSON file is downloaded, upload it to %1 > Choose %2 Container > Admin > Import Container.",JSON dosyası indirildikten sonra şu adrese yükleyin: %1 > %2 Kapsayıcısını Seçin > Admin > Import Container.
+Available in Plus or Extra plans only,Yalnızca Plus veya Extra planlarında kullanılabilir
+GTM Plus,GTM Plus
+Available in Extra plan only,Yalnızca Extra planında kullanılabilir
+GTM Extra,GTM Extra
+Google Tag Manager Section,Google Tag Manager Bölümü
+Google Tag Manager and Analytics,Google Tag Manager ve Analytics
+General,Genel
+Enable Extension,Eklentiyi Etkinleştir
+Product Key,Ürün Anahtarı
+Web Container,Web Kapsayıcısı
+Enable Web Container,Web Kapsayıcısını Etkinleştir
+Google Tag Manager Installation Method,Google Tag Manager Kurulum Yöntemi
+Head Script,Head Betiği
+Body Noscript,Body Noscript
+Account ID,Hesap ID'si
+"<p>Please get the <a href=""https://tagmanager.google.com/"" title=""Google Tag Manager"" target=""_blank"">Google Tag Manager</a> account ID from the GTM Workspace URL path. E.g.<br/>
+                            <div style=""border: 1px dashed #5f5f5f;padding: 5px;background: #f4f4f4;white-space: pre-line;word-break: break-all;"">https://tagmanager.google.com/#/container/accounts/<strong>XXXXXXXXXX</strong>/containers/XXXXXXXXX</div></p>","<p><a href=""https://tagmanager.google.com/"" title=""Google Tag Manager"" target=""_blank"">Google Tag Manager</a> hesap ID'sini GTM Workspace URL yolundan alın. Örn.<br/>
+                            <div style=""border: 1px dashed #5f5f5f;padding: 5px;background: #f4f4f4;white-space: pre-line;word-break: break-all;"">https://tagmanager.google.com/#/container/accounts/<strong>XXXXXXXXXX</strong>/containers/XXXXXXXXX</div></p>"
+Container ID,Kapsayıcı ID'si
+"<p>Please get the <a href=""https://tagmanager.google.com/"" title=""Google Tag Manager"" target=""_blank"">Google Tag Manager</a> container ID from the GTM Workspace URL path. E.g.<br/>
+                            <div style=""border: 1px dashed #5f5f5f;padding: 5px;background: #f4f4f4;white-space: pre-line;word-break: break-all;"">https://tagmanager.google.com/#/container/accounts/XXXXXXXXXX/containers/<strong>XXXXXXXXX</strong></div></p>","<p><a href=""https://tagmanager.google.com/"" title=""Google Tag Manager"" target=""_blank"">Google Tag Manager</a> kapsayıcı ID'sini GTM Workspace URL yolundan alın. Örn.<br/>
+                            <div style=""border: 1px dashed #5f5f5f;padding: 5px;background: #f4f4f4;white-space: pre-line;word-break: break-all;"">https://tagmanager.google.com/#/container/accounts/XXXXXXXXXX/containers/<strong>XXXXXXXXX</strong></div></p>"
+Enable Google Tag Gateway (GTM Extra),Google Tag Gateway'i Etkinleştir (GTM Extra)
+"We recommend Google tag gateway for the most durable tag configuration. Read more about  <a href=""https://developers.google.com/tag-platform/tag-manager/gateway/setup-guide?setup=manual"" title=""Google Tag Gateway"" target=""_blank"">Google tag gateway</a>.","En dayanıklı etiket yapılandırması için Google tag gateway'i öneririz. <a href=""https://developers.google.com/tag-platform/tag-manager/gateway/setup-guide?setup=manual"" title=""Google Tag Gateway"" target=""_blank"">Google tag gateway</a> hakkında daha fazla bilgi edinin."
+Server Container (GTM Extra),Sunucu Kapsayıcısı (GTM Extra)
+Enable Server Container,Sunucu Kapsayıcısını Etkinleştir
+"<div class=""default_loader_mfgtm_js_example"">
+                        E.g. <strong>GTM-XXXXXXX</strong><br/>","<div class=""default_loader_mfgtm_js_example"">
+                        Örn. <strong>GTM-XXXXXXX</strong><br/>"
+Tag Server Url,Etiket Sunucusu URL'si
+E.g. <strong>https://server.domain</strong><br/>,Örn. <strong>https://server.domain</strong><br/>
+Headless Storefront,Headless Vitrin
+"Please select ""Yes"" if you have a PWA storefront.","Bir PWA vitriniz varsa ""Evet"" seçeneğini seçin."
+Track Missing Purchase Events Only,Yalnızca Eksik Satın Alma Olaylarını İzle
+"Please select ""Yes"" if you would like to use GTM Server Container to track missing purchase events only.","GTM Server Container'ı yalnızca eksik satın alma olaylarını izlemek için kullanmak istiyorsanız ""Evet"" seçeneğini seçin."
+Debug View / Preview,Hata Ayıklama Görünümü / Önizleme
+Enable,Etkinleştir
+X-Gtm-Server-Preview HTTP Header (optional),X-Gtm-Server-Preview HTTP Başlığı (isteğe bağlı)
+"You can get the X-Gtm-Server-Preview value in the <a href=""https://tagmanager.google.com/"" title=""Google Tag Manager"" target=""_blank"">Google Tag Manager</a> container >
+                                Preview > &#10247; > Send requests manually.<br/>
+                                This value is used for debugging and the ability to view events in the preview mode of Google Tag Manager.<br/>
+                                <strong>Important!</strong> This value is changed by Google from time-to-time, before preview, please double check if the value is correct.","X-Gtm-Server-Preview değerini <a href=""https://tagmanager.google.com/"" title=""Google Tag Manager"" target=""_blank"">Google Tag Manager</a> kapsayıcısında alabilirsiniz >
+                                Preview > &#10247; > Send requests manually.<br/>
+                                Bu değer, hata ayıklama ve Google Tag Manager önizleme modunda olayları görüntüleme amacıyla kullanılır.<br/>
+                                <strong>Önemli!</strong> Bu değer Google tarafından zaman zaman değiştirilmektedir; önizlemeden önce değerin doğru olup olmadığını kontrol edin."
+Allowed IPs (comma separated),İzin Verilen IP'ler (virgülle ayrılmış)
+Leave empty for access from any location.,Herhangi bir konumdan erişim için boş bırakın.
+Google Analytics 4,Google Analytics 4
+Measurement ID,Ölçüm Kimliği
+"<p>Please get the measurement ID from the Stream details page (<a href=""https://analytics.google.com/analytics/web/"" title=""Google Analitics"" target=""_blank"" rel=""nofollow noopener"">Google Analytics</a> > Admin > Data Streams).</p>
+                            <p>E.g. G-XXXXXXXXXX","<p>Ölçüm kimliğini Akış ayrıntıları sayfasından alın (<a href=""https://analytics.google.com/analytics/web/"" title=""Google Analitics"" target=""_blank"" rel=""nofollow noopener"">Google Analytics</a> > Admin > Data Streams).</p>
+                            <p>Örn. G-XXXXXXXXXX"
+Events,Etkinlikler
+Measurement Protocol (GTM Extra),Measurement Protocol (GTM Extra)
+Enabled,Etkinleştirildi
+"The <a href=""https://developers.google.com/analytics/devguides/collection/protocol/ga4"" target=""_blank"" rel=""nofollow noopener"" title=""Measurement Protocol (Google Analytics 4)"">Google Analytics Measurement Protocol</a> enables server-side GA4 tracking. You can use it to track missing purchase events.","<a href=""https://developers.google.com/analytics/devguides/collection/protocol/ga4"" target=""_blank"" rel=""nofollow noopener"" title=""Measurement Protocol (Google Analytics 4)"">Google Analytics Measurement Protocol</a>, sunucu tarafında GA4 izlemeyi etkinleştirir. Eksik satın alma olaylarını izlemek için kullanabilirsiniz."
+API Secret,API Sırrı
+"Required. An API Secret that is generated through the Google Analytics UI.<br/>
+
+To create a new secret, navigate in the
+<a href=""https://analytics.google.com/analytics/web/"" title=""Google Analitics"" target=""_blank"" rel=""nofollow noopener"">Google Analytics</a> > Admin > Data Streams > choose your stream > Measurement Protocol > Create.","Zorunlu. Google Analytics arayüzü aracılığıyla oluşturulan bir API Sırrı.<br/>
+
+Yeni bir sır oluşturmak için
+<a href=""https://analytics.google.com/analytics/web/"" title=""Google Analitics"" target=""_blank"" rel=""nofollow noopener"">Google Analytics</a> > Admin > Data Streams > akışınızı seçin > Measurement Protocol > Create adımlarını izleyin."
+Google Ads (GTM Plus),Google Ads (GTM Plus)
+Tag ID,Etiket Kimliği
+"<p>This option is required if you would like to use Google Ads. <a href=""https://support.google.com/tagmanager/answer/12002338#Tag"" title=""Where to find Tag ID?"" target=""_blank"" rel=""nofollow noopener"">Where to find Tag ID?</a></p>
+                            <p>E.g. AW-XXXXXXXXXXX","<p>Google Ads'i kullanmak istiyorsanız bu seçenek zorunludur. <a href=""https://support.google.com/tagmanager/answer/12002338#Tag"" title=""Etiket Kimliği nerede bulunur?"" target=""_blank"" rel=""nofollow noopener"">Etiket Kimliği nerede bulunur?</a></p>
+                            <p>Örn. AW-XXXXXXXXXXX"
+Conversion Tracking,Dönüşüm Takibi
+Purchase,Satın Alma
+Conversion ID,Dönüşüm Kimliği
+"<a href=""https://magefan.com/magento-2-google-tag-manager/conversion-tracking#step-2-get-conversion-id-and-conversion-label"" target=""_blank"" rel=""nofollow noopener"" title=""Where to find Google Ads Conversion ID"">Where to find Conversion ID?</a>","<a href=""https://magefan.com/magento-2-google-tag-manager/conversion-tracking#step-2-get-conversion-id-and-conversion-label"" target=""_blank"" rel=""nofollow noopener"" title=""Google Ads Dönüşüm Kimliği nerede bulunur"">Dönüşüm Kimliği nerede bulunur?</a>"
+Conversion Label,Dönüşüm Etiketi
+"<a href=""https://magefan.com/magento-2-google-tag-manager/conversion-tracking#step-2-get-conversion-id-and-conversion-label"" target=""_blank"" rel=""nofollow noopener"" title=""Where to find Google Ads Conversion Label"">Where to find Conversion Label?</a>","<a href=""https://magefan.com/magento-2-google-tag-manager/conversion-tracking#step-2-get-conversion-id-and-conversion-label"" target=""_blank"" rel=""nofollow noopener"" title=""Google Ads Dönüşüm Etiketi nerede bulunur"">Dönüşüm Etiketi nerede bulunur?</a>"
+Cart Data,Sepet Verileri
+"You can submit cart data (sold products,their quantity, and price) for sale conversions to get cart conversions reporting in Google Ads.","Satış dönüşümleri için sepet verilerini (satılan ürünler, miktarları ve fiyatları) göndererek Google Ads'de sepet dönüşüm raporları alabilirsiniz."
+Merchant ID,Satıcı Kimliği
+The Merchant Center ID where your items are uploaded.,Ürünlerinizin yüklendiği Merchant Center Kimliği.
+Feed Country,Feed Ülkesi
+"The country associated with the feed where your items are uploaded. <br> <a href=""http://www.unicode.org/repos/cldr/tags/latest/common/main/en.xml"" target=""_blank"">Use CLDR territory codes</a>.","Ürünlerinizin yüklendiği feed ile ilişkili ülke. <br> <a href=""http://www.unicode.org/repos/cldr/tags/latest/common/main/en.xml"" target=""_blank"">CLDR bölge kodlarını kullanın</a>."
+Feed Language,Feed Dili
+"The language associated with the feed where your items are uploaded. <br> <a href=""http://www.unicode.org/repos/cldr/tags/latest/common/main/en.xml"" target=""_blank"">Use CLDR territory codes</a>.","Ürünlerinizin yüklendiği feed ile ilişkili dil. <br> <a href=""http://www.unicode.org/repos/cldr/tags/latest/common/main/en.xml"" target=""_blank"">CLDR bölge kodlarını kullanın</a>."
+Remarketing,Yeniden Pazarlama
+"<a href=""https://support.google.com/tagmanager/answer/6106960"" target=""_blank"" rel=""nofollow noopener"" title=""Where to find Google Dynamic Remarketing Conversion ID"">Where to find Conversion ID?</a>","<a href=""https://support.google.com/tagmanager/answer/6106960"" target=""_blank"" rel=""nofollow noopener"" title=""Google Dinamik Yeniden Pazarlama Dönüşüm Kimliği nerede bulunur"">Dönüşüm Kimliği nerede bulunur?</a>"
+"<a href=""https://support.google.com/tagmanager/answer/6106960"" target=""_blank"" rel=""nofollow noopener"" title=""Where to find Google Dynamic Remarketing Conversion Label"">Where to find Conversion Label?</a>","<a href=""https://support.google.com/tagmanager/answer/6106960"" target=""_blank"" rel=""nofollow noopener"" title=""Google Dinamik Yeniden Pazarlama Dönüşüm Etiketi nerede bulunur"">Dönüşüm Etiketi nerede bulunur?</a>"
+Product Attributes Mapping,Ürün Öznitelikleri Eşleme
+Product Identifier,Ürün Tanımlayıcısı
+Brand Identifier,Marka Tanımlayıcısı
+Include Categories,Kategorileri Dahil Et
+"<strong class=""colorRed"">Warning!</strong> Enabling this option may cause the performance impact.","<strong class=""colorRed"">Uyarı!</strong> Bu seçeneğin etkinleştirilmesi performansı olumsuz etkileyebilir."
+Include Shipping In Purchase Value,Satın Alma Değerine Kargo Dahil Et
+"If enabled, shipping amount will be included into purchase value (the monetary value of the event).",Etkinleştirilirse kargo tutarı satın alma değerine (etkinliğin parasal değeri) dahil edilir.
+Include Tax In Purchase Value,Satın Alma Değerine Vergi Dahil Et
+"If enabled, TAX price amount will be included into purchase value (the monetary value of the event).",Etkinleştirilirse vergi tutarı satın alma değerine (etkinliğin parasal değeri) dahil edilir.
+Track Admin Orders (GTM Extra),Yönetici Siparişlerini İzle (GTM Extra)
+Allowed Order Status (GTM Extra),İzin Verilen Sipariş Durumu (GTM Extra)
+Page Speed Optimization,Sayfa Hızı Optimizasyonu
+Enable Deferred Script Load,Ertelenmiş Betik Yüklemeyi Etkinleştir
+"If enabled Google Tag Manager JavaScript will be loaded only after users first click, scroll, or mouse touch. You can enable it for better page speed performance.","Etkinleştirilirse Google Tag Manager JavaScript yalnızca kullanıcının ilk tıklama, kaydırma veya fare hareketiyle yüklenir. Daha iyi sayfa hızı performansı için etkinleştirebilirsiniz."
+Third-Party Google Analytics and Google Ads,Üçüncü Taraf Google Analytics ve Google Ads
+"If disabled, Magefan Google Tag Manager Extension prevents the execution of default Magento and custom JavaScripts for Google Analytics, Google Ads, and GTM. Please note that enabling this option can lead to event duplications and double tracking.","Devre dışı bırakılırsa Magefan Google Tag Manager Eklentisi, Google Analytics, Google Ads ve GTM için varsayılan Magento ve özel JavaScript'lerin çalışmasını engeller. Bu seçeneğin etkinleştirilmesinin etkinlik tekrarlarına ve çift izlemeye yol açabileceğini lütfen unutmayın."
+GDPR/CCPA/LGPD (Customer Data Protection Regulation),GDPR/CCPA/LGPD (Müşteri Veri Koruma Yönetmeliği)
+Enable Google Consent Mode,Google Onay Modunu Etkinleştir
+Load GTM Script Before Consent,GTM Betiğini Onaydan Önce Yükle
+Export Web Container,Web Kapsayıcısını Dışa Aktar
+Export Server Container,Sunucu Kapsayıcısını Dışa Aktar
+<p>Only orders with this status will be tracked.</p><p><strong>Note:</strong> This option will be ignored if the GTM Server Container and the Measurement Protocol are disabled.</p>,<p>Yalnızca bu statüdeki siparişler izlenecektir.</p><p><strong>Not:</strong> GTM Server Container ve Measurement Protocol devre dışı bırakılırsa bu seçenek yok sayılır.</p>
+Could not save the session: %1,Oturum kaydedilemedi: %1
+Could not delete the Session: %1,Oturum silinemedi: %1
+"To generate a JSON container, please enable the extension first.",Bir JSON konteyneri oluşturmak için lütfen önce uzantıyı etkinleştirin.
+Dimension Name,Boyut Adı
+Product Attribute,Ürün Özelliği
+Add,Ekle
+-- Please Select --,-- Lütfen Seçin --
+Product,Ürün
+Order,Sipariş
+Store,Mağaza
+Customer,Müşteri
+Address,Adres
+City,Şehir
+Country Id,Ülke ID
+Email,Email
+Fax,Fax
+First name,Ad
+Last name,Soyad
+Zip/Postal Code,Posta Kodu
+State/Province,Eyalet/İl
+Street,Sokak
+Telephone,Telefon
+Coupon,Kupon
+Order Currency,Sipariş Para Birimi
+Order Discount,Sipariş İndirimi
+Order ID,Sipariş ID
+Order Tax,Sipariş Vergisi
+Order Total,Sipariş Toplamı
+Shipping Amount,Kargo Tutarı
+Store Name,Mağaza Adı
+Currency,Para Birimi
+Store Code,Mağaza Kodu
+Store ID,Mağaza ID
+Parameter,Parametre
+All Customer Groups,Tüm Müşteri Grupları
+Ignored IPs (comma separated),Yoksayılan IP'ler (virgülle ayrılmış)
+Requests from these IP addresses will not be tracked via Server Container.,Bu IP adreslerinden gelen istekler Server Container üzerinden takip edilmeyecek.
+Display Product Price For,Ürün Fiyatını Göster
+Custom Item-scoped Dimensions,Özel Öğe Düzeyinde Boyutlar
+View Item List,Öğe Listesini Görüntüle
+Maximum Number of Items in View Item List,Öğe Listesi Görünümündeki Maksimum Öğe Sayısı
+Limits the number of products sent in the <strong>view_item_list</strong> event on category pages. Set to <strong>0</strong> or leave empty for no limit. Useful for preventing GA4 EVENT_TOO_LARGE errors on categories with many products.,Kategori sayfalarındaki <strong>view_item_list</strong> etkinliğinde gönderilen ürün sayısını sınırlar. Sınır olmadan için <strong>0</strong> olarak ayarlayın veya boş bırakın. Çok sayıda ürün içeren kategorilerde GA4 EVENT_TOO_LARGE hatalarını önlemek için kullanışlıdır.
+Custom Event-scoped Dimensions,Özel Etkinlik Düzeyinde Boyutlar
+Event-scoped Dimensions,Etkinlik Düzeyinde Boyutlar
+Dictionary successfully processed.,Sözlük başarıyla işlendi.
+"<strong>Note</strong>: this option works only when default Magento Cookie Restriction Mode is enabled at <a href=""%1"" target=""_blank"">Stores > Configuration > General > Web > Default Cookie Settings</a>. If you don't use Magento Cookie Restriction Mode, or use any other tool to collect cookies, then GTM JavaScript will be loaded before consent ignoring the ""Load GTM Script Before Consent"" option.<br/><br/>Even if GTM JavaScript is loaded before customer`s consent, GTM still waits for consent to send user data related to advertising and analytics.","<strong>Not</strong>: Bu seçenek yalnızca Magento'nun varsayılan çerez kısıtlama modu <a href=""%1"" target=""_blank"">Mağazalar > Yapılandırma > Genel > Web > Varsayılan Çerez Ayarları</a> altında etkinleştirildiğinde çalışır. Magento çerez kısıtlama modunu kullanmıyorsanız veya çerez toplamak için başka bir araç kullanıyorsanız, GTM JavaScript rızadan önce yüklenecek ve ""GTM Komut Dosyasını Rızadan Önce Yükle"" seçeneği yok sayılacaktır.<br/><br/>GTM JavaScript müşterinin rızasından önce yüklense bile GTM, reklamcılık ve analizlerle ilgili kullanıcı verilerini göndermeden önce rızayı beklemeye devam eder."
+"<div class=""default_loader_mfgtm_js_example"">
+                                E.g. <strong>GTM-XXXXXXX</strong><br/>Public ID is used to insert the code to your pages automatically:
+                                <div style=""border: 1px dashed #5f5f5f;padding: 5px;background: #f4f4f4;margin-bottom: 14px;white-space: pre-line;"">&lt;!-- Google Tag Manager --&gt;
+                                    &lt;script&gt;(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({&#39;gtm.start&#39;:
+                                    new Date().getTime(),event:&#39;gtm.js&#39;});var f=d.getElementsByTagName(s)[0],
+                                    j=d.createElement(s),dl=l!=&#39;dataLayer&#39;?&#39;&amp;l=&#39;+l:&#39;&#39;;j.async=true;j.src=
+                                    &#39;https://www.googletagmanager.com/gtm.js?id=&#39;+i+dl;f.parentNode.insertBefore(j,f);
+                                    })(window,document,&#39;script&#39;,&#39;dataLayer&#39;,&#39;<strong>GTM-XXXXXXX</strong>&#39;);&lt;/script&gt;
+                                    &lt;!-- End Google Tag Manager --&gt;
+                                </div>
+                                <div style=""border: 1px dashed #5f5f5f;padding: 5px;background: #f4f4f4;margin-bottom: 14px;white-space: pre-line;"">&lt;!-- Google Tag Manager (noscript) --&gt;
+                                    &lt;noscript&gt;&lt;iframe src=&quot;https://www.googletagmanager.com/ns.html?id=<strong>GTM-XXXXXXX</strong>&quot;
+                                    height=&quot;0&quot; width=&quot;0&quot; style=&quot;display:none;visibility:hidden&quot;&gt;&lt;/iframe&gt;&lt;/noscript&gt;
+                                    &lt;!-- End Google Tag Manager (noscript) --&gt;
+                                </div>
+                            </div>
+                            <div id=""mfgtm_js_example""></div>
+                            If you want to paste the GTM script and noscript manually please use the ""Head Script and Body Noscript"" option as Google Tag Manager Installation Method.","<div class=""default_loader_mfgtm_js_example"">
+                                Örn. <strong>GTM-XXXXXXX</strong><br/>Genel kimlik, kodun sayfalarınıza otomatik olarak eklenmesi için kullanılır:
+                                <div style=""border: 1px dashed #5f5f5f;padding: 5px;background: #f4f4f4;margin-bottom: 14px;white-space: pre-line;"">&lt;!-- Google Tag Manager --&gt;
+                                    &lt;script&gt;(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({&#39;gtm.start&#39;:
+                                    new Date().getTime(),event:&#39;gtm.js&#39;});var f=d.getElementsByTagName(s)[0],
+                                    j=d.createElement(s),dl=l!=&#39;dataLayer&#39;?&#39;&amp;l=&#39;+l:&#39;&#39;;j.async=true;j.src=
+                                    &#39;https://www.googletagmanager.com/gtm.js?id=&#39;+i+dl;f.parentNode.insertBefore(j,f);
+                                    })(window,document,&#39;script&#39;,&#39;dataLayer&#39;,&#39;<strong>GTM-XXXXXXX</strong>&#39;);&lt;/script&gt;
+                                    &lt;!-- End Google Tag Manager --&gt;
+                                </div>
+                                <div style=""border: 1px dashed #5f5f5f;padding: 5px;background: #f4f4f4;margin-bottom: 14px;white-space: pre-line;"">&lt;!-- Google Tag Manager (noscript) --&gt;
+                                    &lt;noscript&gt;&lt;iframe src=&quot;https://www.googletagmanager.com/ns.html?id=<strong>GTM-XXXXXXX</strong>&quot;
+                                    height=&quot;0&quot; width=&quot;0&quot; style=&quot;display:none;visibility:hidden&quot;&gt;&lt;/iframe&gt;&lt;/noscript&gt;
+                                    &lt;!-- End Google Tag Manager (noscript) --&gt;
+                                </div>
+                            </div>
+                            <div id=""mfgtm_js_example""></div>
+                            GTM script ve noscript kodunu manuel olarak yapıştırmak istiyorsanız, Google Tag Manager kurulum yöntemi olarak ""Head Script and Body Noscript"" seçeneğini kullanın."
+"<p>Please navigate to <a href=""https://tagmanager.google.com/"" title=""Google Tag Manager"" target=""_blank"">Google Tag Manager</a> Workspace > Admin > Install Google Tag Manager and copy the <strong>&lt;head&gt;</strong> script.<br/> E.g.<br/>
+                                <div style=""border: 1px dashed #5f5f5f;padding: 5px;background: #f4f4f4;white-space: pre-line;"">&lt;!-- Google Tag Manager --&gt;
+                                    &lt;script&gt;(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({&#39;gtm.start&#39;:
+                                    new Date().getTime(),event:&#39;gtm.js&#39;});var f=d.getElementsByTagName(s)[0],
+                                    j=d.createElement(s),dl=l!=&#39;dataLayer&#39;?&#39;&amp;l=&#39;+l:&#39;&#39;;j.async=true;j.src=
+                                    &#39;https://www.googletagmanager.com/gtm.js?id=&#39;+i+dl;f.parentNode.insertBefore(j,f);
+                                    })(window,document,&#39;script&#39;,&#39;dataLayer&#39;,&#39;<strong>GTM-XXXXXXX</strong>&#39;);&lt;/script&gt;
+                                    &lt;!-- End Google Tag Manager --&gt;
+                                </div>
+                            </p>
+                            <p>Also you can use scripts from the Stape.io or other alternative services for custom GTM Loaders.</p>","<p>Lütfen şuraya gidin: <a href=""https://tagmanager.google.com/"" title=""Google Tag Manager"" target=""_blank"">Google Tag Manager</a> Workspace > Admin > Install Google Tag Manager ve <strong>&lt;head&gt;</strong> scriptini kopyalayın.<br/> Örn.<br/>
+                                <div style=""border: 1px dashed #5f5f5f;padding: 5px;background: #f4f4f4;white-space: pre-line;"">&lt;!-- Google Tag Manager --&gt;
+                                    &lt;script&gt;(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({&#39;gtm.start&#39;:
+                                    new Date().getTime(),event:&#39;gtm.js&#39;});var f=d.getElementsByTagName(s)[0],
+                                    j=d.createElement(s),dl=l!=&#39;dataLayer&#39;?&#39;&amp;l=&#39;+l:&#39;&#39;;j.async=true;j.src=
+                                    &#39;https://www.googletagmanager.com/gtm.js?id=&#39;+i+dl;f.parentNode.insertBefore(j,f);
+                                    })(window,document,&#39;script&#39;,&#39;dataLayer&#39;,&#39;<strong>GTM-XXXXXXX</strong>&#39;);&lt;/script&gt;
+                                    &lt;!-- End Google Tag Manager --&gt;
+                                </div>
+                            </p>
+                            <p>Özel GTM yükleyicileri için Stape.io veya diğer alternatif hizmetlerin scriptlerini de kullanabilirsiniz.</p>"
+"<p>Please navigate to <a href=""https://tagmanager.google.com/"" title=""Google Tag Manager"" target=""_blank"">Google Tag Manager</a> Workspace > Admin > Install Google Tag Manager and copy the <strong>&lt;body&gt;</strong> noscript.<br/>  E.g.<br/>
+                                <div style=""border: 1px dashed #5f5f5f;padding: 5px;background: #f4f4f4;white-space: pre-line;"">&lt;!-- Google Tag Manager (noscript) --&gt;
+                                    &lt;noscript&gt;&lt;iframe src=&quot;https://www.googletagmanager.com/ns.html?id=<strong>GTM-XXXXXXX</strong>&quot;
+                                    height=&quot;0&quot; width=&quot;0&quot; style=&quot;display:none;visibility:hidden&quot;&gt;&lt;/iframe&gt;&lt;/noscript&gt;
+                                    &lt;!-- End Google Tag Manager (noscript) --&gt;
+                                </div>
+                            </p>
+                            <p>Also you can use scripts from the Stape.io or other alternative services for custom GTM Loaders.</p>","<p>Lütfen şuraya gidin: <a href=""https://tagmanager.google.com/"" title=""Google Tag Manager"" target=""_blank"">Google Tag Manager</a> Workspace > Admin > Install Google Tag Manager ve <strong>&lt;body&gt;</strong> noscript kodunu kopyalayın.<br/>  Örn.<br/>
+                                <div style=""border: 1px dashed #5f5f5f;padding: 5px;background: #f4f4f4;white-space: pre-line;"">&lt;!-- Google Tag Manager (noscript) --&gt;
+                                    &lt;noscript&gt;&lt;iframe src=&quot;https://www.googletagmanager.com/ns.html?id=<strong>GTM-XXXXXXX</strong>&quot;
+                                    height=&quot;0&quot; width=&quot;0&quot; style=&quot;display:none;visibility:hidden&quot;&gt;&lt;/iframe&gt;&lt;/noscript&gt;
+                                    &lt;!-- End Google Tag Manager (noscript) --&gt;
+                                </div>
+                            </p>
+                            <p>Özel GTM yükleyicileri için Stape.io veya diğer alternatif hizmetlerin scriptlerini de kullanabilirsiniz.</p>"
+"<p>If set to ""Yes"" Google Tag Manager Extension will set consent as ""denied"" by default for measurement capabilities. For example:
+    <div style=""border: 1px dashed #5f5f5f;padding: 5px;background: #f4f4f4;white-space: pre;"">    gtag('consent', 'default', {
+        'ad_storage': 'denied',
+        'ad_user_data': 'denied',
+        'ad_personalization': 'denied',
+        'analytics_storage': 'denied'
+        ...
+        wait_for_update: 2000
+    });</div>
+                            Lear more about <a href=""https://developers.google.com/tag-platform/security/guides/consent?consentmode=advanced"" target=""_blank"" title=""Google Consent Mode"">Google Consent Mode</a>.<br/>
+                            This option is also compatible with Google Consent Mode V2.","<p>""Evet"" olarak ayarlanırsa, Google Tag Manager eklentisi ölçüm özellikleri için izni varsayılan olarak ""denied"" şeklinde ayarlar. Örneğin:
+    <div style=""border: 1px dashed #5f5f5f;padding: 5px;background: #f4f4f4;white-space: pre;"">    gtag('consent', 'default', {
+        'ad_storage': 'denied',
+        'ad_user_data': 'denied',
+        'ad_personalization': 'denied',
+        'analytics_storage': 'denied'
+        ...
+        wait_for_update: 2000
+    });</div>
+                            Şu konuda daha fazla bilgi edinin: <a href=""https://developers.google.com/tag-platform/security/guides/consent?consentmode=advanced"" target=""_blank"" title=""Google Consent Mode"">Google Consent Mode</a>.<br/>
+                            Bu seçenek Google Consent Mode V2 ile de uyumludur."
