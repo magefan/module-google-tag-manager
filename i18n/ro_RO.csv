@@ -1,0 +1,166 @@
+"<strong>Attention!</strong> Once you change and save the ""Web/Server Container"", ""Google Analytics 4"" or ""Google Ads"" settings, please don't forget to scroll down to the ""Export Container"" section and click the ""Generate JSON Container & Download File"" button to export container data. After you save the file, %1import it to your Google Tag Manager container.%2","<strong>Atenție!</strong> După ce modificați și salvați setările «Container Web/Server», «Google Analytics 4» sau «Google Ads», nu uitați să derulați în jos la secțiunea «Exportare container» și să faceți clic pe butonul «Generare container JSON și descărcare fișier» pentru a exporta datele containerului. După salvarea fișierului, %1importați-l în containerul dvs. Google Tag Manager.%2"
+GA4 Measurement Protocol is not available while %1GTM Server Container%2 is enabled.,GA4 Measurement Protocol nu este disponibil cât timp %1GTM Server Container%2 este activat.
+This option is available in <strong>%1</strong> plan only.,Această opțiune este disponibilă numai în planul <strong>%1</strong>.
+This option is available in <strong>Plus or Extra</strong> plans only.,Această opțiune este disponibilă numai în planurile <strong>Plus sau Extra</strong>.
+Something went wrong while generating the file.,A apărut o eroare la generarea fișierului.
+--Please Select--,--Vă rugăm să selectați--
+Public ID,ID public
+Head Script and Body Noscript,Script head și Noscript body
+any,any
+Any status,Orice stare
+Could not save the transaction: %1,Nu s-a putut salva tranzacția: %1
+"Transaction with id ""%1"" does not exist.",Tranzacția cu id «%1» nu există.
+Generate JSON Container & Download File,Generare container JSON și descărcare fișier
+"Once the JSON file is downloaded, upload it to %1 > Choose %2 Container > Admin > Import Container.","După descărcarea fișierului JSON, încărcați-l în %1 > Alegeți containerul %2 > Admin > Import Container."
+Available in Plus or Extra plans only' 'GTM Plus,Disponibil numai în planurile Plus sau Extra' 'GTM Plus
+Available in Extra plan only' 'GTM Extra,Disponibil numai în planul Extra' 'GTM Extra
+Google Tag Manager Section,Secțiunea Google Tag Manager
+Google Tag Manager and Analytics,Google Tag Manager și Analytics
+General,General
+Enable Extension,Activare extensie
+Product Key,Cheie produs
+Web Container,Container Web
+Enable Web Container,Activare container Web
+Google Tag Manager Installation Method,Metoda de instalare Google Tag Manager
+Head Script,Script head
+Body Noscript,Noscript body
+Account ID,ID cont
+"<p>Please get the <a href=""https://tagmanager.google.com/"" title=""Google Tag Manager"" target=""_blank"">Google Tag Manager</a> account ID from the GTM Workspace URL path. E.g.<br/>
+                            <div style=""border: 1px dashed #5f5f5f;padding: 5px;background: #f4f4f4;white-space: pre-line;word-break: break-all;"">https://tagmanager.google.com/#/container/accounts/<strong>XXXXXXXXXX</strong>/containers/XXXXXXXXX</div></p>","<p>Obțineți ID-ul de cont <a href=""https://tagmanager.google.com/"" title=""Google Tag Manager"" target=""_blank"">Google Tag Manager</a> din calea URL a GTM Workspace. Ex.<br/>
+                            <div style=""border: 1px dashed #5f5f5f;padding: 5px;background: #f4f4f4;white-space: pre-line;word-break: break-all;"">https://tagmanager.google.com/#/container/accounts/<strong>XXXXXXXXXX</strong>/containers/XXXXXXXXX</div></p>"
+Container ID,ID container
+"<p>Please get the <a href=""https://tagmanager.google.com/"" title=""Google Tag Manager"" target=""_blank"">Google Tag Manager</a> container ID from the GTM Workspace URL path. E.g.<br/>
+                            <div style=""border: 1px dashed #5f5f5f;padding: 5px;background: #f4f4f4;white-space: pre-line;word-break: break-all;"">https://tagmanager.google.com/#/container/accounts/XXXXXXXXXX/containers/<strong>XXXXXXXXX</strong></div></p>","<p>Obțineți ID-ul de container <a href=""https://tagmanager.google.com/"" title=""Google Tag Manager"" target=""_blank"">Google Tag Manager</a> din calea URL a GTM Workspace. Ex.<br/>
+                            <div style=""border: 1px dashed #5f5f5f;padding: 5px;background: #f4f4f4;white-space: pre-line;word-break: break-all;"">https://tagmanager.google.com/#/container/accounts/XXXXXXXXXX/containers/<strong>XXXXXXXXX</strong></div></p>"
+Enable Google Tag Gateway (GTM Extra),Activare Google Tag Gateway (GTM Extra)
+"We recommend Google tag gateway for the most durable tag configuration. Read more about  <a href=""https://developers.google.com/tag-platform/tag-manager/gateway/setup-guide?setup=manual"" title=""Google Tag Gateway"" target=""_blank"">Google tag gateway</a>.","Recomandăm Google tag gateway pentru cea mai durabilă configurație de etichete. Citiți mai multe despre <a href=""https://developers.google.com/tag-platform/tag-manager/gateway/setup-guide?setup=manual"" title=""Google Tag Gateway"" target=""_blank"">Google tag gateway</a>."
+Server Container (GTM Extra),Container server (GTM Extra)
+Enable Server Container,Activare container server
+"<div class=""default_loader_mfgtm_js_example"">
+                        E.g. <strong>GTM-XXXXXXX</strong><br/>","<div class=""default_loader_mfgtm_js_example"">
+                        Ex. <strong>GTM-XXXXXXX</strong><br/>"
+Tag Server Url,URL server etichete
+E.g. <strong>https://server.domain</strong><br/>,Ex. <strong>https://server.domain</strong><br/>
+Headless Storefront,Magazin headless
+"Please select ""Yes"" if you have a PWA storefront.",Selectați «Da» dacă aveți un magazin PWA.
+Track Missing Purchase Events Only,Urmărire numai a evenimentelor de cumpărare lipsă
+"Please select ""Yes"" if you would like to use GTM Server Container to track missing purchase events only.",Selectați «Da» dacă doriți să utilizați GTM Server Container numai pentru urmărirea evenimentelor de cumpărare lipsă.
+Debug View / Preview,Vizualizare depanare / Previzualizare
+Enable,Activare
+X-Gtm-Server-Preview HTTP Header (optional),Antet HTTP X-Gtm-Server-Preview (opțional)
+"You can get the X-Gtm-Server-Preview value in the <a href=""https://tagmanager.google.com/"" title=""Google Tag Manager"" target=""_blank"">Google Tag Manager</a> container >
+                                Preview > &#10247; > Send requests manually.<br/>
+                                This value is used for debugging and the ability to view events in the preview mode of Google Tag Manager.<br/>
+                                <strong>Important!</strong> This value is changed by Google from time-to-time, before preview, please double check if the value is correct.","Puteți obține valoarea X-Gtm-Server-Preview în containerul <a href=""https://tagmanager.google.com/"" title=""Google Tag Manager"" target=""_blank"">Google Tag Manager</a> >
+                                Preview > &#10247; > Send requests manually.<br/>
+                                Această valoare este utilizată pentru depanare și pentru vizualizarea evenimentelor în modul de previzualizare al Google Tag Manager.<br/>
+                                <strong>Important!</strong> Această valoare este modificată de Google din când în când — înainte de previzualizare, verificați dacă valoarea este corectă."
+Allowed IPs (comma separated),IP-uri permise (separate prin virgulă)
+Leave empty for access from any location.,Lăsați gol pentru acces din orice locație.
+Google Analytics 4,Google Analytics 4
+Measurement ID,ID măsurare
+"<p>Please get the measurement ID from the Stream details page (<a href=""https://analytics.google.com/analytics/web/"" title=""Google Analitics"" target=""_blank"" rel=""nofollow noopener"">Google Analytics</a> > Admin > Data Streams).</p>
+                            <p>E.g. G-XXXXXXXXXX","<p>Obțineți ID-ul de măsurare din pagina de detalii ale fluxului (<a href=""https://analytics.google.com/analytics/web/"" title=""Google Analitics"" target=""_blank"" rel=""nofollow noopener"">Google Analytics</a> > Admin > Data Streams).</p>
+                            <p>Ex. G-XXXXXXXXXX"
+Events,Evenimente
+Measurement Protocol (GTM Extra),Measurement Protocol (GTM Extra)
+Enabled,Activat
+"The <a href=""https://developers.google.com/analytics/devguides/collection/protocol/ga4"" target=""_blank"" rel=""nofollow noopener"" title=""Measurement Protocol (Google Analytics 4)"">Google Analytics Measurement Protocol</a> enables server-side GA4 tracking. You can use it to track missing purchase events.","<a href=""https://developers.google.com/analytics/devguides/collection/protocol/ga4"" target=""_blank"" rel=""nofollow noopener"" title=""Measurement Protocol (Google Analytics 4)"">Google Analytics Measurement Protocol</a> permite urmărirea GA4 pe server. Îl puteți utiliza pentru urmărirea evenimentelor de cumpărare lipsă."
+API Secret,Secret API
+"Required. An API Secret that is generated through the Google Analytics UI.<br/>
+
+To create a new secret, navigate in the
+<a href=""https://analytics.google.com/analytics/web/"" title=""Google Analitics"" target=""_blank"" rel=""nofollow noopener"">Google Analytics</a> > Admin > Data Streams > choose your stream > Measurement Protocol > Create.","Obligatoriu. Un secret API generat prin interfața Google Analytics.<br/>
+
+Pentru a crea un nou secret, navigați în
+<a href=""https://analytics.google.com/analytics/web/"" title=""Google Analitics"" target=""_blank"" rel=""nofollow noopener"">Google Analytics</a> > Admin > Data Streams > alegeți fluxul dvs. > Measurement Protocol > Create."
+Google Ads (GTM Plus),Google Ads (GTM Plus)
+Tag ID,ID etichetă
+"<p>This option is required if you would like to use Google Ads. <a href=""https://support.google.com/tagmanager/answer/12002338#Tag"" title=""Where to find Tag ID?"" target=""_blank"" rel=""nofollow noopener"">Where to find Tag ID?</a></p>
+                            <p>E.g. AW-XXXXXXXXXXX","<p>Această opțiune este necesară dacă doriți să utilizați Google Ads. <a href=""https://support.google.com/tagmanager/answer/12002338#Tag"" title=""Unde găsesc ID-ul etichetei?"" target=""_blank"" rel=""nofollow noopener"">Unde găsesc ID-ul etichetei?</a></p>
+                            <p>Ex. AW-XXXXXXXXXXX"
+Conversion Tracking,Urmărire conversii
+Purchase,Achiziție
+Conversion ID,ID conversie
+"<a href=""https://magefan.com/magento-2-google-tag-manager/conversion-tracking#step-2-get-conversion-id-and-conversion-label"" target=""_blank"" rel=""nofollow noopener"" title=""Where to find Google Ads Conversion ID"">Where to find Conversion ID?</a>","<a href=""https://magefan.com/magento-2-google-tag-manager/conversion-tracking#step-2-get-conversion-id-and-conversion-label"" target=""_blank"" rel=""nofollow noopener"" title=""Unde găsesc ID-ul de conversie Google Ads?"">Unde găsesc ID-ul de conversie?</a>"
+Conversion Label,Etichetă conversie
+"<a href=""https://magefan.com/magento-2-google-tag-manager/conversion-tracking#step-2-get-conversion-id-and-conversion-label"" target=""_blank"" rel=""nofollow noopener"" title=""Where to find Google Ads Conversion Label"">Where to find Conversion Label?</a>","<a href=""https://magefan.com/magento-2-google-tag-manager/conversion-tracking#step-2-get-conversion-id-and-conversion-label"" target=""_blank"" rel=""nofollow noopener"" title=""Unde găsesc eticheta de conversie Google Ads?"">Unde găsesc eticheta de conversie?</a>"
+Cart Data,Date coș de cumpărături
+"You can submit cart data (sold products,their quantity, and price) for sale conversions to get cart conversions reporting in Google Ads.","Puteți trimite datele coșului de cumpărături (produse vândute, cantitatea și prețul acestora) pentru conversii de vânzări pentru a obține rapoarte de conversii ale coșului în Google Ads."
+Merchant ID,ID comerciant
+The Merchant Center ID where your items are uploaded.,ID-ul Merchant Center unde sunt încărcate articolele dvs.
+Feed Country,Țara feedului
+"The country associated with the feed where your items are uploaded. <br> <a href=""http://www.unicode.org/repos/cldr/tags/latest/common/main/en.xml"" target=""_blank"">Use CLDR territory codes</a>.","Țara asociată feedului unde sunt încărcate articolele dvs. <br> <a href=""http://www.unicode.org/repos/cldr/tags/latest/common/main/en.xml"" target=""_blank"">Utilizați coduri de teritoriu CLDR</a>."
+Feed Language,Limba feedului
+"The language associated with the feed where your items are uploaded. <br> <a href=""http://www.unicode.org/repos/cldr/tags/latest/common/main/en.xml"" target=""_blank"">Use CLDR territory codes</a>.","Limba asociată feedului unde sunt încărcate articolele dvs. <br> <a href=""http://www.unicode.org/repos/cldr/tags/latest/common/main/en.xml"" target=""_blank"">Utilizați coduri de teritoriu CLDR</a>."
+Remarketing,Remarketing
+"<a href=""https://support.google.com/tagmanager/answer/6106960"" target=""_blank"" rel=""nofollow noopener"" title=""Where to find Google Dynamic Remarketing Conversion ID"">Where to find Conversion ID?</a>","<a href=""https://support.google.com/tagmanager/answer/6106960"" target=""_blank"" rel=""nofollow noopener"" title=""Unde găsesc ID-ul de conversie Google Dynamic Remarketing?"">Unde găsesc ID-ul de conversie?</a>"
+"<a href=""https://support.google.com/tagmanager/answer/6106960"" target=""_blank"" rel=""nofollow noopener"" title=""Where to find Google Dynamic Remarketing Conversion Label"">Where to find Conversion Label?</a>","<a href=""https://support.google.com/tagmanager/answer/6106960"" target=""_blank"" rel=""nofollow noopener"" title=""Unde găsesc eticheta de conversie Google Dynamic Remarketing?"">Unde găsesc eticheta de conversie?</a>"
+Product Attributes Mapping,Maparea atributelor produsului
+Product Identifier,Identificator produs
+Brand Identifier,Identificator marcă
+Include Categories,Includere categorii
+"<strong class=""colorRed"">Warning!</strong> Enabling this option may cause the performance impact.","<strong class=""colorRed"">Avertisment!</strong> Activarea acestei opțiuni poate afecta performanța."
+Include Shipping In Purchase Value,Includere transport în valoarea achiziției
+"If enabled, shipping amount will be included into purchase value (the monetary value of the event).","Dacă este activat, suma de transport va fi inclusă în valoarea achiziției (valoarea monetară a evenimentului)."
+Include Tax In Purchase Value,Includere taxă în valoarea achiziției
+"If enabled, TAX price amount will be included into purchase value (the monetary value of the event).","Dacă este activat, suma taxei va fi inclusă în valoarea achiziției (valoarea monetară a evenimentului)."
+Track Admin Orders (GTM Extra),Urmărire comenzi administrator (GTM Extra)
+Allowed Order Status (GTM Extra),Stări de comandă permise (GTM Extra)
+Page Speed Optimization,Optimizare viteză pagină
+Enable Deferred Script Load,Activare încărcare amânată a scripturilor
+"If enabled Google Tag Manager JavaScript will be loaded only after users first click, scroll, or mouse touch. You can enable it for better page speed performance.","Dacă este activat, JavaScript-ul Google Tag Manager va fi încărcat numai după primul clic, derulare sau atingere a mouse-ului de către utilizator. Puteți activa această opțiune pentru o performanță mai bună a vitezei paginii."
+Third-Party Google Analytics and Google Ads,Google Analytics și Google Ads terțe
+"If disabled, Magefan Google Tag Manager Extension prevents the execution of default Magento and custom JavaScripts for Google Analytics, Google Ads, and GTM. Please note that enabling this option can lead to event duplications and double tracking.","Dacă este dezactivat, extensia Magefan Google Tag Manager împiedică executarea JavaScript-urilor implicite Magento și personalizate pentru Google Analytics, Google Ads și GTM. Rețineți că activarea acestei opțiuni poate duce la dublarea evenimentelor și urmărire dublă."
+GDPR/CCPA/LGPD (Customer Data Protection Regulation),GDPR/CCPA/LGPD (Regulamentul privind protecția datelor clienților)
+Enable Google Consent Mode,Activare mod consimțământ Google
+Load GTM Script Before Consent,Încărcare script GTM înainte de consimțământ
+Export Web Container,Exportare container Web
+Export Server Container,Exportare container server
+<p>Only orders with this status will be tracked.</p><p><strong>Note:</strong> This option will be ignored if the GTM Server Container and the Measurement Protocol are disabled.</p>,<p>Vor fi urmărite numai comenzile cu acest statut.</p><p><strong>Notă:</strong> Această opțiune va fi ignorată dacă GTM Server Container și Measurement Protocol sunt dezactivate.</p>
+Could not save the session: %1,Nu s-a putut salva sesiunea: %1
+Could not delete the Session: %1,Nu s-a putut șterge sesiunea: %1
+"To generate a JSON container, please enable the extension first.","Pentru a genera un container JSON, activați mai întâi extensia."
+Dimension Name,Numele dimensiunii
+Product Attribute,Atribut produs
+Add,Adaugă
+-- Please Select --,-- Vă rugăm să selectați --
+Product,Produs
+Order,Comandă
+Store,Magazin
+Customer,Client
+Address,Adresă
+City,Oraș
+Country Id,ID țară
+Email,Email
+Fax,Fax
+First name,Prenume
+Last name,Nume de familie
+Zip/Postal Code,Cod poștal
+State/Province,Stat/Provincie
+Street,Stradă
+Telephone,Telefon
+Coupon,Cupon
+Order Currency,Moneda comenzii
+Order Discount,Reducere comandă
+Order ID,ID comandă
+Order Tax,Taxa comenzii
+Order Total,Total comandă
+Shipping Amount,Suma de livrare
+Store Name,Numele magazinului
+Currency,Monedă
+Store Code,Codul magazinului
+Store ID,ID magazin
+Parameter,Parametru
+All Customer Groups,Toate grupurile de clienți
+Ignored IPs (comma separated),IP-uri ignorate (separate prin virgulă)
+Requests from these IP addresses will not be tracked via Server Container.,Solicitările de la aceste adrese IP nu vor fi urmărite prin Server Container.
+Display Product Price For,Afișează prețul produsului pentru
+Custom Item-scoped Dimensions,Dimensiuni personalizate la nivel de articol
+View Item List,Vizualizare listă articole
+Maximum Number of Items in View Item List,Numărul maxim de articole în lista de vizualizare a articolelor
+Limits the number of products sent in the <strong>view_item_list</strong> event on category pages. Set to <strong>0</strong> or leave empty for no limit. Useful for preventing GA4 EVENT_TOO_LARGE errors on categories with many products.,Limitează numărul de produse trimise în evenimentul <strong>view_item_list</strong> pe paginile de categorii. Setați la <strong>0</strong> sau lăsați gol pentru fără limită. Util pentru prevenirea erorilor GA4 EVENT_TOO_LARGE pe categoriile cu multe produse.
+Custom Event-scoped Dimensions,Dimensiuni personalizate la nivel de eveniment
+Event-scoped Dimensions,Dimensiuni la nivel de eveniment
+Dictionary successfully processed.,Dicționarul a fost procesat cu succes.
+"<strong>Note</strong>: this option works only when default Magento Cookie Restriction Mode is enabled at <a href=""%1"" target=""_blank"">Stores > Configuration > General > Web > Default Cookie Settings</a>. If you don't use Magento Cookie Restriction Mode, or use any other tool to collect cookies, then GTM JavaScript will be loaded before consent ignoring the ""Load GTM Script Before Consent"" option.<br/><br/>Even if GTM JavaScript is loaded before customer`s consent, GTM still waits for consent to send user data related to advertising and analytics.","<strong>Notă</strong>: Această opțiune funcționează doar atunci când modul implicit de restricționare a cookie-urilor Magento este activat la <a href=""%1"" target=""_blank"">Magazine > Configurare > General > Web > Setări implicite cookie</a>. Dacă nu utilizați modul de restricționare a cookie-urilor Magento sau utilizați un alt instrument pentru colectarea cookie-urilor, JavaScript-ul GTM va fi încărcat înainte de consimțământ, ignorând opțiunea ""Încărcați scriptul GTM înainte de consimțământ"".<br/><br/>Chiar dacă JavaScript-ul GTM este încărcat înainte de consimțământul clientului, GTM așteaptă în continuare consimțământul înainte de a trimite datele utilizatorului legate de publicitate și analiză."

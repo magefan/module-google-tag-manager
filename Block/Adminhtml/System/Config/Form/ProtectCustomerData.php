@@ -22,12 +22,14 @@ class ProtectCustomerData extends Field
     public function render(AbstractElement $element): string
     {
         $url = $this->getUrl('*/*/*/section/web');
-        $comment = '
-            <strong>Note</strong>: this option works only when default Magento Cookie Restriction Mode is enabled at 
-            <a href="' . $url . '" target="_blank">Stores > Configuration > General > Web > Default Cookie Settings</a>.
-            If you don\'t use Magento Cookie Restriction Mode, or use any other tool to collect cookies, then GTM JavaScript will be loaded before consent ignoring the "Load GTM Script Before Consent" option.<br/><br/>
-            Even if GTM JavaScript is loaded before customer`s consent,
-            GTM still waits for consent to send user data related to advertising and analytics.';
+        $comment = __(
+            '<strong>Note</strong>: this option works only when default Magento Cookie Restriction Mode is enabled at '
+            . '<a href="%1" target="_blank">Stores > Configuration > General > Web > Default Cookie Settings</a>. '
+            . 'If you don\'t use Magento Cookie Restriction Mode, or use any other tool to collect cookies, then GTM JavaScript will be loaded before consent ignoring the "Load GTM Script Before Consent" option.<br/><br/>'
+            . 'Even if GTM JavaScript is loaded before customer`s consent, '
+            . 'GTM still waits for consent to send user data related to advertising and analytics.',
+            $url
+        );
 
         $element->setComment($comment);
         return parent::render($element);

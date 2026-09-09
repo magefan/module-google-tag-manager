@@ -1,0 +1,166 @@
+"<strong>Attention!</strong> Once you change and save the ""Web/Server Container"", ""Google Analytics 4"" or ""Google Ads"" settings, please don't forget to scroll down to the ""Export Container"" section and click the ""Generate JSON Container & Download File"" button to export container data. After you save the file, %1import it to your Google Tag Manager container.%2","<strong>注意！</strong> 更改并保存""网络/服务器容器""、""Google Analytics 4""或""Google Ads""设置后，请不要忘记向下滚动到""导出容器""部分，然后点击""生成 JSON 容器并下载文件""按钮以导出容器数据。保存文件后，%1将其导入您的 Google Tag Manager 容器。%2"
+GA4 Measurement Protocol is not available while %1GTM Server Container%2 is enabled.,启用 %1GTM 服务器容器%2 时，GA4 Measurement Protocol 不可用。
+This option is available in <strong>%1</strong> plan only.,此选项仅在 <strong>%1</strong> 计划中可用。
+This option is available in <strong>Plus or Extra</strong> plans only.,此选项仅在 <strong>Plus 或 Extra</strong> 计划中可用。
+Something went wrong while generating the file.,生成文件时出错。
+--Please Select--,--请选择--
+Public ID,公共 ID
+Head Script and Body Noscript,Head 脚本和 Body Noscript
+any,any
+Any status,任意状态
+Could not save the transaction: %1,无法保存事务：%1
+"Transaction with id ""%1"" does not exist.","ID 为""%1""的事务不存在。"
+Generate JSON Container & Download File,生成 JSON 容器并下载文件
+"Once the JSON file is downloaded, upload it to %1 > Choose %2 Container > Admin > Import Container.",JSON 文件下载后，将其上传至 %1 > 选择 %2 容器 > Admin > Import Container。
+Available in Plus or Extra plans only' 'GTM Plus,仅在 Plus 或 Extra 计划中可用' 'GTM Plus
+Available in Extra plan only' 'GTM Extra,仅在 Extra 计划中可用' 'GTM Extra
+Google Tag Manager Section,Google Tag Manager 部分
+Google Tag Manager and Analytics,Google Tag Manager 和 Analytics
+General,常规
+Enable Extension,启用扩展
+Product Key,产品密钥
+Web Container,网络容器
+Enable Web Container,启用网络容器
+Google Tag Manager Installation Method,Google Tag Manager 安装方式
+Head Script,Head 脚本
+Body Noscript,Body Noscript
+Account ID,账户 ID
+"<p>Please get the <a href=""https://tagmanager.google.com/"" title=""Google Tag Manager"" target=""_blank"">Google Tag Manager</a> account ID from the GTM Workspace URL path. E.g.<br/>
+                            <div style=""border: 1px dashed #5f5f5f;padding: 5px;background: #f4f4f4;white-space: pre-line;word-break: break-all;"">https://tagmanager.google.com/#/container/accounts/<strong>XXXXXXXXXX</strong>/containers/XXXXXXXXX</div></p>","<p>请从 GTM Workspace URL 路径中获取 <a href=""https://tagmanager.google.com/"" title=""Google Tag Manager"" target=""_blank"">Google Tag Manager</a> 账户 ID。例如<br/>
+                            <div style=""border: 1px dashed #5f5f5f;padding: 5px;background: #f4f4f4;white-space: pre-line;word-break: break-all;"">https://tagmanager.google.com/#/container/accounts/<strong>XXXXXXXXXX</strong>/containers/XXXXXXXXX</div></p>"
+Container ID,容器 ID
+"<p>Please get the <a href=""https://tagmanager.google.com/"" title=""Google Tag Manager"" target=""_blank"">Google Tag Manager</a> container ID from the GTM Workspace URL path. E.g.<br/>
+                            <div style=""border: 1px dashed #5f5f5f;padding: 5px;background: #f4f4f4;white-space: pre-line;word-break: break-all;"">https://tagmanager.google.com/#/container/accounts/XXXXXXXXXX/containers/<strong>XXXXXXXXX</strong></div></p>","<p>请从 GTM Workspace URL 路径中获取 <a href=""https://tagmanager.google.com/"" title=""Google Tag Manager"" target=""_blank"">Google Tag Manager</a> 容器 ID。例如<br/>
+                            <div style=""border: 1px dashed #5f5f5f;padding: 5px;background: #f4f4f4;white-space: pre-line;word-break: break-all;"">https://tagmanager.google.com/#/container/accounts/XXXXXXXXXX/containers/<strong>XXXXXXXXX</strong></div></p>"
+Enable Google Tag Gateway (GTM Extra),启用 Google Tag Gateway（GTM Extra）
+"We recommend Google tag gateway for the most durable tag configuration. Read more about  <a href=""https://developers.google.com/tag-platform/tag-manager/gateway/setup-guide?setup=manual"" title=""Google Tag Gateway"" target=""_blank"">Google tag gateway</a>.","我们推荐使用 Google tag gateway 以获得最稳定的标签配置。了解更多关于 <a href=""https://developers.google.com/tag-platform/tag-manager/gateway/setup-guide?setup=manual"" title=""Google Tag Gateway"" target=""_blank"">Google tag gateway</a> 的信息。"
+Server Container (GTM Extra),服务器容器（GTM Extra）
+Enable Server Container,启用服务器容器
+"<div class=""default_loader_mfgtm_js_example"">
+                        E.g. <strong>GTM-XXXXXXX</strong><br/>","<div class=""default_loader_mfgtm_js_example"">
+                        例如 <strong>GTM-XXXXXXX</strong><br/>"
+Tag Server Url,标签服务器 URL
+E.g. <strong>https://server.domain</strong><br/>,例如 <strong>https://server.domain</strong><br/>
+Headless Storefront,Headless 店面
+"Please select ""Yes"" if you have a PWA storefront.","如果您拥有 PWA 店面，请选择""是""。"
+Track Missing Purchase Events Only,仅追踪缺失的购买事件
+"Please select ""Yes"" if you would like to use GTM Server Container to track missing purchase events only.","如果您希望使用 GTM 服务器容器仅追踪缺失的购买事件，请选择""是""。"
+Debug View / Preview,调试视图 / 预览
+Enable,启用
+X-Gtm-Server-Preview HTTP Header (optional),X-Gtm-Server-Preview HTTP 标头（可选）
+"You can get the X-Gtm-Server-Preview value in the <a href=""https://tagmanager.google.com/"" title=""Google Tag Manager"" target=""_blank"">Google Tag Manager</a> container >
+                                Preview > &#10247; > Send requests manually.<br/>
+                                This value is used for debugging and the ability to view events in the preview mode of Google Tag Manager.<br/>
+                                <strong>Important!</strong> This value is changed by Google from time-to-time, before preview, please double check if the value is correct.","您可以在 <a href=""https://tagmanager.google.com/"" title=""Google Tag Manager"" target=""_blank"">Google Tag Manager</a> 容器中获取 X-Gtm-Server-Preview 值 >
+                                Preview > &#10247; > Send requests manually。<br/>
+                                此值用于调试以及在 Google Tag Manager 预览模式下查看事件。<br/>
+                                <strong>重要！</strong> Google 会不时更改此值，预览前请务必确认该值是否正确。"
+Allowed IPs (comma separated),允许的 IP（逗号分隔）
+Leave empty for access from any location.,留空以允许从任意位置访问。
+Google Analytics 4,Google Analytics 4
+Measurement ID,衡量 ID
+"<p>Please get the measurement ID from the Stream details page (<a href=""https://analytics.google.com/analytics/web/"" title=""Google Analitics"" target=""_blank"" rel=""nofollow noopener"">Google Analytics</a> > Admin > Data Streams).</p>
+                            <p>E.g. G-XXXXXXXXXX","<p>请从数据流详情页面获取衡量 ID（<a href=""https://analytics.google.com/analytics/web/"" title=""Google Analitics"" target=""_blank"" rel=""nofollow noopener"">Google Analytics</a> > Admin > Data Streams）。</p>
+                            <p>例如 G-XXXXXXXXXX"
+Events,事件
+Measurement Protocol (GTM Extra),Measurement Protocol（GTM Extra）
+Enabled,已启用
+"The <a href=""https://developers.google.com/analytics/devguides/collection/protocol/ga4"" target=""_blank"" rel=""nofollow noopener"" title=""Measurement Protocol (Google Analytics 4)"">Google Analytics Measurement Protocol</a> enables server-side GA4 tracking. You can use it to track missing purchase events.","<a href=""https://developers.google.com/analytics/devguides/collection/protocol/ga4"" target=""_blank"" rel=""nofollow noopener"" title=""Measurement Protocol (Google Analytics 4)"">Google Analytics Measurement Protocol</a> 支持服务器端 GA4 追踪。您可以使用它来追踪缺失的购买事件。"
+API Secret,API 密钥
+"Required. An API Secret that is generated through the Google Analytics UI.<br/>
+
+To create a new secret, navigate in the
+<a href=""https://analytics.google.com/analytics/web/"" title=""Google Analitics"" target=""_blank"" rel=""nofollow noopener"">Google Analytics</a> > Admin > Data Streams > choose your stream > Measurement Protocol > Create.","必填。通过 Google Analytics 界面生成的 API 密钥。<br/>
+
+要创建新密钥，请前往
+<a href=""https://analytics.google.com/analytics/web/"" title=""Google Analitics"" target=""_blank"" rel=""nofollow noopener"">Google Analytics</a> > Admin > Data Streams > 选择您的数据流 > Measurement Protocol > Create。"
+Google Ads (GTM Plus),Google Ads（GTM Plus）
+Tag ID,标签 ID
+"<p>This option is required if you would like to use Google Ads. <a href=""https://support.google.com/tagmanager/answer/12002338#Tag"" title=""Where to find Tag ID?"" target=""_blank"" rel=""nofollow noopener"">Where to find Tag ID?</a></p>
+                            <p>E.g. AW-XXXXXXXXXXX","<p>如果您希望使用 Google Ads，则此选项为必填项。<a href=""https://support.google.com/tagmanager/answer/12002338#Tag"" title=""在哪里找到标签 ID？"" target=""_blank"" rel=""nofollow noopener"">在哪里找到标签 ID？</a></p>
+                            <p>例如 AW-XXXXXXXXXXX"
+Conversion Tracking,转化追踪
+Purchase,购买
+Conversion ID,转化 ID
+"<a href=""https://magefan.com/magento-2-google-tag-manager/conversion-tracking#step-2-get-conversion-id-and-conversion-label"" target=""_blank"" rel=""nofollow noopener"" title=""Where to find Google Ads Conversion ID"">Where to find Conversion ID?</a>","<a href=""https://magefan.com/magento-2-google-tag-manager/conversion-tracking#step-2-get-conversion-id-and-conversion-label"" target=""_blank"" rel=""nofollow noopener"" title=""在哪里找到 Google Ads 转化 ID"">在哪里找到转化 ID？</a>"
+Conversion Label,转化标签
+"<a href=""https://magefan.com/magento-2-google-tag-manager/conversion-tracking#step-2-get-conversion-id-and-conversion-label"" target=""_blank"" rel=""nofollow noopener"" title=""Where to find Google Ads Conversion Label"">Where to find Conversion Label?</a>","<a href=""https://magefan.com/magento-2-google-tag-manager/conversion-tracking#step-2-get-conversion-id-and-conversion-label"" target=""_blank"" rel=""nofollow noopener"" title=""在哪里找到 Google Ads 转化标签"">在哪里找到转化标签？</a>"
+Cart Data,购物车数据
+"You can submit cart data (sold products,their quantity, and price) for sale conversions to get cart conversions reporting in Google Ads.",您可以提交购物车数据（已售商品、数量和价格）用于销售转化，以在 Google Ads 中获取购物车转化报告。
+Merchant ID,商家 ID
+The Merchant Center ID where your items are uploaded.,商品上传到的 Merchant Center ID。
+Feed Country,Feed 国家/地区
+"The country associated with the feed where your items are uploaded. <br> <a href=""http://www.unicode.org/repos/cldr/tags/latest/common/main/en.xml"" target=""_blank"">Use CLDR territory codes</a>.","与商品上传到的 Feed 相关联的国家/地区。<br> <a href=""http://www.unicode.org/repos/cldr/tags/latest/common/main/en.xml"" target=""_blank"">使用 CLDR 地区代码</a>。"
+Feed Language,Feed 语言
+"The language associated with the feed where your items are uploaded. <br> <a href=""http://www.unicode.org/repos/cldr/tags/latest/common/main/en.xml"" target=""_blank"">Use CLDR territory codes</a>.","与商品上传到的 Feed 相关联的语言。<br> <a href=""http://www.unicode.org/repos/cldr/tags/latest/common/main/en.xml"" target=""_blank"">使用 CLDR 地区代码</a>。"
+Remarketing,再营销
+"<a href=""https://support.google.com/tagmanager/answer/6106960"" target=""_blank"" rel=""nofollow noopener"" title=""Where to find Google Dynamic Remarketing Conversion ID"">Where to find Conversion ID?</a>","<a href=""https://support.google.com/tagmanager/answer/6106960"" target=""_blank"" rel=""nofollow noopener"" title=""在哪里找到 Google 动态再营销转化 ID"">在哪里找到转化 ID？</a>"
+"<a href=""https://support.google.com/tagmanager/answer/6106960"" target=""_blank"" rel=""nofollow noopener"" title=""Where to find Google Dynamic Remarketing Conversion Label"">Where to find Conversion Label?</a>","<a href=""https://support.google.com/tagmanager/answer/6106960"" target=""_blank"" rel=""nofollow noopener"" title=""在哪里找到 Google 动态再营销转化标签"">在哪里找到转化标签？</a>"
+Product Attributes Mapping,产品属性映射
+Product Identifier,产品标识符
+Brand Identifier,品牌标识符
+Include Categories,包含类别
+"<strong class=""colorRed"">Warning!</strong> Enabling this option may cause the performance impact.","<strong class=""colorRed"">警告！</strong> 启用此选项可能会影响性能。"
+Include Shipping In Purchase Value,将运费计入购买价值
+"If enabled, shipping amount will be included into purchase value (the monetary value of the event).",启用后，运费金额将计入购买价值（事件的货币价值）。
+Include Tax In Purchase Value,将税费计入购买价值
+"If enabled, TAX price amount will be included into purchase value (the monetary value of the event).",启用后，税费金额将计入购买价值（事件的货币价值）。
+Track Admin Orders (GTM Extra),追踪管理员订单（GTM Extra）
+Allowed Order Status (GTM Extra),允许的订单状态（GTM Extra）
+Page Speed Optimization,页面速度优化
+Enable Deferred Script Load,启用延迟脚本加载
+"If enabled Google Tag Manager JavaScript will be loaded only after users first click, scroll, or mouse touch. You can enable it for better page speed performance.",启用后，Google Tag Manager JavaScript 将仅在用户首次点击、滚动或鼠标触碰后加载。您可以启用此选项以提升页面加载速度。
+Third-Party Google Analytics and Google Ads,第三方 Google Analytics 和 Google Ads
+"If disabled, Magefan Google Tag Manager Extension prevents the execution of default Magento and custom JavaScripts for Google Analytics, Google Ads, and GTM. Please note that enabling this option can lead to event duplications and double tracking.",禁用后，Magefan Google Tag Manager 扩展将阻止执行 Google Analytics、Google Ads 和 GTM 的默认 Magento 及自定义 JavaScript。请注意，启用此选项可能导致事件重复和双重追踪。
+GDPR/CCPA/LGPD (Customer Data Protection Regulation),GDPR/CCPA/LGPD（客户数据保护条例）
+Enable Google Consent Mode,启用 Google 同意模式
+Load GTM Script Before Consent,在同意前加载 GTM 脚本
+Export Web Container,导出网络容器
+Export Server Container,导出服务器容器
+<p>Only orders with this status will be tracked.</p><p><strong>Note:</strong> This option will be ignored if the GTM Server Container and the Measurement Protocol are disabled.</p>,<p>仅具有此状态的订单将被追踪。</p><p><strong>注意：</strong> 如果 GTM 服务器容器和 Measurement Protocol 均被禁用，此选项将被忽略。</p>
+Could not save the session: %1,无法保存会话：%1
+Could not delete the Session: %1,无法删除会话：%1
+"To generate a JSON container, please enable the extension first.",如果要生成 JSON 容器，请先启用扩展。
+Dimension Name,维度名称
+Product Attribute,产品属性
+Add,添加
+-- Please Select --,-- 请选择 --
+Product,产品
+Order,订单
+Store,店铺
+Customer,客户
+Address,地址
+City,城市
+Country Id,国家 ID
+Email,Email
+Fax,Fax
+First name,名字
+Last name,姓氏
+Zip/Postal Code,邮政编码
+State/Province,州/省
+Street,街道
+Telephone,电话
+Coupon,优惠券
+Order Currency,订单货币
+Order Discount,订单折扣
+Order ID,订单 ID
+Order Tax,订单税
+Order Total,订单总额
+Shipping Amount,运费金额
+Store Name,店铺名称
+Currency,货币
+Store Code,店铺代码
+Store ID,店铺 ID
+Parameter,参数
+All Customer Groups,所有客户群组
+Ignored IPs (comma separated),忽略的 IP（逗号分隔）
+Requests from these IP addresses will not be tracked via Server Container.,来自这些 IP 地址的请求不会通过 Server Container 进行追踪。
+Display Product Price For,显示产品价格
+Custom Item-scoped Dimensions,自定义商品级维度
+View Item List,查看商品列表
+Maximum Number of Items in View Item List,查看商品列表事件中的最大商品数量
+Limits the number of products sent in the <strong>view_item_list</strong> event on category pages. Set to <strong>0</strong> or leave empty for no limit. Useful for preventing GA4 EVENT_TOO_LARGE errors on categories with many products.,限制在分类页面的 <strong>view_item_list</strong> 事件中发送的产品数量。设置为 <strong>0</strong> 或留空表示无限制。有助于防止在产品众多的分类中出现 GA4 EVENT_TOO_LARGE 错误。
+Custom Event-scoped Dimensions,自定义事件级维度
+Event-scoped Dimensions,事件级维度
+Dictionary successfully processed.,字典处理成功。
+"<strong>Note</strong>: this option works only when default Magento Cookie Restriction Mode is enabled at <a href=""%1"" target=""_blank"">Stores > Configuration > General > Web > Default Cookie Settings</a>. If you don't use Magento Cookie Restriction Mode, or use any other tool to collect cookies, then GTM JavaScript will be loaded before consent ignoring the ""Load GTM Script Before Consent"" option.<br/><br/>Even if GTM JavaScript is loaded before customer`s consent, GTM still waits for consent to send user data related to advertising and analytics.","<strong>注意</strong>：此选项仅在 Magento 默认 Cookie 限制模式在 <a href=""%1"" target=""_blank"">商店 > 配置 > 常规 > 网站 > 默认 Cookie 设置</a> 中启用时才有效。如果您不使用 Magento Cookie 限制模式，或使用其他工具收集 Cookie，GTM JavaScript 将在获得同意之前加载，并忽略""在获得同意之前加载 GTM 脚本""选项。<br/><br/>即使 GTM JavaScript 在客户同意之前加载，GTM 仍会等待同意后再发送与广告和分析相关的用户数据。"
