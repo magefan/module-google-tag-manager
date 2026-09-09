@@ -123,7 +123,8 @@ Export Server Container,Exportovat serverový kontejner
 Could not save the session: %1,Relaci se nepodařilo uložit: %1
 Could not delete the Session: %1,Relaci se nepodařilo smazat: %1
 "To generate a JSON container, please enable the extension first.","Chcete-li vygenerovat kontejner JSON, nejprve povolte rozšíření."
-Dimension Name,Název dimenze
+Item Parameter,Parametr položky
+Event Parameter,Parametr události
 Product Attribute,Atribut produktu
 Add,Přidat
 -- Please Select --,-- Prosím vyberte --
@@ -153,7 +154,7 @@ Store Name,Název obchodu
 Currency,Měna
 Store Code,Kód obchodu
 Store ID,ID obchodu
-Parameter,Parametr
+Custom Attribute,Vlastní atribut
 All Customer Groups,Všechny skupiny zákazníků
 Ignored IPs (comma separated),Ignorované IP adresy (oddělené čárkou)
 Requests from these IP addresses will not be tracked via Server Container.,Požadavky z těchto IP adres nebudou sledovány prostřednictvím Server Container.
@@ -258,3 +259,5 @@ Dictionary successfully processed.,Slovník byl úspěšně zpracován.
     });</div>
                             Více informací o <a href=""https://developers.google.com/tag-platform/security/guides/consent?consentmode=advanced"" target=""_blank"" title=""Google Consent Mode"">Google Consent Mode</a>.<br/>
                             Tato možnost je také kompatibilní s Google Consent Mode V2."
+"<strong>Important:</strong> make sure the <strong>Item Parameter</strong> value matches the <strong>Item Parameter</strong> in GA4 > Custom Definitions, so the custom data is processed and displayed correctly in reports. <a href=""https://support.google.com/analytics/answer/14239695#zippy=%2Canalyze-the-custom-dimension-in-a-report%2Canalyze-the-custom-dimension-in-an-exploration%2Cbuild-an-audience-using-the-dimension"" target=""_blank"">More about item-scoped dimensions</a>.","<strong>Důležité:</strong> ujistěte se, že hodnota <strong>Parametr položky</strong> odpovídá poli <strong>Parametr položky</strong> v GA4 > Custom Definitions, aby byla vlastní data správně zpracována a zobrazena v přehledech. <a href=""https://support.google.com/analytics/answer/14239695#zippy=%2Canalyze-the-custom-dimension-in-a-report%2Canalyze-the-custom-dimension-in-an-exploration%2Cbuild-an-audience-using-the-dimension"" target=""_blank"">Více o dimenzích na úrovni položky</a>."
+"<strong>Important:</strong> make sure the <strong>Event Parameter</strong> value matches the <strong>Event Parameter</strong> in GA4 > Custom Definitions, so the custom data is processed and displayed correctly in reports. <a href=""https://support.google.com/analytics/answer/14239695#zippy=%2Canalyze-the-custom-dimension-in-a-report%2Canalyze-the-custom-dimension-in-an-exploration%2Cbuild-an-audience-using-the-dimension"" target=""_blank"">More about event-scoped dimensions</a>.","<strong>Důležité:</strong> ujistěte se, že hodnota <strong>Parametr události</strong> odpovídá poli <strong>Parametr události</strong> v GA4 > Custom Definitions, aby byla vlastní data správně zpracována a zobrazena v přehledech. <a href=""https://support.google.com/analytics/answer/14239695#zippy=%2Canalyze-the-custom-dimension-in-a-report%2Canalyze-the-custom-dimension-in-an-exploration%2Cbuild-an-audience-using-the-dimension"" target=""_blank"">Více o dimenzích na úrovni události</a>."

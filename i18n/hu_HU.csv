@@ -123,7 +123,8 @@ Export Server Container,Szerver tároló exportálása
 Could not save the session: %1,Nem sikerült menteni a munkamenetet: %1
 Could not delete the Session: %1,Nem sikerült törölni a munkamenetet: %1
 "To generate a JSON container, please enable the extension first.",JSON-konténer létrehozásához először engedélyezze a bővítményt.
-Dimension Name,Dimenzió neve
+Item Parameter,Tételparaméter
+Event Parameter,Eseményparaméter
 Product Attribute,Termékattribútum
 Add,Hozzáadás
 -- Please Select --,-- Kérjük válasszon --
@@ -153,7 +154,7 @@ Store Name,Áruház neve
 Currency,Pénznem
 Store Code,Áruházkód
 Store ID,Áruház ID
-Parameter,Paraméter
+Custom Attribute,Egyéni attribútum
 All Customer Groups,Összes vevőcsoport
 Ignored IPs (comma separated),Figyelmen kívül hagyott IP-címek (vesszővel elválasztva)
 Requests from these IP addresses will not be tracked via Server Container.,Az ezekről az IP-címekről érkező kérések nem lesznek nyomon követve a Server Container-en keresztül.
@@ -258,3 +259,5 @@ Dictionary successfully processed.,A szótár sikeresen feldolgozva.
     });</div>
                             Tudjon meg többet a <a href=""https://developers.google.com/tag-platform/security/guides/consent?consentmode=advanced"" target=""_blank"" title=""Google Consent Mode"">Google Consent Mode</a>.<br/>
                             Ez a lehetőség kompatibilis a Google Consent Mode V2-vel is."
+"<strong>Important:</strong> make sure the <strong>Item Parameter</strong> value matches the <strong>Item Parameter</strong> in GA4 > Custom Definitions, so the custom data is processed and displayed correctly in reports. <a href=""https://support.google.com/analytics/answer/14239695#zippy=%2Canalyze-the-custom-dimension-in-a-report%2Canalyze-the-custom-dimension-in-an-exploration%2Cbuild-an-audience-using-the-dimension"" target=""_blank"">More about item-scoped dimensions</a>.","<strong>Fontos:</strong> győződjön meg arról, hogy a(z) <strong>Tételparaméter</strong> értéke megegyezik a(z) <strong>Tételparaméter</strong> értékével a GA4 > Custom Definitions menüpontban, hogy az egyéni adatok helyesen legyenek feldolgozva és megjelenítve a jelentésekben. <a href=""https://support.google.com/analytics/answer/14239695#zippy=%2Canalyze-the-custom-dimension-in-a-report%2Canalyze-the-custom-dimension-in-an-exploration%2Cbuild-an-audience-using-the-dimension"" target=""_blank"">További információ a tételszintű dimenziókról</a>."
+"<strong>Important:</strong> make sure the <strong>Event Parameter</strong> value matches the <strong>Event Parameter</strong> in GA4 > Custom Definitions, so the custom data is processed and displayed correctly in reports. <a href=""https://support.google.com/analytics/answer/14239695#zippy=%2Canalyze-the-custom-dimension-in-a-report%2Canalyze-the-custom-dimension-in-an-exploration%2Cbuild-an-audience-using-the-dimension"" target=""_blank"">More about event-scoped dimensions</a>.","<strong>Fontos:</strong> győződjön meg arról, hogy a(z) <strong>Eseményparaméter</strong> értéke megegyezik a(z) <strong>Eseményparaméter</strong> értékével a GA4 > Custom Definitions menüpontban, hogy az egyéni adatok helyesen legyenek feldolgozva és megjelenítve a jelentésekben. <a href=""https://support.google.com/analytics/answer/14239695#zippy=%2Canalyze-the-custom-dimension-in-a-report%2Canalyze-the-custom-dimension-in-an-exploration%2Cbuild-an-audience-using-the-dimension"" target=""_blank"">További információ az eseményszintű dimenziókról</a>."

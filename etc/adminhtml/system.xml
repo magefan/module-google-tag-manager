@@ -401,7 +401,7 @@ To create a new secret, navigate in the
                     <can_be_empty>1</can_be_empty>
                 </field>
                 <field id="custom_dimensions" translate="label comment" sortOrder="40" showInDefault="1" showInWebsite="1" showInStore="1">
-                    <label>Custom Item-scoped Dimensions</label>
+                    <label>Custom Item-scoped Dimensions (GTM Extra)</label>
                     <comment><![CDATA[<strong>Important:</strong> make sure the <strong>Item Parameter</strong> value matches the <strong>Item Parameter</strong> in GA4 > Custom Definitions, so the custom data is processed and displayed correctly in reports. <a href="https://support.google.com/analytics/answer/14239695#zippy=%2Canalyze-the-custom-dimension-in-a-report%2Canalyze-the-custom-dimension-in-an-exploration%2Cbuild-an-audience-using-the-dimension" target="_blank">More about item-scoped dimensions</a>.]]></comment>
                     <frontend_model>Magefan\GoogleTagManager\Block\Adminhtml\System\Config\Form\CustomDimensions</frontend_model>
                     <backend_model>Magento\Config\Model\Config\Backend\Serialized\ArraySerialized</backend_model>

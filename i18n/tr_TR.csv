@@ -123,7 +123,8 @@ Export Server Container,Sunucu Kapsayıcısını Dışa Aktar
 Could not save the session: %1,Oturum kaydedilemedi: %1
 Could not delete the Session: %1,Oturum silinemedi: %1
 "To generate a JSON container, please enable the extension first.",Bir JSON konteyneri oluşturmak için lütfen önce uzantıyı etkinleştirin.
-Dimension Name,Boyut Adı
+Item Parameter,Öğe Parametresi
+Event Parameter,Etkinlik Parametresi
 Product Attribute,Ürün Özelliği
 Add,Ekle
 -- Please Select --,-- Lütfen Seçin --
@@ -153,7 +154,7 @@ Store Name,Mağaza Adı
 Currency,Para Birimi
 Store Code,Mağaza Kodu
 Store ID,Mağaza ID
-Parameter,Parametre
+Custom Attribute,Özel Öznitelik
 All Customer Groups,Tüm Müşteri Grupları
 Ignored IPs (comma separated),Yoksayılan IP'ler (virgülle ayrılmış)
 Requests from these IP addresses will not be tracked via Server Container.,Bu IP adreslerinden gelen istekler Server Container üzerinden takip edilmeyecek.
@@ -258,3 +259,5 @@ Dictionary successfully processed.,Sözlük başarıyla işlendi.
     });</div>
                             Şu konuda daha fazla bilgi edinin: <a href=""https://developers.google.com/tag-platform/security/guides/consent?consentmode=advanced"" target=""_blank"" title=""Google Consent Mode"">Google Consent Mode</a>.<br/>
                             Bu seçenek Google Consent Mode V2 ile de uyumludur."
+"<strong>Important:</strong> make sure the <strong>Item Parameter</strong> value matches the <strong>Item Parameter</strong> in GA4 > Custom Definitions, so the custom data is processed and displayed correctly in reports. <a href=""https://support.google.com/analytics/answer/14239695#zippy=%2Canalyze-the-custom-dimension-in-a-report%2Canalyze-the-custom-dimension-in-an-exploration%2Cbuild-an-audience-using-the-dimension"" target=""_blank"">More about item-scoped dimensions</a>.","<strong>Önemli:</strong> <strong>Öğe Parametresi</strong> değerinin, GA4 > Custom Definitions bölümündeki <strong>Öğe Parametresi</strong> ile eşleştiğinden emin olun; böylece özel veriler raporlarda doğru şekilde işlenir ve görüntülenir. <a href=""https://support.google.com/analytics/answer/14239695#zippy=%2Canalyze-the-custom-dimension-in-a-report%2Canalyze-the-custom-dimension-in-an-exploration%2Cbuild-an-audience-using-the-dimension"" target=""_blank"">Öğe düzeyindeki boyutlar hakkında daha fazla bilgi</a>."
+"<strong>Important:</strong> make sure the <strong>Event Parameter</strong> value matches the <strong>Event Parameter</strong> in GA4 > Custom Definitions, so the custom data is processed and displayed correctly in reports. <a href=""https://support.google.com/analytics/answer/14239695#zippy=%2Canalyze-the-custom-dimension-in-a-report%2Canalyze-the-custom-dimension-in-an-exploration%2Cbuild-an-audience-using-the-dimension"" target=""_blank"">More about event-scoped dimensions</a>.","<strong>Önemli:</strong> <strong>Etkinlik Parametresi</strong> değerinin, GA4 > Custom Definitions bölümündeki <strong>Etkinlik Parametresi</strong> ile eşleştiğinden emin olun; böylece özel veriler raporlarda doğru şekilde işlenir ve görüntülenir. <a href=""https://support.google.com/analytics/answer/14239695#zippy=%2Canalyze-the-custom-dimension-in-a-report%2Canalyze-the-custom-dimension-in-an-exploration%2Cbuild-an-audience-using-the-dimension"" target=""_blank"">Etkinlik düzeyindeki boyutlar hakkında daha fazla bilgi</a>."

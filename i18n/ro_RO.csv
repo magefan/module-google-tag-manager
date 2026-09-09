@@ -123,7 +123,8 @@ Export Server Container,Exportare container server
 Could not save the session: %1,Nu s-a putut salva sesiunea: %1
 Could not delete the Session: %1,Nu s-a putut șterge sesiunea: %1
 "To generate a JSON container, please enable the extension first.","Pentru a genera un container JSON, activați mai întâi extensia."
-Dimension Name,Numele dimensiunii
+Item Parameter,Parametru articol
+Event Parameter,Parametru eveniment
 Product Attribute,Atribut produs
 Add,Adaugă
 -- Please Select --,-- Vă rugăm să selectați --
@@ -153,7 +154,7 @@ Store Name,Numele magazinului
 Currency,Monedă
 Store Code,Codul magazinului
 Store ID,ID magazin
-Parameter,Parametru
+Custom Attribute,Atribut personalizat
 All Customer Groups,Toate grupurile de clienți
 Ignored IPs (comma separated),IP-uri ignorate (separate prin virgulă)
 Requests from these IP addresses will not be tracked via Server Container.,Solicitările de la aceste adrese IP nu vor fi urmărite prin Server Container.
@@ -258,3 +259,5 @@ Dictionary successfully processed.,Dicționarul a fost procesat cu succes.
     });</div>
                             Aflați mai multe despre <a href=""https://developers.google.com/tag-platform/security/guides/consent?consentmode=advanced"" target=""_blank"" title=""Google Consent Mode"">Google Consent Mode</a>.<br/>
                             Această opțiune este compatibilă și cu Google Consent Mode V2."
+"<strong>Important:</strong> make sure the <strong>Item Parameter</strong> value matches the <strong>Item Parameter</strong> in GA4 > Custom Definitions, so the custom data is processed and displayed correctly in reports. <a href=""https://support.google.com/analytics/answer/14239695#zippy=%2Canalyze-the-custom-dimension-in-a-report%2Canalyze-the-custom-dimension-in-an-exploration%2Cbuild-an-audience-using-the-dimension"" target=""_blank"">More about item-scoped dimensions</a>.","<strong>Important:</strong> asigurați-vă că valoarea <strong>Parametru articol</strong> corespunde cu <strong>Parametru articol</strong> din GA4 > Custom Definitions, astfel încât datele personalizate să fie procesate și afișate corect în rapoarte. <a href=""https://support.google.com/analytics/answer/14239695#zippy=%2Canalyze-the-custom-dimension-in-a-report%2Canalyze-the-custom-dimension-in-an-exploration%2Cbuild-an-audience-using-the-dimension"" target=""_blank"">Mai multe despre dimensiunile la nivel de articol</a>."
+"<strong>Important:</strong> make sure the <strong>Event Parameter</strong> value matches the <strong>Event Parameter</strong> in GA4 > Custom Definitions, so the custom data is processed and displayed correctly in reports. <a href=""https://support.google.com/analytics/answer/14239695#zippy=%2Canalyze-the-custom-dimension-in-a-report%2Canalyze-the-custom-dimension-in-an-exploration%2Cbuild-an-audience-using-the-dimension"" target=""_blank"">More about event-scoped dimensions</a>.","<strong>Important:</strong> asigurați-vă că valoarea <strong>Parametru eveniment</strong> corespunde cu <strong>Parametru eveniment</strong> din GA4 > Custom Definitions, astfel încât datele personalizate să fie procesate și afișate corect în rapoarte. <a href=""https://support.google.com/analytics/answer/14239695#zippy=%2Canalyze-the-custom-dimension-in-a-report%2Canalyze-the-custom-dimension-in-an-exploration%2Cbuild-an-audience-using-the-dimension"" target=""_blank"">Mai multe despre dimensiunile la nivel de eveniment</a>."

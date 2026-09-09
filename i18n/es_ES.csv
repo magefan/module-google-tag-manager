@@ -123,7 +123,8 @@ Export Server Container,Exportar contenedor de servidor
 Could not save the session: %1,No se pudo guardar la sesión: %1
 Could not delete the Session: %1,No se pudo eliminar la sesión: %1
 "To generate a JSON container, please enable the extension first.","Para generar un contenedor JSON, habilite primero la extensión."
-Dimension Name,Nombre de dimensión
+Item Parameter,Parámetro de artículo
+Event Parameter,Parámetro de evento
 Product Attribute,Atributo de producto
 Add,Añadir
 -- Please Select --,-- Por favor seleccione --
@@ -153,7 +154,7 @@ Store Name,Nombre de la tienda
 Currency,Moneda
 Store Code,Código de tienda
 Store ID,ID de tienda
-Parameter,Parámetro
+Custom Attribute,Atributo personalizado
 All Customer Groups,Todos los grupos de clientes
 Ignored IPs (comma separated),IPs ignoradas (separadas por comas)
 Requests from these IP addresses will not be tracked via Server Container.,Las solicitudes de estas direcciones IP no se rastrearán a través del Server Container.
@@ -258,3 +259,5 @@ Dictionary successfully processed.,Diccionario procesado correctamente.
     });</div>
                             Más información sobre <a href=""https://developers.google.com/tag-platform/security/guides/consent?consentmode=advanced"" target=""_blank"" title=""Google Consent Mode"">Google Consent Mode</a>.<br/>
                             Esta opción también es compatible con Google Consent Mode V2."
+"<strong>Important:</strong> make sure the <strong>Item Parameter</strong> value matches the <strong>Item Parameter</strong> in GA4 > Custom Definitions, so the custom data is processed and displayed correctly in reports. <a href=""https://support.google.com/analytics/answer/14239695#zippy=%2Canalyze-the-custom-dimension-in-a-report%2Canalyze-the-custom-dimension-in-an-exploration%2Cbuild-an-audience-using-the-dimension"" target=""_blank"">More about item-scoped dimensions</a>.","<strong>Importante:</strong> asegúrese de que el valor de <strong>Parámetro de artículo</strong> coincida con el <strong>Parámetro de artículo</strong> en GA4 > Custom Definitions, para que los datos personalizados se procesen y muestren correctamente en los informes. <a href=""https://support.google.com/analytics/answer/14239695#zippy=%2Canalyze-the-custom-dimension-in-a-report%2Canalyze-the-custom-dimension-in-an-exploration%2Cbuild-an-audience-using-the-dimension"" target=""_blank"">Más sobre las dimensiones de ámbito de artículo</a>."
+"<strong>Important:</strong> make sure the <strong>Event Parameter</strong> value matches the <strong>Event Parameter</strong> in GA4 > Custom Definitions, so the custom data is processed and displayed correctly in reports. <a href=""https://support.google.com/analytics/answer/14239695#zippy=%2Canalyze-the-custom-dimension-in-a-report%2Canalyze-the-custom-dimension-in-an-exploration%2Cbuild-an-audience-using-the-dimension"" target=""_blank"">More about event-scoped dimensions</a>.","<strong>Importante:</strong> asegúrese de que el valor de <strong>Parámetro de evento</strong> coincida con el <strong>Parámetro de evento</strong> en GA4 > Custom Definitions, para que los datos personalizados se procesen y muestren correctamente en los informes. <a href=""https://support.google.com/analytics/answer/14239695#zippy=%2Canalyze-the-custom-dimension-in-a-report%2Canalyze-the-custom-dimension-in-an-exploration%2Cbuild-an-audience-using-the-dimension"" target=""_blank"">Más sobre las dimensiones de ámbito de evento</a>."

@@ -123,7 +123,8 @@ Export Server Container,Exportera servercontainer
 Could not save the session: %1,Det gick inte att spara sessionen: %1
 Could not delete the Session: %1,Det gick inte att ta bort sessionen: %1
 "To generate a JSON container, please enable the extension first.","För att generera en JSON-behållare, aktivera tillägget först."
-Dimension Name,Dimensionsnamn
+Item Parameter,Artikelparameter
+Event Parameter,Händelseparameter
 Product Attribute,Produktattribut
 Add,Lägg till
 -- Please Select --,-- Välj --
@@ -153,7 +154,7 @@ Store Name,Butiksnamn
 Currency,Valuta
 Store Code,Butikskod
 Store ID,Butiks-ID
-Parameter,Parameter
+Custom Attribute,Anpassat attribut
 All Customer Groups,Alla kundgrupper
 Ignored IPs (comma separated),Ignorerade IP-adresser (kommaseparerade)
 Requests from these IP addresses will not be tracked via Server Container.,Förfrågningar från dessa IP-adresser kommer inte att spåras via Server Container.
@@ -258,3 +259,5 @@ Dictionary successfully processed.,Ordboken bearbetades framgångsrikt.
     });</div>
                             Läs mer om <a href=""https://developers.google.com/tag-platform/security/guides/consent?consentmode=advanced"" target=""_blank"" title=""Google Consent Mode"">Google Consent Mode</a>.<br/>
                             Detta alternativ är också kompatibelt med Google Consent Mode V2."
+"<strong>Important:</strong> make sure the <strong>Item Parameter</strong> value matches the <strong>Item Parameter</strong> in GA4 > Custom Definitions, so the custom data is processed and displayed correctly in reports. <a href=""https://support.google.com/analytics/answer/14239695#zippy=%2Canalyze-the-custom-dimension-in-a-report%2Canalyze-the-custom-dimension-in-an-exploration%2Cbuild-an-audience-using-the-dimension"" target=""_blank"">More about item-scoped dimensions</a>.","<strong>Viktigt:</strong> se till att värdet i <strong>Artikelparameter</strong> matchar <strong>Artikelparameter</strong> i GA4 > Custom Definitions, så att anpassad data bearbetas och visas korrekt i rapporter. <a href=""https://support.google.com/analytics/answer/14239695#zippy=%2Canalyze-the-custom-dimension-in-a-report%2Canalyze-the-custom-dimension-in-an-exploration%2Cbuild-an-audience-using-the-dimension"" target=""_blank"">Mer om dimensioner på artikelnivå</a>."
+"<strong>Important:</strong> make sure the <strong>Event Parameter</strong> value matches the <strong>Event Parameter</strong> in GA4 > Custom Definitions, so the custom data is processed and displayed correctly in reports. <a href=""https://support.google.com/analytics/answer/14239695#zippy=%2Canalyze-the-custom-dimension-in-a-report%2Canalyze-the-custom-dimension-in-an-exploration%2Cbuild-an-audience-using-the-dimension"" target=""_blank"">More about event-scoped dimensions</a>.","<strong>Viktigt:</strong> se till att värdet i <strong>Händelseparameter</strong> matchar <strong>Händelseparameter</strong> i GA4 > Custom Definitions, så att anpassad data bearbetas och visas korrekt i rapporter. <a href=""https://support.google.com/analytics/answer/14239695#zippy=%2Canalyze-the-custom-dimension-in-a-report%2Canalyze-the-custom-dimension-in-an-exploration%2Cbuild-an-audience-using-the-dimension"" target=""_blank"">Mer om dimensioner på händelsenivå</a>."

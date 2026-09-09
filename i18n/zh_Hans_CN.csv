@@ -123,7 +123,8 @@ Export Server Container,导出服务器容器
 Could not save the session: %1,无法保存会话：%1
 Could not delete the Session: %1,无法删除会话：%1
 "To generate a JSON container, please enable the extension first.",如果要生成 JSON 容器，请先启用扩展。
-Dimension Name,维度名称
+Item Parameter,商品参数
+Event Parameter,事件参数
 Product Attribute,产品属性
 Add,添加
 -- Please Select --,-- 请选择 --
@@ -153,7 +154,7 @@ Store Name,店铺名称
 Currency,货币
 Store Code,店铺代码
 Store ID,店铺 ID
-Parameter,参数
+Custom Attribute,自定义属性
 All Customer Groups,所有客户群组
 Ignored IPs (comma separated),忽略的 IP（逗号分隔）
 Requests from these IP addresses will not be tracked via Server Container.,来自这些 IP 地址的请求不会通过 Server Container 进行追踪。
@@ -258,3 +259,5 @@ Dictionary successfully processed.,字典处理成功。
     });</div>
                             详细了解 <a href=""https://developers.google.com/tag-platform/security/guides/consent?consentmode=advanced"" target=""_blank"" title=""Google Consent Mode"">Google Consent Mode</a>.<br/>
                             此选项也兼容 Google Consent Mode V2。"
+"<strong>Important:</strong> make sure the <strong>Item Parameter</strong> value matches the <strong>Item Parameter</strong> in GA4 > Custom Definitions, so the custom data is processed and displayed correctly in reports. <a href=""https://support.google.com/analytics/answer/14239695#zippy=%2Canalyze-the-custom-dimension-in-a-report%2Canalyze-the-custom-dimension-in-an-exploration%2Cbuild-an-audience-using-the-dimension"" target=""_blank"">More about item-scoped dimensions</a>.","<strong>重要提示：</strong> 请确保 <strong>商品参数</strong> 的值与 GA4 > Custom Definitions 中的 <strong>商品参数</strong> 一致，以便自定义数据能够被正确处理并在报告中显示。<a href=""https://support.google.com/analytics/answer/14239695#zippy=%2Canalyze-the-custom-dimension-in-a-report%2Canalyze-the-custom-dimension-in-an-exploration%2Cbuild-an-audience-using-the-dimension"" target=""_blank"">详细了解商品范围维度</a>."
+"<strong>Important:</strong> make sure the <strong>Event Parameter</strong> value matches the <strong>Event Parameter</strong> in GA4 > Custom Definitions, so the custom data is processed and displayed correctly in reports. <a href=""https://support.google.com/analytics/answer/14239695#zippy=%2Canalyze-the-custom-dimension-in-a-report%2Canalyze-the-custom-dimension-in-an-exploration%2Cbuild-an-audience-using-the-dimension"" target=""_blank"">More about event-scoped dimensions</a>.","<strong>重要提示：</strong> 请确保 <strong>事件参数</strong> 的值与 GA4 > Custom Definitions 中的 <strong>事件参数</strong> 一致，以便自定义数据能够被正确处理并在报告中显示。<a href=""https://support.google.com/analytics/answer/14239695#zippy=%2Canalyze-the-custom-dimension-in-a-report%2Canalyze-the-custom-dimension-in-an-exploration%2Cbuild-an-audience-using-the-dimension"" target=""_blank"">详细了解事件范围维度</a>."
