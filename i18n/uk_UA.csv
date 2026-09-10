@@ -109,6 +109,7 @@ Remarketing,Ремаркетинг
 "If enabled, TAX price amount will be included into purchase value (the monetary value of the event).","Якщо увімкнено, сума податку буде включена у вартість покупки (грошову вартість події)."
 "Track Admin Orders (GTM Extra)","Відстежувати замовлення з адмінпанелі (GTM Extra)"
 "Allowed Order Status (GTM Extra)","Дозволені статуси замовлень (GTM Extra)"
+"Track 404 (GTM Extra)","Відстежувати сторінки 404 (GTM Extra)"
 "Page Speed Optimization","Оптимізація швидкості сторінки"
 "Enable Deferred Script Load","Увімкнути відкладене завантаження скриптів"
 "If enabled Google Tag Manager JavaScript will be loaded only after users first click, scroll, or mouse touch. You can enable it for better page speed performance.","Якщо увімкнено, JavaScript Google Tag Manager завантажуватиметься лише після першого кліку, прокрутки або дотику миші користувача. Ви можете увімкнути це для кращої швидкості завантаження сторінки."

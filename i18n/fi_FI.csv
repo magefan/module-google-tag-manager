@@ -109,6 +109,7 @@ Include Tax In Purchase Value,Sisällytä vero ostoarvoon
 "If enabled, TAX price amount will be included into purchase value (the monetary value of the event).","Jos käytössä, verosumma sisällytetään ostoarvoon (tapahtuman rahallinen arvo)."
 Track Admin Orders (GTM Extra),Seuraa järjestelmänvalvojan tilauksia (GTM Extra)
 Allowed Order Status (GTM Extra),Sallitut tilauksen tilat (GTM Extra)
+Track 404 (GTM Extra),Seuraa 404-sivuja (GTM Extra)
 Page Speed Optimization,Sivunopeuden optimointi
 Enable Deferred Script Load,Ota käyttöön viivästetty skriptien lataus
 "If enabled Google Tag Manager JavaScript will be loaded only after users first click, scroll, or mouse touch. You can enable it for better page speed performance.","Jos käytössä, Google Tag Managerin JavaScript ladataan vasta käyttäjän ensimmäisen napsautuksen, vierityksen tai hiirenkosketuksen jälkeen. Voit ottaa tämän käyttöön paremman sivunopeuden saavuttamiseksi."

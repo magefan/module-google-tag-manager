@@ -109,6 +109,7 @@ Include Tax In Purchase Value,Zahrnout daň do hodnoty nákupu
 "If enabled, TAX price amount will be included into purchase value (the monetary value of the event).","Pokud je povoleno, částka daně bude zahrnuta do hodnoty nákupu (peněžní hodnota události)."
 Track Admin Orders (GTM Extra),Sledovat objednávky z administrace (GTM Extra)
 Allowed Order Status (GTM Extra),Povolené stavy objednávek (GTM Extra)
+Track 404 (GTM Extra),Sledovat stránky 404 (GTM Extra)
 Page Speed Optimization,Optimalizace rychlosti stránky
 Enable Deferred Script Load,Povolit odložené načítání skriptů
 "If enabled Google Tag Manager JavaScript will be loaded only after users first click, scroll, or mouse touch. You can enable it for better page speed performance.","Pokud je povoleno, JavaScript Google Tag Manager bude načten až po prvním kliknutí, posunutí nebo dotyku myší uživatele. Můžete to povolit pro lepší výkon rychlosti stránky."

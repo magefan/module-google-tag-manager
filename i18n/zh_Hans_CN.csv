@@ -109,6 +109,7 @@ Include Tax In Purchase Value,将税费计入购买价值
 "If enabled, TAX price amount will be included into purchase value (the monetary value of the event).",启用后，税费金额将计入购买价值（事件的货币价值）。
 Track Admin Orders (GTM Extra),追踪管理员订单（GTM Extra）
 Allowed Order Status (GTM Extra),允许的订单状态（GTM Extra）
+Track 404 (GTM Extra),追踪 404 页面（GTM Extra）
 Page Speed Optimization,页面速度优化
 Enable Deferred Script Load,启用延迟脚本加载
 "If enabled Google Tag Manager JavaScript will be loaded only after users first click, scroll, or mouse touch. You can enable it for better page speed performance.",启用后，Google Tag Manager JavaScript 将仅在用户首次点击、滚动或鼠标触碰后加载。您可以启用此选项以提升页面加载速度。

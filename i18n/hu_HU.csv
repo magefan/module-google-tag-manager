@@ -109,6 +109,7 @@ Include Tax In Purchase Value,Adó beleszámítása a vásárlási értékbe
 "If enabled, TAX price amount will be included into purchase value (the monetary value of the event).","Ha engedélyezve van, az adó összege bekerül a vásárlási értékbe (az esemény pénzértékébe)."
 Track Admin Orders (GTM Extra),Admin rendelések nyomon követése (GTM Extra)
 Allowed Order Status (GTM Extra),Engedélyezett rendelési állapot (GTM Extra)
+Track 404 (GTM Extra),404-es oldalak nyomon követése (GTM Extra)
 Page Speed Optimization,Oldalsebesség-optimalizálás
 Enable Deferred Script Load,Késleltetett szkriptbetöltés engedélyezése
 "If enabled Google Tag Manager JavaScript will be loaded only after users first click, scroll, or mouse touch. You can enable it for better page speed performance.","Ha engedélyezve van, a Google Tag Manager JavaScript csak a felhasználó első kattintása, görgetése vagy egérmozdulatát követően töltődik be. Engedélyezheti a jobb oldalsebesség érdekében."

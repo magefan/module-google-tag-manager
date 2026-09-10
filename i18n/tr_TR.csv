@@ -109,6 +109,7 @@ Include Tax In Purchase Value,Satın Alma Değerine Vergi Dahil Et
 "If enabled, TAX price amount will be included into purchase value (the monetary value of the event).",Etkinleştirilirse vergi tutarı satın alma değerine (etkinliğin parasal değeri) dahil edilir.
 Track Admin Orders (GTM Extra),Yönetici Siparişlerini İzle (GTM Extra)
 Allowed Order Status (GTM Extra),İzin Verilen Sipariş Durumu (GTM Extra)
+Track 404 (GTM Extra),404 Sayfalarını İzle (GTM Extra)
 Page Speed Optimization,Sayfa Hızı Optimizasyonu
 Enable Deferred Script Load,Ertelenmiş Betik Yüklemeyi Etkinleştir
 "If enabled Google Tag Manager JavaScript will be loaded only after users first click, scroll, or mouse touch. You can enable it for better page speed performance.","Etkinleştirilirse Google Tag Manager JavaScript yalnızca kullanıcının ilk tıklama, kaydırma veya fare hareketiyle yüklenir. Daha iyi sayfa hızı performansı için etkinleştirebilirsiniz."

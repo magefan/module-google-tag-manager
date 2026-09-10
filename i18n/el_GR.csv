@@ -109,6 +109,7 @@ Include Tax In Purchase Value,Συμπερίληψη φόρου στην αξί�
 "If enabled, TAX price amount will be included into purchase value (the monetary value of the event).","Εάν είναι ενεργοποιημένο, το ποσό ΦΠΑ θα συμπεριληφθεί στην αξία αγοράς (η χρηματική αξία του συμβάντος)."
 Track Admin Orders (GTM Extra),Παρακολούθηση παραγγελιών από διαχειριστή (GTM Extra)
 Allowed Order Status (GTM Extra),Επιτρεπόμενες καταστάσεις παραγγελιών (GTM Extra)
+Track 404 (GTM Extra),Παρακολούθηση σελίδων 404 (GTM Extra)
 Page Speed Optimization,Βελτιστοποίηση ταχύτητας σελίδας
 Enable Deferred Script Load,Ενεργοποίηση αναβαλλόμενης φόρτωσης σεναρίων
 "If enabled Google Tag Manager JavaScript will be loaded only after users first click, scroll, or mouse touch. You can enable it for better page speed performance.","Εάν είναι ενεργοποιημένο, το JavaScript του Google Tag Manager θα φορτώνεται μόνο μετά το πρώτο κλικ, κύλιση ή αφή ποντικιού του χρήστη. Μπορείτε να το ενεργοποιήσετε για καλύτερη ταχύτητα σελίδας."

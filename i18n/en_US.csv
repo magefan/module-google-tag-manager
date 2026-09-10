@@ -109,6 +109,7 @@ Include Tax In Purchase Value,Include Tax In Purchase Value
 "If enabled, TAX price amount will be included into purchase value (the monetary value of the event).","If enabled, TAX price amount will be included into purchase value (the monetary value of the event)."
 Track Admin Orders (GTM Extra),Track Admin Orders (GTM Extra)
 Allowed Order Status (GTM Extra),Allowed Order Status (GTM Extra)
+Track 404 (GTM Extra),Track 404 (GTM Extra)
 Page Speed Optimization,Page Speed Optimization
 Enable Deferred Script Load,Enable Deferred Script Load
 "If enabled Google Tag Manager JavaScript will be loaded only after users first click, scroll, or mouse touch. You can enable it for better page speed performance.","If enabled Google Tag Manager JavaScript will be loaded only after users first click, scroll, or mouse touch. You can enable it for better page speed performance."

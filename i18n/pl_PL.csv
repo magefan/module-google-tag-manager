@@ -109,6 +109,7 @@ Include Tax In Purchase Value,Uwzględnij podatek w wartości zakupu
 "If enabled, TAX price amount will be included into purchase value (the monetary value of the event).","Jeśli włączone, kwota podatku zostanie uwzględniona w wartości zakupu (wartość pieniężna zdarzenia)."
 Track Admin Orders (GTM Extra),Śledź zamówienia z panelu administracyjnego (GTM Extra)
 Allowed Order Status (GTM Extra),Dozwolone statusy zamówień (GTM Extra)
+Track 404 (GTM Extra),Śledź strony 404 (GTM Extra)
 Page Speed Optimization,Optymalizacja szybkości strony
 Enable Deferred Script Load,Włącz opóźnione ładowanie skryptów
 "If enabled Google Tag Manager JavaScript will be loaded only after users first click, scroll, or mouse touch. You can enable it for better page speed performance.","Jeśli włączone, JavaScript Google Tag Manager będzie ładowany dopiero po pierwszym kliknięciu, przewinięciu lub dotyku myszy przez użytkownika. Możesz to włączyć dla lepszej wydajności szybkości strony."

@@ -109,6 +109,7 @@ Include Tax In Purchase Value,Includere taxă în valoarea achiziției
 "If enabled, TAX price amount will be included into purchase value (the monetary value of the event).","Dacă este activat, suma taxei va fi inclusă în valoarea achiziției (valoarea monetară a evenimentului)."
 Track Admin Orders (GTM Extra),Urmărire comenzi administrator (GTM Extra)
 Allowed Order Status (GTM Extra),Stări de comandă permise (GTM Extra)
+Track 404 (GTM Extra),Urmărire pagini 404 (GTM Extra)
 Page Speed Optimization,Optimizare viteză pagină
 Enable Deferred Script Load,Activare încărcare amânată a scripturilor
 "If enabled Google Tag Manager JavaScript will be loaded only after users first click, scroll, or mouse touch. You can enable it for better page speed performance.","Dacă este activat, JavaScript-ul Google Tag Manager va fi încărcat numai după primul clic, derulare sau atingere a mouse-ului de către utilizator. Puteți activa această opțiune pentru o performanță mai bună a vitezei paginii."
