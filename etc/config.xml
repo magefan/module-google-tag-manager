@@ -68,6 +68,7 @@
                 <display_product_price_for>all</display_product_price_for>
             </attributes>
             <events>
+                <track_404>1</track_404>
                 <purchase>
                     <shipping_enabled>1</shipping_enabled>
                     <tax_enabled>1</tax_enabled>

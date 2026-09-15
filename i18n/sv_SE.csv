@@ -1,0 +1,264 @@
+"<strong>Attention!</strong> Once you change and save the ""Web/Server Container"", ""Google Analytics 4"" or ""Google Ads"" settings, please don't forget to scroll down to the ""Export Container"" section and click the ""Generate JSON Container & Download File"" button to export container data. After you save the file, %1import it to your Google Tag Manager container.%2","<strong>OBS!</strong> När du ändrar och sparar inställningarna för ""Webb/Servercontainer"", ""Google Analytics 4"" eller ""Google Ads"", glöm inte att scrolla ned till avsnittet ""Exportera container"" och klicka på knappen ""Generera JSON-container och ladda ned fil"" för att exportera containerdata. När du har sparat filen, %1importera den till din Google Tag Manager-container.%2"
+GA4 Measurement Protocol is not available while %1GTM Server Container%2 is enabled.,GA4 Measurement Protocol är inte tillgängligt medan %1GTM Server Container%2 är aktiverat.
+This option is available in <strong>%1</strong> plan only.,Det här alternativet är tillgängligt endast i <strong>%1</strong>-planen.
+This option is available in <strong>Plus or Extra</strong> plans only.,Det här alternativet är tillgängligt endast i <strong>Plus eller Extra</strong>-planerna.
+Something went wrong while generating the file.,Något gick fel vid generering av filen.
+--Please Select--,--Välj--
+Public ID,Offentligt ID
+Head Script and Body Noscript,Head-skript och Body Noscript
+any,any
+Any status,Valfri status
+Could not save the transaction: %1,Det gick inte att spara transaktionen: %1
+"Transaction with id ""%1"" does not exist.","Transaktionen med id ""%1"" existerar inte."
+Generate JSON Container & Download File,Generera JSON-container och ladda ned fil
+"Once the JSON file is downloaded, upload it to %1 > Choose %2 Container > Admin > Import Container.","När JSON-filen har laddats ned, ladda upp den till %1 > Välj %2 Container > Admin > Import Container."
+Available in Plus or Extra plans only,Tillgängligt i Plus- eller Extra-planerna
+GTM Plus,GTM Plus
+Available in Extra plan only,Tillgängligt i Extra-planen
+GTM Extra,GTM Extra
+Google Tag Manager Section,Avsnitt för Google Tag Manager
+Google Tag Manager and Analytics,Google Tag Manager och Analytics
+General,Allmänt
+Enable Extension,Aktivera tillägg
+Product Key,Produktnyckel
+Web Container,Webbcontainer
+Enable Web Container,Aktivera webbcontainer
+Google Tag Manager Installation Method,Installationsmetod för Google Tag Manager
+Head Script,Head-skript
+Body Noscript,Body Noscript
+Account ID,Konto-ID
+"<p>Please get the <a href=""https://tagmanager.google.com/"" title=""Google Tag Manager"" target=""_blank"">Google Tag Manager</a> account ID from the GTM Workspace URL path. E.g.<br/>
+                            <div style=""border: 1px dashed #5f5f5f;padding: 5px;background: #f4f4f4;white-space: pre-line;word-break: break-all;"">https://tagmanager.google.com/#/container/accounts/<strong>XXXXXXXXXX</strong>/containers/XXXXXXXXX</div></p>","<p>Hämta konto-ID för <a href=""https://tagmanager.google.com/"" title=""Google Tag Manager"" target=""_blank"">Google Tag Manager</a> från URL-sökvägen för GTM Workspace. T.ex.<br/>
+                            <div style=""border: 1px dashed #5f5f5f;padding: 5px;background: #f4f4f4;white-space: pre-line;word-break: break-all;"">https://tagmanager.google.com/#/container/accounts/<strong>XXXXXXXXXX</strong>/containers/XXXXXXXXX</div></p>"
+Container ID,Container-ID
+"<p>Please get the <a href=""https://tagmanager.google.com/"" title=""Google Tag Manager"" target=""_blank"">Google Tag Manager</a> container ID from the GTM Workspace URL path. E.g.<br/>
+                            <div style=""border: 1px dashed #5f5f5f;padding: 5px;background: #f4f4f4;white-space: pre-line;word-break: break-all;"">https://tagmanager.google.com/#/container/accounts/XXXXXXXXXX/containers/<strong>XXXXXXXXX</strong></div></p>","<p>Hämta container-ID för <a href=""https://tagmanager.google.com/"" title=""Google Tag Manager"" target=""_blank"">Google Tag Manager</a> från URL-sökvägen för GTM Workspace. T.ex.<br/>
+                            <div style=""border: 1px dashed #5f5f5f;padding: 5px;background: #f4f4f4;white-space: pre-line;word-break: break-all;"">https://tagmanager.google.com/#/container/accounts/XXXXXXXXXX/containers/<strong>XXXXXXXXX</strong></div></p>"
+Enable Google Tag Gateway (GTM Extra),Aktivera Google Tag Gateway (GTM Extra)
+"We recommend Google tag gateway for the most durable tag configuration. Read more about  <a href=""https://developers.google.com/tag-platform/tag-manager/gateway/setup-guide?setup=manual"" title=""Google Tag Gateway"" target=""_blank"">Google tag gateway</a>.","Vi rekommenderar Google tag gateway för den mest hållbara taggkonfigurationen. Läs mer om  <a href=""https://developers.google.com/tag-platform/tag-manager/gateway/setup-guide?setup=manual"" title=""Google Tag Gateway"" target=""_blank"">Google tag gateway</a>."
+Server Container (GTM Extra),Servercontainer (GTM Extra)
+Enable Server Container,Aktivera servercontainer
+"<div class=""default_loader_mfgtm_js_example"">
+                        E.g. <strong>GTM-XXXXXXX</strong><br/>","<div class=""default_loader_mfgtm_js_example"">
+                        T.ex. <strong>GTM-XXXXXXX</strong><br/>"
+Tag Server Url,URL för taggserver
+E.g. <strong>https://server.domain</strong><br/>,T.ex. <strong>https://server.domain</strong><br/>
+Headless Storefront,Headless butikssida
+"Please select ""Yes"" if you have a PWA storefront.","Välj ""Ja"" om du har en PWA-butikssida."
+Track Missing Purchase Events Only,Spåra endast saknade köphändelser
+"Please select ""Yes"" if you would like to use GTM Server Container to track missing purchase events only.","Välj ""Ja"" om du vill använda GTM Server Container för att enbart spåra saknade köphändelser."
+Debug View / Preview,Felsökningsvy / Förhandsvisning
+Enable,Aktivera
+X-Gtm-Server-Preview HTTP Header (optional),HTTP-header X-Gtm-Server-Preview (valfritt)
+"You can get the X-Gtm-Server-Preview value in the <a href=""https://tagmanager.google.com/"" title=""Google Tag Manager"" target=""_blank"">Google Tag Manager</a> container >
+                                Preview > &#10247; > Send requests manually.<br/>
+                                This value is used for debugging and the ability to view events in the preview mode of Google Tag Manager.<br/>
+                                <strong>Important!</strong> This value is changed by Google from time-to-time, before preview, please double check if the value is correct.","Du kan hämta värdet för X-Gtm-Server-Preview i <a href=""https://tagmanager.google.com/"" title=""Google Tag Manager"" target=""_blank"">Google Tag Manager</a>-containern >
+                                Preview > &#10247; > Send requests manually.<br/>
+                                Det här värdet används för felsökning och möjligheten att visa händelser i förhandsgranskningsläget för Google Tag Manager.<br/>
+                                <strong>Viktigt!</strong> Det här värdet ändras av Google från tid till annan – kontrollera att värdet är korrekt innan förhandsgranskning."
+Allowed IPs (comma separated),Tillåtna IP-adresser (kommaseparerade)
+Leave empty for access from any location.,Lämna tomt för åtkomst från valfri plats.
+Google Analytics 4,Google Analytics 4
+Measurement ID,Mätnings-ID
+"<p>Please get the measurement ID from the Stream details page (<a href=""https://analytics.google.com/analytics/web/"" title=""Google Analitics"" target=""_blank"" rel=""nofollow noopener"">Google Analytics</a> > Admin > Data Streams).</p>
+                            <p>E.g. G-XXXXXXXXXX","<p>Hämta mätnings-ID från sidan med ströminformation (<a href=""https://analytics.google.com/analytics/web/"" title=""Google Analitics"" target=""_blank"" rel=""nofollow noopener"">Google Analytics</a> > Admin > Data Streams).</p>
+                            <p>T.ex. G-XXXXXXXXXX"
+Events,Händelser
+Measurement Protocol (GTM Extra),Measurement Protocol (GTM Extra)
+Enabled,Aktiverad
+"The <a href=""https://developers.google.com/analytics/devguides/collection/protocol/ga4"" target=""_blank"" rel=""nofollow noopener"" title=""Measurement Protocol (Google Analytics 4)"">Google Analytics Measurement Protocol</a> enables server-side GA4 tracking. You can use it to track missing purchase events.","<a href=""https://developers.google.com/analytics/devguides/collection/protocol/ga4"" target=""_blank"" rel=""nofollow noopener"" title=""Measurement Protocol (Google Analytics 4)"">Google Analytics Measurement Protocol</a> möjliggör GA4-spårning på serversidan. Du kan använda det för att spåra saknade köphändelser."
+API Secret,API-hemlighet
+"Required. An API Secret that is generated through the Google Analytics UI.<br/>
+
+To create a new secret, navigate in the
+<a href=""https://analytics.google.com/analytics/web/"" title=""Google Analitics"" target=""_blank"" rel=""nofollow noopener"">Google Analytics</a> > Admin > Data Streams > choose your stream > Measurement Protocol > Create.","Obligatorisk. En API-hemlighet som genereras via Google Analytics-gränssnittet.<br/>
+
+För att skapa en ny hemlighet, navigera i
+<a href=""https://analytics.google.com/analytics/web/"" title=""Google Analitics"" target=""_blank"" rel=""nofollow noopener"">Google Analytics</a> > Admin > Data Streams > välj din ström > Measurement Protocol > Create."
+Google Ads (GTM Plus),Google Ads (GTM Plus)
+Tag ID,Tagg-ID
+"<p>This option is required if you would like to use Google Ads. <a href=""https://support.google.com/tagmanager/answer/12002338#Tag"" title=""Where to find Tag ID?"" target=""_blank"" rel=""nofollow noopener"">Where to find Tag ID?</a></p>
+                            <p>E.g. AW-XXXXXXXXXXX","<p>Det här alternativet krävs om du vill använda Google Ads. <a href=""https://support.google.com/tagmanager/answer/12002338#Tag"" title=""Var hittar man Tagg-ID?"" target=""_blank"" rel=""nofollow noopener"">Var hittar man Tagg-ID?</a></p>
+                            <p>T.ex. AW-XXXXXXXXXXX"
+Conversion Tracking,Konverteringsspårning
+Purchase,Köp
+Conversion ID,Konverterings-ID
+"<a href=""https://magefan.com/magento-2-google-tag-manager/conversion-tracking#step-2-get-conversion-id-and-conversion-label"" target=""_blank"" rel=""nofollow noopener"" title=""Where to find Google Ads Conversion ID"">Where to find Conversion ID?</a>","<a href=""https://magefan.com/magento-2-google-tag-manager/conversion-tracking#step-2-get-conversion-id-and-conversion-label"" target=""_blank"" rel=""nofollow noopener"" title=""Var hittar man Google Ads Konverterings-ID"">Var hittar man Konverterings-ID?</a>"
+Conversion Label,Konverteringsetikett
+"<a href=""https://magefan.com/magento-2-google-tag-manager/conversion-tracking#step-2-get-conversion-id-and-conversion-label"" target=""_blank"" rel=""nofollow noopener"" title=""Where to find Google Ads Conversion Label"">Where to find Conversion Label?</a>","<a href=""https://magefan.com/magento-2-google-tag-manager/conversion-tracking#step-2-get-conversion-id-and-conversion-label"" target=""_blank"" rel=""nofollow noopener"" title=""Var hittar man Google Ads Konverteringsetikett"">Var hittar man Konverteringsetiketten?</a>"
+Cart Data,Kundvagnsdata
+"You can submit cart data (sold products,their quantity, and price) for sale conversions to get cart conversions reporting in Google Ads.","Du kan skicka in kundvagnsdata (sålda produkter, deras antal och pris) för försäljningskonverteringar för att få rapporter om kundvagnskonverteringar i Google Ads."
+Merchant ID,Handlar-ID
+The Merchant Center ID where your items are uploaded.,Merchant Center-ID dit dina artiklar laddas upp.
+Feed Country,Feedland
+"The country associated with the feed where your items are uploaded. <br> <a href=""http://www.unicode.org/repos/cldr/tags/latest/common/main/en.xml"" target=""_blank"">Use CLDR territory codes</a>.","Det land som är associerat med feeden dit dina artiklar laddas upp. <br> <a href=""http://www.unicode.org/repos/cldr/tags/latest/common/main/en.xml"" target=""_blank"">Använd CLDR-territoriekoder</a>."
+Feed Language,Feedspråk
+"The language associated with the feed where your items are uploaded. <br> <a href=""http://www.unicode.org/repos/cldr/tags/latest/common/main/en.xml"" target=""_blank"">Use CLDR territory codes</a>.","Det språk som är associerat med feeden dit dina artiklar laddas upp. <br> <a href=""http://www.unicode.org/repos/cldr/tags/latest/common/main/en.xml"" target=""_blank"">Använd CLDR-territoriekoder</a>."
+Remarketing,Remarketing
+"<a href=""https://support.google.com/tagmanager/answer/6106960"" target=""_blank"" rel=""nofollow noopener"" title=""Where to find Google Dynamic Remarketing Conversion ID"">Where to find Conversion ID?</a>","<a href=""https://support.google.com/tagmanager/answer/6106960"" target=""_blank"" rel=""nofollow noopener"" title=""Var hittar man Google Dynamic Remarketing Konverterings-ID"">Var hittar man Konverterings-ID?</a>"
+"<a href=""https://support.google.com/tagmanager/answer/6106960"" target=""_blank"" rel=""nofollow noopener"" title=""Where to find Google Dynamic Remarketing Conversion Label"">Where to find Conversion Label?</a>","<a href=""https://support.google.com/tagmanager/answer/6106960"" target=""_blank"" rel=""nofollow noopener"" title=""Var hittar man Google Dynamic Remarketing Konverteringsetikett"">Var hittar man Konverteringsetiketten?</a>"
+Product Attributes Mapping,Mappning av produktattribut
+Product Identifier,Produktidentifierare
+Brand Identifier,Varumärkesidentifierare
+Include Categories,Inkludera kategorier
+"<strong class=""colorRed"">Warning!</strong> Enabling this option may cause the performance impact.","<strong class=""colorRed"">Varning!</strong> Aktivering av det här alternativet kan påverka prestandan."
+Include Shipping In Purchase Value,Inkludera frakt i köpvärdet
+"If enabled, shipping amount will be included into purchase value (the monetary value of the event).",Om aktiverat inkluderas fraktbeloppet i köpvärdet (händelsens monetära värde).
+Include Tax In Purchase Value,Inkludera moms i köpvärdet
+"If enabled, TAX price amount will be included into purchase value (the monetary value of the event).",Om aktiverat inkluderas momsbeloppet i köpvärdet (händelsens monetära värde).
+Track Admin Orders (GTM Extra),Spåra adminbeställningar (GTM Extra)
+Allowed Order Status (GTM Extra),Tillåten beställningsstatus (GTM Extra)
+Track 404 (GTM Extra),Spåra 404-sidor (GTM Extra)
+Page Speed Optimization,Optimering av sidhastighet
+Enable Deferred Script Load,Aktivera fördröjd skriptinläsning
+"If enabled Google Tag Manager JavaScript will be loaded only after users first click, scroll, or mouse touch. You can enable it for better page speed performance.","Om aktiverat laddas Google Tag Manager JavaScript först efter användarens första klick, scroll eller musrörelser. Du kan aktivera det för bättre sidhastighet."
+Third-Party Google Analytics and Google Ads,Tredjeparts Google Analytics och Google Ads
+"If disabled, Magefan Google Tag Manager Extension prevents the execution of default Magento and custom JavaScripts for Google Analytics, Google Ads, and GTM. Please note that enabling this option can lead to event duplications and double tracking.","Om inaktiverat förhindrar Magefan Google Tag Manager-tillägget körning av standard Magento och anpassade JavaScripts för Google Analytics, Google Ads och GTM. Observera att aktivering av det här alternativet kan leda till händelsedupliceringar och dubbelspårning."
+GDPR/CCPA/LGPD (Customer Data Protection Regulation),GDPR/CCPA/LGPD (Kundernas dataskyddsförordning)
+Enable Google Consent Mode,Aktivera Google Consent Mode
+Load GTM Script Before Consent,Ladda GTM-skript före samtycke
+Export Web Container,Exportera webbcontainer
+Export Server Container,Exportera servercontainer
+<p>Only orders with this status will be tracked.</p><p><strong>Note:</strong> This option will be ignored if the GTM Server Container and the Measurement Protocol are disabled.</p>,<p>Endast beställningar med den här statusen spåras.</p><p><strong>Observera:</strong> Det här alternativet ignoreras om GTM Server Container och Measurement Protocol är inaktiverade.</p>
+Could not save the session: %1,Det gick inte att spara sessionen: %1
+Could not delete the Session: %1,Det gick inte att ta bort sessionen: %1
+"To generate a JSON container, please enable the extension first.","För att generera en JSON-behållare, aktivera tillägget först."
+Item Parameter,Artikelparameter
+Event Parameter,Händelseparameter
+Product Attribute,Produktattribut
+Add,Lägg till
+-- Please Select --,-- Välj --
+Product,Produkt
+Order,Order
+Store,Butik
+Customer,Kund
+Address,Adress
+City,Stad
+Country Id,Land-ID
+Email,Email
+Fax,Fax
+First name,Förnamn
+Last name,Efternamn
+Zip/Postal Code,Postnummer
+State/Province,Stat/Provins
+Street,Gata
+Telephone,Telefon
+Coupon,Kupong
+Order Currency,Ordervaluta
+Order Discount,Orderrabatt
+Order ID,Order-ID
+Order Tax,Orderskatt
+Order Total,Ordertotal
+Shipping Amount,Fraktbelopp
+Store Name,Butiksnamn
+Currency,Valuta
+Store Code,Butikskod
+Store ID,Butiks-ID
+Custom Attribute,Anpassat attribut
+All Customer Groups,Alla kundgrupper
+Ignored IPs (comma separated),Ignorerade IP-adresser (kommaseparerade)
+Requests from these IP addresses will not be tracked via Server Container.,Förfrågningar från dessa IP-adresser kommer inte att spåras via Server Container.
+Display Product Price For,Visa produktpris för
+Custom Item-scoped Dimensions (GTM Extra),Anpassade dimensioner på artikelnivå (GTM Extra)
+View Item List (GTM Plus),Visa artikellista (GTM Plus)
+Maximum Number of Items in View Item List,Maximalt antal artiklar i artikellistevyn
+Limits the number of products sent in the <strong>view_item_list</strong> event on category pages. Set to <strong>0</strong> or leave empty for no limit. Useful for preventing GA4 EVENT_TOO_LARGE errors on categories with many products.,Begränsar antalet produkter som skickas i händelsen <strong>view_item_list</strong> på kategorisidor. Ställ in på <strong>0</strong> eller lämna tomt för ingen gräns. Användbart för att förhindra GA4 EVENT_TOO_LARGE-fel i kategorier med många produkter.
+Custom Event-scoped Dimensions (GTM Extra),Anpassade dimensioner på händelsenivå (GTM Extra)
+Event-scoped Dimensions,Dimensioner på händelsenivå
+Dictionary successfully processed.,Ordboken bearbetades framgångsrikt.
+"<strong>Note</strong>: this option works only when default Magento Cookie Restriction Mode is enabled at <a href=""%1"" target=""_blank"">Stores > Configuration > General > Web > Default Cookie Settings</a>. If you don't use Magento Cookie Restriction Mode, or use any other tool to collect cookies, then GTM JavaScript will be loaded before consent ignoring the ""Load GTM Script Before Consent"" option.<br/><br/>Even if GTM JavaScript is loaded before customer`s consent, GTM still waits for consent to send user data related to advertising and analytics.","<strong>Obs</strong>: Det här alternativet fungerar bara när Magentos standardläge för cookiebegränsning är aktiverat under <a href=""%1"" target=""_blank"">Butiker > Konfiguration > Allmänt > Webb > Standardinställningar för cookies</a>. Om du inte använder Magentos cookiebegränsningsläge eller använder ett annat verktyg för att samla in cookies, kommer GTM JavaScript att laddas innan samtycke och ignorera alternativet ""Ladda GTM-skript innan samtycke"".<br/><br/>Även om GTM JavaScript laddas innan kundens samtycke väntar GTM fortfarande på samtycke innan användardata relaterade till reklam och analys skickas."
+"<div class=""default_loader_mfgtm_js_example"">
+                                E.g. <strong>GTM-XXXXXXX</strong><br/>Public ID is used to insert the code to your pages automatically:
+                                <div style=""border: 1px dashed #5f5f5f;padding: 5px;background: #f4f4f4;margin-bottom: 14px;white-space: pre-line;"">&lt;!-- Google Tag Manager --&gt;
+                                    &lt;script&gt;(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({&#39;gtm.start&#39;:
+                                    new Date().getTime(),event:&#39;gtm.js&#39;});var f=d.getElementsByTagName(s)[0],
+                                    j=d.createElement(s),dl=l!=&#39;dataLayer&#39;?&#39;&amp;l=&#39;+l:&#39;&#39;;j.async=true;j.src=
+                                    &#39;https://www.googletagmanager.com/gtm.js?id=&#39;+i+dl;f.parentNode.insertBefore(j,f);
+                                    })(window,document,&#39;script&#39;,&#39;dataLayer&#39;,&#39;<strong>GTM-XXXXXXX</strong>&#39;);&lt;/script&gt;
+                                    &lt;!-- End Google Tag Manager --&gt;
+                                </div>
+                                <div style=""border: 1px dashed #5f5f5f;padding: 5px;background: #f4f4f4;margin-bottom: 14px;white-space: pre-line;"">&lt;!-- Google Tag Manager (noscript) --&gt;
+                                    &lt;noscript&gt;&lt;iframe src=&quot;https://www.googletagmanager.com/ns.html?id=<strong>GTM-XXXXXXX</strong>&quot;
+                                    height=&quot;0&quot; width=&quot;0&quot; style=&quot;display:none;visibility:hidden&quot;&gt;&lt;/iframe&gt;&lt;/noscript&gt;
+                                    &lt;!-- End Google Tag Manager (noscript) --&gt;
+                                </div>
+                            </div>
+                            <div id=""mfgtm_js_example""></div>
+                            If you want to paste the GTM script and noscript manually please use the ""Head Script and Body Noscript"" option as Google Tag Manager Installation Method.","<div class=""default_loader_mfgtm_js_example"">
+                                T.ex. <strong>GTM-XXXXXXX</strong><br/>Det publika ID:t används för att automatiskt infoga koden på dina sidor:
+                                <div style=""border: 1px dashed #5f5f5f;padding: 5px;background: #f4f4f4;margin-bottom: 14px;white-space: pre-line;"">&lt;!-- Google Tag Manager --&gt;
+                                    &lt;script&gt;(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({&#39;gtm.start&#39;:
+                                    new Date().getTime(),event:&#39;gtm.js&#39;});var f=d.getElementsByTagName(s)[0],
+                                    j=d.createElement(s),dl=l!=&#39;dataLayer&#39;?&#39;&amp;l=&#39;+l:&#39;&#39;;j.async=true;j.src=
+                                    &#39;https://www.googletagmanager.com/gtm.js?id=&#39;+i+dl;f.parentNode.insertBefore(j,f);
+                                    })(window,document,&#39;script&#39;,&#39;dataLayer&#39;,&#39;<strong>GTM-XXXXXXX</strong>&#39;);&lt;/script&gt;
+                                    &lt;!-- End Google Tag Manager --&gt;
+                                </div>
+                                <div style=""border: 1px dashed #5f5f5f;padding: 5px;background: #f4f4f4;margin-bottom: 14px;white-space: pre-line;"">&lt;!-- Google Tag Manager (noscript) --&gt;
+                                    &lt;noscript&gt;&lt;iframe src=&quot;https://www.googletagmanager.com/ns.html?id=<strong>GTM-XXXXXXX</strong>&quot;
+                                    height=&quot;0&quot; width=&quot;0&quot; style=&quot;display:none;visibility:hidden&quot;&gt;&lt;/iframe&gt;&lt;/noscript&gt;
+                                    &lt;!-- End Google Tag Manager (noscript) --&gt;
+                                </div>
+                            </div>
+                            <div id=""mfgtm_js_example""></div>
+                            Om du vill klistra in GTM-skriptet och noscript manuellt, använd alternativet ""Head Script and Body Noscript"" som installationsmetod för Google Tag Manager."
+"<p>Please navigate to <a href=""https://tagmanager.google.com/"" title=""Google Tag Manager"" target=""_blank"">Google Tag Manager</a> Workspace > Admin > Install Google Tag Manager and copy the <strong>&lt;head&gt;</strong> script.<br/> E.g.<br/>
+                                <div style=""border: 1px dashed #5f5f5f;padding: 5px;background: #f4f4f4;white-space: pre-line;"">&lt;!-- Google Tag Manager --&gt;
+                                    &lt;script&gt;(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({&#39;gtm.start&#39;:
+                                    new Date().getTime(),event:&#39;gtm.js&#39;});var f=d.getElementsByTagName(s)[0],
+                                    j=d.createElement(s),dl=l!=&#39;dataLayer&#39;?&#39;&amp;l=&#39;+l:&#39;&#39;;j.async=true;j.src=
+                                    &#39;https://www.googletagmanager.com/gtm.js?id=&#39;+i+dl;f.parentNode.insertBefore(j,f);
+                                    })(window,document,&#39;script&#39;,&#39;dataLayer&#39;,&#39;<strong>GTM-XXXXXXX</strong>&#39;);&lt;/script&gt;
+                                    &lt;!-- End Google Tag Manager --&gt;
+                                </div>
+                            </p>
+                            <p>Also you can use scripts from the Stape.io or other alternative services for custom GTM Loaders.</p>","<p>Gå till <a href=""https://tagmanager.google.com/"" title=""Google Tag Manager"" target=""_blank"">Google Tag Manager</a> Workspace > Admin > Install Google Tag Manager och kopiera <strong>&lt;head&gt;</strong>-skriptet.<br/> T.ex.<br/>
+                                <div style=""border: 1px dashed #5f5f5f;padding: 5px;background: #f4f4f4;white-space: pre-line;"">&lt;!-- Google Tag Manager --&gt;
+                                    &lt;script&gt;(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({&#39;gtm.start&#39;:
+                                    new Date().getTime(),event:&#39;gtm.js&#39;});var f=d.getElementsByTagName(s)[0],
+                                    j=d.createElement(s),dl=l!=&#39;dataLayer&#39;?&#39;&amp;l=&#39;+l:&#39;&#39;;j.async=true;j.src=
+                                    &#39;https://www.googletagmanager.com/gtm.js?id=&#39;+i+dl;f.parentNode.insertBefore(j,f);
+                                    })(window,document,&#39;script&#39;,&#39;dataLayer&#39;,&#39;<strong>GTM-XXXXXXX</strong>&#39;);&lt;/script&gt;
+                                    &lt;!-- End Google Tag Manager --&gt;
+                                </div>
+                            </p>
+                            <p>Du kan också använda skript från Stape.io eller andra alternativa tjänster för anpassade GTM-laddare.</p>"
+"<p>Please navigate to <a href=""https://tagmanager.google.com/"" title=""Google Tag Manager"" target=""_blank"">Google Tag Manager</a> Workspace > Admin > Install Google Tag Manager and copy the <strong>&lt;body&gt;</strong> noscript.<br/>  E.g.<br/>
+                                <div style=""border: 1px dashed #5f5f5f;padding: 5px;background: #f4f4f4;white-space: pre-line;"">&lt;!-- Google Tag Manager (noscript) --&gt;
+                                    &lt;noscript&gt;&lt;iframe src=&quot;https://www.googletagmanager.com/ns.html?id=<strong>GTM-XXXXXXX</strong>&quot;
+                                    height=&quot;0&quot; width=&quot;0&quot; style=&quot;display:none;visibility:hidden&quot;&gt;&lt;/iframe&gt;&lt;/noscript&gt;
+                                    &lt;!-- End Google Tag Manager (noscript) --&gt;
+                                </div>
+                            </p>
+                            <p>Also you can use scripts from the Stape.io or other alternative services for custom GTM Loaders.</p>","<p>Gå till <a href=""https://tagmanager.google.com/"" title=""Google Tag Manager"" target=""_blank"">Google Tag Manager</a> Workspace > Admin > Install Google Tag Manager och kopiera <strong>&lt;body&gt;</strong>-noscript.<br/>  T.ex.<br/>
+                                <div style=""border: 1px dashed #5f5f5f;padding: 5px;background: #f4f4f4;white-space: pre-line;"">&lt;!-- Google Tag Manager (noscript) --&gt;
+                                    &lt;noscript&gt;&lt;iframe src=&quot;https://www.googletagmanager.com/ns.html?id=<strong>GTM-XXXXXXX</strong>&quot;
+                                    height=&quot;0&quot; width=&quot;0&quot; style=&quot;display:none;visibility:hidden&quot;&gt;&lt;/iframe&gt;&lt;/noscript&gt;
+                                    &lt;!-- End Google Tag Manager (noscript) --&gt;
+                                </div>
+                            </p>
+                            <p>Du kan också använda skript från Stape.io eller andra alternativa tjänster för anpassade GTM-laddare.</p>"
+"<p>If set to ""Yes"" Google Tag Manager Extension will set consent as ""denied"" by default for measurement capabilities. For example:
+    <div style=""border: 1px dashed #5f5f5f;padding: 5px;background: #f4f4f4;white-space: pre;"">    gtag('consent', 'default', {
+        'ad_storage': 'denied',
+        'ad_user_data': 'denied',
+        'ad_personalization': 'denied',
+        'analytics_storage': 'denied'
+        ...
+        wait_for_update: 2000
+    });</div>
+                            Lear more about <a href=""https://developers.google.com/tag-platform/security/guides/consent?consentmode=advanced"" target=""_blank"" title=""Google Consent Mode"">Google Consent Mode</a>.<br/>
+                            This option is also compatible with Google Consent Mode V2.","<p>Om inställd på ""Ja"" kommer Google Tag Manager-tillägget att som standard ställa in samtycke för mätfunktioner på ""denied"". Till exempel:
+    <div style=""border: 1px dashed #5f5f5f;padding: 5px;background: #f4f4f4;white-space: pre;"">    gtag('consent', 'default', {
+        'ad_storage': 'denied',
+        'ad_user_data': 'denied',
+        'ad_personalization': 'denied',
+        'analytics_storage': 'denied'
+        ...
+        wait_for_update: 2000
+    });</div>
+                            Läs mer om <a href=""https://developers.google.com/tag-platform/security/guides/consent?consentmode=advanced"" target=""_blank"" title=""Google Consent Mode"">Google Consent Mode</a>.<br/>
+                            Detta alternativ är också kompatibelt med Google Consent Mode V2."
+"<strong>Important:</strong> make sure the <strong>Item Parameter</strong> value matches the <strong>Item Parameter</strong> in GA4 > Custom Definitions, so the custom data is processed and displayed correctly in reports. <a href=""https://support.google.com/analytics/answer/14239695#zippy=%2Canalyze-the-custom-dimension-in-a-report%2Canalyze-the-custom-dimension-in-an-exploration%2Cbuild-an-audience-using-the-dimension"" target=""_blank"">More about item-scoped dimensions</a>.","<strong>Viktigt:</strong> se till att värdet i <strong>Artikelparameter</strong> matchar <strong>Artikelparameter</strong> i GA4 > Custom Definitions, så att anpassad data bearbetas och visas korrekt i rapporter. <a href=""https://support.google.com/analytics/answer/14239695#zippy=%2Canalyze-the-custom-dimension-in-a-report%2Canalyze-the-custom-dimension-in-an-exploration%2Cbuild-an-audience-using-the-dimension"" target=""_blank"">Mer om dimensioner på artikelnivå</a>."
+"<strong>Important:</strong> make sure the <strong>Event Parameter</strong> value matches the <strong>Event Parameter</strong> in GA4 > Custom Definitions, so the custom data is processed and displayed correctly in reports. <a href=""https://support.google.com/analytics/answer/14239695#zippy=%2Canalyze-the-custom-dimension-in-a-report%2Canalyze-the-custom-dimension-in-an-exploration%2Cbuild-an-audience-using-the-dimension"" target=""_blank"">More about event-scoped dimensions</a>.","<strong>Viktigt:</strong> se till att värdet i <strong>Händelseparameter</strong> matchar <strong>Händelseparameter</strong> i GA4 > Custom Definitions, så att anpassad data bearbetas och visas korrekt i rapporter. <a href=""https://support.google.com/analytics/answer/14239695#zippy=%2Canalyze-the-custom-dimension-in-a-report%2Canalyze-the-custom-dimension-in-an-exploration%2Cbuild-an-audience-using-the-dimension"" target=""_blank"">Mer om dimensioner på händelsenivå</a>."

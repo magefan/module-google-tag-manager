@@ -43,11 +43,11 @@ class CustomEventDimensions extends AbstractFieldArray
     protected function _prepareToRender(): void
     {
         $this->addColumn('ga4_param', [
-            'label' => __('Dimension Name'),
+            'label' => __('Event Parameter'),
             'class' => 'required-entry',
         ]);
         $this->addColumn('value', [
-            'label'    => __('Parameter'),
+            'label'    => __('Custom Attribute'),
             'renderer' => $this->getAttributeRenderer(),
         ]);
         $this->_addAfter = false;
