@@ -34,7 +34,7 @@ class Item extends AbstractDataLayer implements ItemInterface
             'coupon_code' => $quoteItem->getQuote()->getCouponCode() ?: '',
             'item_brand' => $this->getProductAttributeValue($product, $this->config->getBrandAttribute()),
             'price' => $this->getValue($quoteItem),
-            'quantity' => $quoteItem->getQty() * 1
+            'quantity' => (float)$quoteItem->getQtyToAdd() ?: (float)$quoteItem->getQty()
         ], $categoryNames, $this->getItemVariant($quoteItem));
 
         return $this->itemEventWrap($item, $product);
