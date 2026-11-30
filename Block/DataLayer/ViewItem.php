@@ -85,27 +85,32 @@ class ViewItem extends AbstractDataLayer
      */
     protected function getDataLayer(): array
     {
-        $parentProduct = $this->registry->registry('current_product');
-        $product = $this->getCurrentProduct();
+        $product = $this->registry->registry('current_product');
         $data = $this->viewItem->get($product);
-        if ($product !== $parentProduct && $product->getVisibility() == Visibility::VISIBILITY_NOT_VISIBLE) {
-            $parentData = $this->viewItem->get($parentProduct);
-            if (isset($parentData['ecommerce']['items'][0]['item_url'])) {
-                $childUrl = $parentData['ecommerce']['items'][0]['item_url'];
+        $child = $this->getCurrentProduct();
+        if ($child !== $product) {
+            $childData = $this->viewItem->get($child);
+            if ($child->getVisibility() == Visibility::VISIBILITY_NOT_VISIBLE &&
+                isset($data['ecommerce']['items'][0]['item_url'])
+            ) {
+                $childUrl = $data['ecommerce']['items'][0]['item_url'];
 
                 $delimiter = (false === strpos($childUrl, '?')) ? '?' : '&';
-                $childUrl .= $delimiter . 'mfpreselect=' . $product->getId();
+                $childUrl .= $delimiter . 'mfpreselect=' . $child->getId();
 
-                $attributes = $parentProduct->getTypeInstance()->getConfigurableAttributes($parentProduct);
-                foreach ($attributes as $attribute) {
-                    $attrCode = $attribute->getProductAttribute()->getAttributeCode();
-                    $value = $product->getData($attrCode);
-                    $delimiter = (false === strpos($childUrl, '?')) ? '?' : '&';
-                    $childUrl .= $delimiter . $attrCode . '=' . $value;
+                if ('configurable' == $product->getTypeId()) {
+                    $attributes = $product->getTypeInstance()->getConfigurableAttributes($product);
+                    foreach ($attributes as $attribute) {
+                        $attrCode = $attribute->getProductAttribute()->getAttributeCode();
+                        $value = $child->getData($attrCode);
+                        $delimiter = (false === strpos($childUrl, '?')) ? '?' : '&';
+                        $childUrl .= $delimiter . $attrCode . '=' . $value;
+                    }
                 }
 
-                $data['ecommerce']['items'][0]['item_url'] = $childUrl;
+                $childData['ecommerce']['items'][0]['item_url'] = $childUrl;
             }
+            $data = $childData;
         }
         return $data;
     }
