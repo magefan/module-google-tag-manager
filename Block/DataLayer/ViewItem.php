@@ -43,6 +43,13 @@ class ViewItem extends AbstractDataLayer
     private $storeManager;
 
     /**
+     * Preselected products (null if the product does not exist), keyed by product ID and store ID
+     *
+     * @var array
+     */
+    private $preselectedProducts = [];
+
+    /**
      * ViewItem constructor.
      *
      * @param Context $context
@@ -78,32 +85,27 @@ class ViewItem extends AbstractDataLayer
      */
     protected function getDataLayer(): array
     {
+        $parentProduct = $this->registry->registry('current_product');
         $product = $this->getCurrentProduct();
         $data = $this->viewItem->get($product);
-        $child = $this->getPreselectedProduct($product);
-        if ($child) {
-            $childData = $this->viewItem->get($child);
-            if ($child->getVisibility() == Visibility::VISIBILITY_NOT_VISIBLE &&
-                isset($data['ecommerce']['items'][0]['item_url'])
-            ) {
-                $childUrl = $data['ecommerce']['items'][0]['item_url'];
+        if ($product !== $parentProduct && $product->getVisibility() == Visibility::VISIBILITY_NOT_VISIBLE) {
+            $parentData = $this->viewItem->get($parentProduct);
+            if (isset($parentData['ecommerce']['items'][0]['item_url'])) {
+                $childUrl = $parentData['ecommerce']['items'][0]['item_url'];
 
                 $delimiter = (false === strpos($childUrl, '?')) ? '?' : '&';
-                $childUrl .= $delimiter . 'mfpreselect=' . $child->getId();
+                $childUrl .= $delimiter . 'mfpreselect=' . $product->getId();
 
-                if ('configurable' == $product->getTypeId()) {
-                    $attributes = $product->getTypeInstance()->getConfigurableAttributes($product);
-                    foreach ($attributes as $attribute) {
-                        $attrCode = $attribute->getProductAttribute()->getAttributeCode();
-                        $value = $child->getData($attrCode);
-                        $delimiter = (false === strpos($childUrl, '?')) ? '?' : '&';
-                        $childUrl .= $delimiter . $attrCode . '=' . $value;
-                    }
+                $attributes = $parentProduct->getTypeInstance()->getConfigurableAttributes($parentProduct);
+                foreach ($attributes as $attribute) {
+                    $attrCode = $attribute->getProductAttribute()->getAttributeCode();
+                    $value = $product->getData($attrCode);
+                    $delimiter = (false === strpos($childUrl, '?')) ? '?' : '&';
+                    $childUrl .= $delimiter . $attrCode . '=' . $value;
                 }
 
-                $childData['ecommerce']['items'][0]['item_url'] = $childUrl;
+                $data['ecommerce']['items'][0]['item_url'] = $childUrl;
             }
-            $data = $childData;
         }
         return $data;
     }
@@ -115,40 +117,32 @@ class ViewItem extends AbstractDataLayer
      */
     private function getCurrentProduct(): Product
     {
-        return  $this->registry->registry('current_product');
-    }
-
-    /**
-     * Get child product preselected via "mfpreselect" if it is a valid child of the current configurable product
-     *
-     * @param Product|null $product
-     * @return Product|null
-     */
-    private function getPreselectedProduct($product): ?Product
-    {
-        $productId = (int)$this->_request->getParam('mfpreselect');
-        if (!$productId || !$product instanceof Product || 'configurable' !== $product->getTypeId()) {
-            return null;
+        $product = $this->registry->registry('current_product');
+        $productId = (int) $this->_request->getParam('mfpreselect');
+        if ($productId && $product instanceof Product && 'configurable' === $product->getTypeId()) {
+            $store = $this->storeManager->getStore();
+            $storeId = (int) $store->getId();
+            $key = $productId . '_' . $storeId;
+            if (!array_key_exists($key, $this->preselectedProducts)) {
+                $this->preselectedProducts[$key] = null;
+                $childIds = $product->getTypeInstance()->getUsedProductIds($product);
+                if (in_array($productId, $childIds)) {
+                    try {
+                        $child = $this->productRepository->getById($productId, false, $storeId);
+                        if ((int) $child->getStatus() === Status::STATUS_ENABLED
+                            && in_array($store->getWebsiteId(), $child->getWebsiteIds())
+                        ) {
+                            $this->preselectedProducts[$key] = $child;
+                        }
+                    } catch (NoSuchEntityException $e) {
+                        $this->preselectedProducts[$key] = null;
+                    }
+                }
+            }
+            if ($this->preselectedProducts[$key]) {
+                $product = $this->preselectedProducts[$key];
+            }
         }
-
-        $childIds = $product->getTypeInstance()->getUsedProductIds($product);
-        if (!in_array($productId, $childIds)) {
-            return null;
-        }
-
-        $store = $this->storeManager->getStore();
-        try {
-            $child = $this->productRepository->getById($productId, false, $store->getId());
-        } catch (NoSuchEntityException $e) {
-            return null;
-        }
-
-        if ((int)$child->getStatus() !== Status::STATUS_ENABLED
-            || !in_array($store->getWebsiteId(), $child->getWebsiteIds())
-        ) {
-            return null;
-        }
-
-        return $child;
+        return $product;
     }
 }
