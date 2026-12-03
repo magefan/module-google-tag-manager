@@ -20,8 +20,9 @@ class InfoMeasurementProtocol extends Info
     {
         $html = '';
 
+        $link = '<a href="#mfgoogletagmanager_server_container-head">';
         $html .= '<div id="ga4mp-disabled" style="display:none; padding:10px;background-color:#f8f8f8;border:1px solid #ddd;margin-bottom:7px;">';
-        $html .= 'GA4 Measurement Protocol is not available while <a href="#mfgoogletagmanager_server_container-head">GTM Server Container</a> is enabled.';
+        $html .= __('GA4 Measurement Protocol is not available while %1GTM Server Container%2 is enabled.', $link, '</a>');
         $html .= '</div>';
 
         $script = '
